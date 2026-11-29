@@ -1,6 +1,15 @@
 {
-  "fetched_at": "2026-11-29T01:08:16+00:00",
+  "fetched_at": "2026-11-29T03:48:39+00:00",
   "items": [
+    {
+      "headline": "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
+      "body": "Here's a look at what each NFL team is wearing in Week 12, led by an alternate uniform for the Los Angeles Rams.",
+      "published": "2026-11-29T01:37:02Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50577887/nfl-week-12-uniforms",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
     {
       "headline": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
       "body": "Andrei Iosivas was officially activated from injured reserve Saturday, the team announced.",
@@ -360,15 +369,6 @@
       "body": "Brian Schottenheimer said Jerry Jones and Stephen Jones \"share in our disappointment\" after the trio met following the Cowboys' collapse vs. the Eagles on Thursday.",
       "published": "2026-11-27T22:26:13Z",
       "url": "https://www.espn.com/nfl/story/_/id/50614763/schottenheimer-says-jones-shares-our-disappointment",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
-      "body": "Here's a look at what each NFL team is wearing in Week 12, led by an alternate uniform for the Los Angeles Rams.",
-      "published": "2026-11-27T21:58:32Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50577887/nfl-week-12-uniforms",
       "espn_athlete_ids": [],
       "athlete_names": [],
       "source": "ESPN"
@@ -877,7 +877,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "Deshaun Watson (QB, CLE) is the hot add -- 117,448 pickups in 24h",
+      "headline": "Deshaun Watson (QB, CLE) is the hot add -- 91,120 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -890,7 +890,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Jakobi Meyers (WR, JAX) is the hot add -- 84,240 pickups in 24h",
+      "headline": "Jakobi Meyers (WR, JAX) is the hot add -- 75,006 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -903,7 +903,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Geno Smith (QB, NYJ) is the hot add -- 71,852 pickups in 24h",
+      "headline": "Geno Smith (QB, NYJ) is the hot add -- 55,612 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -916,7 +916,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Darren Waller (TE, CAR) is the hot add -- 28,359 pickups in 24h",
+      "headline": "Darren Waller (TE, CAR) is the hot add -- 30,699 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -929,7 +929,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Samaje Perine (RB, CIN) is the hot add -- 24,688 pickups in 24h",
+      "headline": "Samaje Perine (RB, CIN) is the hot add -- 22,852 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -942,20 +942,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Kirk Cousins (QB, MIN) is the hot add -- 23,360 pickups in 24h",
-      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
-      "published": null,
-      "url": null,
-      "espn_athlete_ids": [
-        14880
-      ],
-      "athlete_names": [
-        "Kirk Cousins"
-      ],
-      "source": "Sleeper trending"
-    },
-    {
-      "headline": "Mack Hollins (WR, NE) is the hot add -- 21,426 pickups in 24h",
+      "headline": "Mack Hollins (WR, NE) is the hot add -- 21,744 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -968,7 +955,20 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Sam Darnold (QB, SEA) is the hot add -- 20,061 pickups in 24h",
+      "headline": "Kirk Cousins (QB, MIN) is the hot add -- 18,400 pickups in 24h",
+      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
+      "published": null,
+      "url": null,
+      "espn_athlete_ids": [
+        14880
+      ],
+      "athlete_names": [
+        "Kirk Cousins"
+      ],
+      "source": "Sleeper trending"
+    },
+    {
+      "headline": "Sam Darnold (QB, SEA) is the hot add -- 16,920 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
