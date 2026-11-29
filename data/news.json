@@ -1,10 +1,36 @@
 {
-  "fetched_at": "2026-11-28T20:14:05+00:00",
+  "fetched_at": "2026-11-29T01:08:16+00:00",
   "items": [
     {
+      "headline": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
+      "body": "Andrei Iosivas was officially activated from injured reserve Saturday, the team announced.",
+      "published": "2026-11-29T00:24:41Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
+      "espn_athlete_ids": [
+        198298
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
+      "body": "The New England Patriots placed WR A.J. Brown on injured reserve Saturday, meaning he will miss at least the next four games.",
+      "published": "2026-11-28T22:00:46Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
+      "espn_athlete_ids": [
+        380051
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
       "headline": "Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers",
-      "body": "Panthers outside linebacker Patrick Jones II has been ruled out for Monday's game against the Bucs because of an ankle injury.",
-      "published": "2026-11-28T19:22:54Z",
+      "body": "Panthers outside linebacker Patrick Jones II has been ruled out for Monday's game against the Buccaneers because of an ankle injury.",
+      "published": "2026-11-28T20:32:56Z",
       "url": "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
       "espn_athlete_ids": [
         470172,
@@ -461,108 +487,6 @@
       "source": "ESPN"
     },
     {
-      "headline": "Hawkins: The season is over for the Dallas Cowboys",
-      "body": "Hawkins: The season is over for the Dallas Cowboys",
-      "published": "2026-11-27T13:26:43Z",
-      "url": "https://www.espn.com/video/clip/_/id/50611328/season-the-dallas-cowboys",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Fantasy buzz: Joe Milton, Jahmyr Gibbs served up a fantasy feast on Thanksgiving",
-      "body": "What a fantasy football feast we saw on Thursday! Adam Rank breaks it all down.",
-      "published": "2026-11-27T14:10:07Z",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-      "espn_athlete_ids": [
-        529802,
-        537782,
-        470107,
-        435107,
-        539343,
-        380283,
-        446463,
-        672922,
-        442393,
-        184478,
-        470127,
-        389171,
-        529523,
-        439382,
-        537651,
-        547264,
-        538711,
-        450385,
-        499240,
-        126377,
-        537704,
-        398613,
-        390109,
-        470095,
-        435157,
-        435000,
-        167268,
-        228197,
-        184615,
-        529657,
-        139089,
-        17303,
-        439920,
-        435043,
-        538943,
-        184680,
-        209441,
-        438406,
-        470208,
-        184455,
-        536855
-      ],
-      "athlete_names": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
       "headline": "Mo Alie-Cox (TE, IND) listed IR",
       "body": "Groin",
       "published": null,
@@ -745,7 +669,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "A.J. Brown (WR, NE) listed Out",
+      "headline": "A.J. Brown (WR, NE) listed IR",
       "body": "Hamstring",
       "published": null,
       "url": null,
@@ -953,7 +877,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "Deshaun Watson (QB, CLE) is the hot add -- 259,616 pickups in 24h",
+      "headline": "Deshaun Watson (QB, CLE) is the hot add -- 117,448 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -966,20 +890,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Geno Smith (QB, NYJ) is the hot add -- 162,184 pickups in 24h",
-      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
-      "published": null,
-      "url": null,
-      "espn_athlete_ids": [
-        15864
-      ],
-      "athlete_names": [
-        "Geno Smith"
-      ],
-      "source": "Sleeper trending"
-    },
-    {
-      "headline": "Jakobi Meyers (WR, JAX) is the hot add -- 136,008 pickups in 24h",
+      "headline": "Jakobi Meyers (WR, JAX) is the hot add -- 84,240 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -992,46 +903,20 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Kirk Cousins (QB, MIN) is the hot add -- 50,976 pickups in 24h",
+      "headline": "Geno Smith (QB, NYJ) is the hot add -- 71,852 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
       "espn_athlete_ids": [
-        14880
+        15864
       ],
       "athlete_names": [
-        "Kirk Cousins"
+        "Geno Smith"
       ],
       "source": "Sleeper trending"
     },
     {
-      "headline": "Samaje Perine (RB, CIN) is the hot add -- 40,852 pickups in 24h",
-      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
-      "published": null,
-      "url": null,
-      "espn_athlete_ids": [
-        3116389
-      ],
-      "athlete_names": [
-        "Samaje Perine"
-      ],
-      "source": "Sleeper trending"
-    },
-    {
-      "headline": "Sam Darnold (QB, SEA) is the hot add -- 33,585 pickups in 24h",
-      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
-      "published": null,
-      "url": null,
-      "espn_athlete_ids": [
-        3912547
-      ],
-      "athlete_names": [
-        "Sam Darnold"
-      ],
-      "source": "Sleeper trending"
-    },
-    {
-      "headline": "Darren Waller (TE, CAR) is the hot add -- 33,066 pickups in 24h",
+      "headline": "Darren Waller (TE, CAR) is the hot add -- 28,359 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -1044,15 +929,54 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Justice Hill (RB, BAL) is the hot add -- 29,826 pickups in 24h",
+      "headline": "Samaje Perine (RB, CIN) is the hot add -- 24,688 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
       "espn_athlete_ids": [
-        4038441
+        3116389
       ],
       "athlete_names": [
-        "Justice Hill"
+        "Samaje Perine"
+      ],
+      "source": "Sleeper trending"
+    },
+    {
+      "headline": "Kirk Cousins (QB, MIN) is the hot add -- 23,360 pickups in 24h",
+      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
+      "published": null,
+      "url": null,
+      "espn_athlete_ids": [
+        14880
+      ],
+      "athlete_names": [
+        "Kirk Cousins"
+      ],
+      "source": "Sleeper trending"
+    },
+    {
+      "headline": "Mack Hollins (WR, NE) is the hot add -- 21,426 pickups in 24h",
+      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
+      "published": null,
+      "url": null,
+      "espn_athlete_ids": [
+        2991662
+      ],
+      "athlete_names": [
+        "Mack Hollins"
+      ],
+      "source": "Sleeper trending"
+    },
+    {
+      "headline": "Sam Darnold (QB, SEA) is the hot add -- 20,061 pickups in 24h",
+      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
+      "published": null,
+      "url": null,
+      "espn_athlete_ids": [
+        3912547
+      ],
+      "athlete_names": [
+        "Sam Darnold"
       ],
       "source": "Sleeper trending"
     }
