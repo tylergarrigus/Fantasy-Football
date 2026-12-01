@@ -1,10 +1,204 @@
 {
-  "fetched_at": "2026-12-01T02:25:44+00:00",
+  "fetched_at": "2026-12-01T11:55:45+00:00",
   "items": [
     {
+      "headline": "Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more",
+      "body": "Get ready for Week 13 with takes on Fernando Mendoza's first three starts, Jahmyr Gibbs' incredible season, the Seahawks' QB conundrum and more.",
+      "published": "2026-12-01T11:45:43Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50648733/week-13-seven-things-solak-thinks-mendoza-gibbs-mvp",
+      "espn_athlete_ids": [
+        542097,
+        184497,
+        379932,
+        438406,
+        543465,
+        447022,
+        209441
+      ],
+      "athlete_names": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Inside the Cardinals' nine months of quarterback drama",
+      "body": "The Cardinals may start their fifth different QB on Sunday, and yet they don't have one they can label as QB1.",
+      "published": "2026-12-01T11:28:36Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50647353/cardinals-quarterback-carson-beck-jacoby-brissett",
+      "espn_athlete_ids": [
+        439276,
+        379780
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "How the 49ers' pass rush founds its rhythm for nine sacks against the Seahawks",
+      "body": "The 49ers' pass rush has been \"knocking on the door\" for a big game this season. It finally broke out with nine sacks against the Seahawks in Week 12.",
+      "published": "2026-12-01T11:00:01Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50647159/san-francisco-49ers-defensive-line-improvements-bosa-buckner",
+      "espn_athlete_ids": [
+        379795,
+        152825
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "The opposite of clutch: Ravens' blown double-digit leads reach historic levels",
+      "body": "Ravens' Derrick Henry is 'all out of answers' after Baltimore's record-tying 5th blown double-digit lead.",
+      "published": "2026-12-01T11:00:10Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50645975/ravens-blown-double-digit-leads-reach-historic-levels",
+      "espn_athlete_ids": [
+        152901
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick, more",
+      "body": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top five, in the top 10 and at No. 1.",
+      "published": "2026-12-01T11:47:17Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "What's missing from Packers' formula for sustained winning?",
+      "body": "A one-dimensional offense has left Green Bay in a precarious situation as they attempt to reach the playoffs.",
+      "published": "2026-12-01T11:00:04Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50645836/green-bay-packers-jordan-love-one-dimensional-offense",
+      "espn_athlete_ids": [
+        435036,
+        396602
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "2026 NFL playoff picture: AFC, NFC seed projections, chances to make postseason",
+      "body": "We're looking ahead to how the 14-team playoff picture could line up -- and who will win divisions -- en route to the Super Bowl.",
+      "published": "2026-12-01T11:46:58Z",
+      "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead",
+      "body": "Chuba Hubbard, who has been the face of a midseason turnaround for the Panthers, rushed for a career-high 198 yards and three touchdowns Monday night against the Bucs as Carolina upped its lead in the division race.",
+      "published": "2026-12-01T11:30:14Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
+      "espn_athlete_ids": [
+        470498
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Buccaneers lose again, but Mayfield's struggles 'not injury-related at all'",
+      "body": "Tampa Bay quarterback Baker Mayfield had another uneven performance in the Buccaneers' 38-20 loss to the Carolina Panthers on Monday, but the veteran was adamant that missing throws had nothing to do with the right thumb dislocation he suffered in Week 3.",
+      "published": "2026-12-01T07:17:35Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50650999/mayfield-refuses-blame-injuries-buccaneers-loss",
+      "espn_athlete_ids": [
+        184532
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls",
+      "body": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
+      "published": "2026-12-01T04:57:09Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Panthers, Chuba Hubbard run over Bucs in NFC South showdown",
+      "body": "The 27-year-old running back helped guide Carolina's first win in Tampa since Oct. 29, 2017, and he did it in style.",
+      "published": "2026-12-01T06:24:12Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12",
+      "espn_athlete_ids": [
+        470498,
+        492021,
+        449123
+      ],
+      "athlete_names": [
+        null,
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+      "body": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+      "published": "2026-12-01T04:32:06Z",
+      "url": "https://www.espn.com/video/clip/_/id/50650455/bryce-young-brags-chuba-hubbard-wild-performance-mnf",
+      "espn_athlete_ids": [
+        439296,
+        470498
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
+      "body": "\u2014 Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South.",
+      "published": "2026-12-01T05:37:32Z",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873094",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Chuba Hubbard rushes for three scores as Panthers take down Bucs",
+      "body": "Chuba Hubbard rushes for three scores as Panthers take down Bucs ",
+      "published": "2026-12-01T07:06:12Z",
+      "url": "https://www.espn.com/video/clip/_/id/50650380/chuba-hubbard-rushes-three-scores-panthers-take-bucs",
+      "espn_athlete_ids": [
+        492021,
+        470498,
+        439296
+      ],
+      "athlete_names": [
+        null,
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
       "headline": "Former Ravens Pro Bowl DT Haloti Ngata dies at 42",
-      "body": "Haloti Ngata, one of the most dominant defensive tackles of his era, died Monday, according to his agent.",
-      "published": "2026-12-01T02:16:28Z",
+      "body": "Haloti Ngata, one of the most dominant defensive tackles of his era, has died, according to his agent.",
+      "published": "2026-12-01T04:37:17Z",
       "url": "https://www.espn.com/nfl/story/_/id/50649571/former-baltimore-ravens-pro-bowl-haloti-ngata-dies-42",
       "espn_athlete_ids": [
         21515
@@ -39,7 +233,7 @@
     {
       "headline": "Mike McCarthy has no concern that he has 'lost the locker room'",
       "body": "Mike McCarthy has no concern that he has 'lost the locker room'",
-      "published": "2026-12-01T00:46:37Z",
+      "published": "2026-12-01T04:20:11Z",
       "url": "https://www.espn.com/video/clip/_/id/50648936/mike-mccarthy-no-concern-lost-locker-room",
       "espn_athlete_ids": [],
       "athlete_names": [],
@@ -83,7 +277,7 @@
     {
       "headline": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
       "body": "Cardinals quarterback Carson Beck is expected to start Sunday after missing the past two games with back spasms. If Beck can't go, Kedon Slovis would start.",
-      "published": "2026-11-30T23:03:40Z",
+      "published": "2026-12-01T04:23:37Z",
       "url": "https://www.espn.com/nfl/story/_/id/50648036/cardinals-start-kedon-slovis-qb-carson-beck-out",
       "espn_athlete_ids": [
         439276,
@@ -408,168 +602,6 @@
       "url": "https://www.espn.com/video/clip/_/id/50645005/stephen-orlovsky-get-heated-sam-darnold-debate",
       "espn_athlete_ids": [
         184497
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Do the Giants have a chance to win the NFC East?",
-      "body": "Do the Giants have a chance to win the NFC East?",
-      "published": "2026-11-30T14:49:57Z",
-      "url": "https://www.espn.com/video/clip/_/id/50644672/do-giants-chance-win-nfc-east",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
-      "body": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury ",
-      "published": "2026-11-30T13:54:13Z",
-      "url": "https://www.espn.com/video/clip/_/id/50644465/why-rex-ryan-ruling-browns-deshaun-watson-injury",
-      "espn_athlete_ids": [
-        166843,
-        466378
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
-      "body": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
-      "published": "2026-11-30T17:10:03Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50634773/week-12-quarterback-changes-2027-seahawks-steelers-broncos",
-      "espn_athlete_ids": [
-        184497
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Could the Seahawks really bench Sam Darnold?",
-      "body": "Could the Seahawks really bench Sam Darnold? ",
-      "published": "2026-11-30T13:32:19Z",
-      "url": "https://www.espn.com/video/clip/_/id/50644391/could-seahawks-really-bench-sam-darnold",
-      "espn_athlete_ids": [
-        184497,
-        2963
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Jaguars LT Walker Little, CB Jarrian Jones to miss remainder of season",
-      "body": "Jaguars left tackle Walker Little and cornerback Jarrian Jones will miss the remainder of the season due to knee injuries they suffered in Sunday's win over the Titans.",
-      "published": "2026-11-30T19:29:48Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50644007/sources-walker-little-feared-season-ending-injury",
-      "espn_athlete_ids": [
-        470241,
-        388539
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "How active NFL players continue to redefine all-time sack list",
-      "body": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-11-30T16:49:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
-      "espn_athlete_ids": [
-        166841,
-        166884,
-        126391,
-        92489,
-        92503,
-        37414,
-        138823,
-        126383
-      ],
-      "athlete_names": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Dak Prescott's red-hot November goes to waste for Cowboys",
-      "body": "Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring.",
-      "published": "2026-11-30T11:00:01Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50634829/dallas-cowboys-dak-prescott-thanksgiving-eagles",
-      "espn_athlete_ids": [
-        153118
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick, more",
-      "body": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top five, in the top 10 and at No. 1.",
-      "published": "2026-11-30T11:00:08Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Anxiety, anger and the human side of a coach on the hot seat",
-      "body": "Jay Gruden was glad when it was over. Rex Ryan was defiant. Here's how coaches cope with an awkward reality.",
-      "published": "2026-11-30T11:00:10Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50621728/coaches-hot-seat-firing-stress",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Steelers' confidence in QB Mason Rudolph born from experience, history",
-      "body": "The Pittsburgh backup-turned-starter has had to step up in the past, and after the Aaron Rodgers chaos, he's doing it again.",
-      "published": "2026-11-30T15:21:21Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history",
-      "espn_athlete_ids": [
-        184680,
-        17303
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "2026 NFL playoff picture: AFC, NFC seed projections, chances to make postseason",
-      "body": "We're looking ahead to how the 14-team playoff picture could line up -- and who will win divisions -- en route to the Super Bowl.",
-      "published": "2026-11-30T11:00:01Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter",
-      "body": "Raiders rookie QB Fernando Mendoza led a second-half comeback in primetime Sunday at Cleveland to earn his first career win as a starter.",
-      "published": "2026-11-30T07:42:03Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
-      "espn_athlete_ids": [
-        542097
       ],
       "athlete_names": [
         null
@@ -1006,7 +1038,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "Jerry Jeudy (WR, CLE) is the hot add -- 117,090 pickups in 24h",
+      "headline": "Jerry Jeudy (WR, CLE) is the hot add -- 151,893 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -1019,33 +1051,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Darren Waller (TE, CAR) is the hot add -- 65,097 pickups in 24h",
-      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
-      "published": null,
-      "url": null,
-      "espn_athlete_ids": [
-        2576925
-      ],
-      "athlete_names": [
-        "Darren Waller"
-      ],
-      "source": "Sleeper trending"
-    },
-    {
-      "headline": "Justice Hill (RB, BAL) is the hot add -- 46,575 pickups in 24h",
-      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
-      "published": null,
-      "url": null,
-      "espn_athlete_ids": [
-        4038441
-      ],
-      "athlete_names": [
-        "Justice Hill"
-      ],
-      "source": "Sleeper trending"
-    },
-    {
-      "headline": "Sam Darnold (QB, SEA) is the hot add -- 43,695 pickups in 24h",
+      "headline": "Sam Darnold (QB, SEA) is the hot add -- 94,656 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -1058,7 +1064,20 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Devin Singletary (RB, NYG) is the hot add -- 31,023 pickups in 24h",
+      "headline": "Justice Hill (RB, BAL) is the hot add -- 69,786 pickups in 24h",
+      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
+      "published": null,
+      "url": null,
+      "espn_athlete_ids": [
+        4038441
+      ],
+      "athlete_names": [
+        "Justice Hill"
+      ],
+      "source": "Sleeper trending"
+    },
+    {
+      "headline": "Devin Singletary (RB, NYG) is the hot add -- 47,745 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -1071,15 +1090,28 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Samaje Perine (RB, CIN) is the hot add -- 23,276 pickups in 24h",
+      "headline": "Darren Waller (TE, CAR) is the hot add -- 46,476 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
       "espn_athlete_ids": [
-        3116389
+        2576925
       ],
       "athlete_names": [
-        "Samaje Perine"
+        "Darren Waller"
+      ],
+      "source": "Sleeper trending"
+    },
+    {
+      "headline": "Cooper Kupp (WR, SEA) is the hot add -- 46,350 pickups in 24h",
+      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
+      "published": null,
+      "url": null,
+      "espn_athlete_ids": [
+        2977187
+      ],
+      "athlete_names": [
+        "Cooper Kupp"
       ],
       "source": "Sleeper trending"
     }
