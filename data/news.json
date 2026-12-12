@@ -1,6 +1,108 @@
 {
-  "fetched_at": "2026-12-12T05:55:58+00:00",
+  "fetched_at": "2026-12-12T12:21:30+00:00",
   "items": [
+    {
+      "headline": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
+      "body": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of disappointing Super Bowl losses.",
+      "published": "2026-12-12T12:06:50Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+      "body": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
+      "published": "2026-12-12T11:40:38Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "ESPN's NFL cornerback scores: What to know for the new coverage metrics, stats",
+      "body": "ESPN's cornerback scores grade positioning before the throw, ability to deter targets and what happens when the ball comes in a CB's direction.",
+      "published": "2026-12-12T11:37:45Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50734997/cornerback-scores-new-coverage-metrics-stats-positioning",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Is Aaron Donald's return meeting his expectations?",
+      "body": "\"It wasn't what I expected, but I'm enjoying it,\" says the Rams pass rusher after playing in 10 games so far this season.",
+      "published": "2026-12-12T11:28:30Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50741921/aaron-donald-return-meeting-expectations-week-14",
+      "espn_athlete_ids": [
+        126391,
+        166841
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "How Rome Odunze's rise unlocked a new ceiling for Caleb Williams, Bears offense",
+      "body": "The 24-year-old's surge in production marks the arrival of what Chicago had always hoped for -- a QB-WR duo defenses must fear.",
+      "published": "2026-12-12T12:14:36Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50754946/rome-odunze-caleb-williams-bears-go-wr",
+      "espn_athlete_ids": [
+        439920,
+        492854
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Despite contention for No. 1 pick, Titans backing Cam Ward",
+      "body": "Titans' GM Mike Borgonzi doubled down on his commitment to Ward claiming he is their guy going forward.",
+      "published": "2026-12-12T11:30:16Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50741962/despite-contention-nfl-draft-no-1-pick-titans-back-qb-cam-ward",
+      "espn_athlete_ids": [
+        441891
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "How Chiefs defense has overtaken Vikings Seahawks as NFL's best",
+      "body": "Kansas City entered Week 14 with the league's best defense in several categories.",
+      "published": "2026-12-12T11:41:59Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50745197/chiefs-defense-nfl-best-vikings-seahawks",
+      "espn_athlete_ids": [
+        537151,
+        529346,
+        450465,
+        435447
+      ],
+      "athlete_names": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026",
+      "body": "The Las Vegas running back has had an impressive season as a receiver. But can he improve on the ground?",
+      "published": "2026-12-12T11:25:24Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50747122/las-vegas-raiders-ashton-jeanty-rushing-receiving-2026",
+      "espn_athlete_ids": [
+        538711
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
     {
       "headline": "Can the Seahawks' run game hit its stride with Zach Charbonnet?",
       "body": "With the return of OL Quenton Nelson, Charbonnet had a career performance vs. Dallas. Can the run game success continue for Seattle?",
@@ -111,6 +213,15 @@
       "athlete_names": [
         null
       ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "How fans handle Super Bowl losses",
+      "body": "Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
+      "published": "2026-12-12T11:52:10Z",
+      "url": "https://www.espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
       "source": "ESPN"
     },
     {
@@ -343,104 +454,6 @@
       ],
       "athlete_names": [
         null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "What to know for Week 14: Start Cam Ward, pick up Luther Burden III",
-      "body": "It's time to make some of your toughest lineup decisions yet. Here's all the insight you need for your best roster.",
-      "published": "2026-12-11T13:32:14Z",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50743994/fantasy-football-lineup-sit-start-nfl-week-14",
-      "espn_athlete_ids": [
-        441891,
-        492854,
-        439920,
-        536702,
-        466378,
-        537503,
-        138872,
-        442886,
-        529389,
-        439265,
-        446693
-      ],
-      "athlete_names": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
-      "body": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
-      "published": "2026-12-12T00:08:56Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
-      "espn_athlete_ids": [
-        438528,
-        379823
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Ravens' Mike Green closes in on record sacks streak -- with a little shaving help",
-      "body": "Once the pass rusher started shaving off his beard, he has become a bright spot in a dismal season in Baltimore.",
-      "published": "2026-12-11T11:00:04Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50741777/baltimore-ravens-mike-green-closes-record-sacks-streak",
-      "espn_athlete_ids": [
-        496672
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "As 49ers pursue NFC's No. 1 seed, what could cause them issues down the stretch?",
-      "body": "The 49ers have lost just one game, but there are concerns on defense, on special teams and at right tackle that could hurt them over the next month.",
-      "published": "2026-12-11T14:15:48Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50732975/san-francisco-49ers-issues-injuries-third-special-teams",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "How a disastrous Sunday all but ended the Texans' playoff hopes",
-      "body": "Houston dug itself into an 0-4 hole and has struggled to get out, with Sunday's loss to the Steelers possibly being the dagger to the season.",
-      "published": "2026-12-11T17:21:01Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50743760/texans-playoff-hopes-dwindling-disastrous-sunday",
-      "espn_athlete_ids": [
-        438608,
-        439413
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "New guy on the scene: Who is Steelers' Max Hurleman?",
-      "body": "A utility player in every way -- and potentially the wideout who caught Aaron Rodgers' last TD pass -- the second-year pro is \"thankful to be part of it\" all.",
-      "published": "2026-12-11T18:57:04Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50743740/pittsburgh-steelers-max-hurleman-receiver-colgate-2026",
-      "espn_athlete_ids": [
-        447687
-      ],
-      "athlete_names": [
         null
       ],
       "source": "ESPN"
@@ -810,7 +823,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "Darren Waller (TE, CAR) is the hot add -- 36,972 pickups in 24h",
+      "headline": "Darren Waller (TE, CAR) is the hot add -- 32,949 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -823,7 +836,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Tyler Higbee (TE, LAR) is the hot add -- 33,345 pickups in 24h",
+      "headline": "Tyler Higbee (TE, LAR) is the hot add -- 30,879 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
