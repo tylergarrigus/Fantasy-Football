@@ -34,7 +34,7 @@
       "points_against": 1470.2,
       "standing": 3,
       "streak": "L1",
-      "playoff_pct": 99.2,
+      "playoff_pct": 99.1,
       "outcomes": [
         "L",
         "L",
@@ -108,7 +108,7 @@
           "proj_avg": 1.7,
           "pos_rank": 18,
           "pct_owned": 75.7,
-          "pct_started": 54.7,
+          "pct_started": 54.6,
           "bye_weeks": [
             8
           ],
@@ -349,7 +349,7 @@
           "proj_avg": 18.8,
           "pos_rank": 4,
           "pct_owned": 99.8,
-          "pct_started": 75.0,
+          "pct_started": 75.3,
           "bye_weeks": [
             13
           ],
@@ -468,7 +468,7 @@
           "avg_pts": 9.7,
           "proj_avg": 10.1,
           "pos_rank": 62,
-          "pct_owned": 39.1,
+          "pct_owned": 39.0,
           "pct_started": 8.4,
           "bye_weeks": [
             13
@@ -831,7 +831,7 @@
           "proj_avg": 10.7,
           "pos_rank": 42,
           "pct_owned": 68.9,
-          "pct_started": 18.3,
+          "pct_started": 18.5,
           "bye_weeks": [
             11
           ],
@@ -956,7 +956,7 @@
           "proj_avg": 9.6,
           "pos_rank": 11,
           "pct_owned": 60.6,
-          "pct_started": 48.6,
+          "pct_started": 48.5,
           "bye_weeks": [
             9
           ],
@@ -1045,7 +1045,7 @@
           "proj_avg": 18.8,
           "pos_rank": 27,
           "pct_owned": 93.5,
-          "pct_started": 64.1,
+          "pct_started": 64.0,
           "bye_weeks": [
             8
           ],
@@ -1164,7 +1164,7 @@
           "avg_pts": 9.2,
           "proj_avg": 2.8,
           "pos_rank": 30,
-          "pct_owned": 41.4,
+          "pct_owned": 41.3,
           "pct_started": 5.6,
           "bye_weeks": [
             8
@@ -1311,8 +1311,8 @@
           "avg_pts": 12.6,
           "proj_avg": 12.1,
           "pos_rank": 25,
-          "pct_owned": 40.2,
-          "pct_started": 12.8,
+          "pct_owned": 40.0,
+          "pct_started": 12.7,
           "bye_weeks": [
             11
           ],
@@ -1440,7 +1440,7 @@
           "avg_pts": 8.3,
           "proj_avg": 6.9,
           "pos_rank": 16,
-          "pct_owned": 35.2,
+          "pct_owned": 35.1,
           "pct_started": 15.8,
           "bye_weeks": [
             6
@@ -1568,7 +1568,7 @@
           "avg_pts": 5.4,
           "proj_avg": 6.6,
           "pos_rank": 75,
-          "pct_owned": 53.9,
+          "pct_owned": 53.8,
           "pct_started": 10.1,
           "bye_weeks": [
             10
@@ -1690,8 +1690,8 @@
           "avg_pts": 10.2,
           "proj_avg": 10.9,
           "pos_rank": 6,
-          "pct_owned": 40.4,
-          "pct_started": 35.1,
+          "pct_owned": 40.6,
+          "pct_started": 35.3,
           "bye_weeks": [
             13
           ],
@@ -2695,7 +2695,7 @@
           "proj_avg": 18.8,
           "pos_rank": 27,
           "pct_owned": 93.5,
-          "pct_started": 64.1,
+          "pct_started": 64.0,
           "bye_weeks": [
             8
           ],
@@ -2947,7 +2947,7 @@
           "proj_avg": 18.8,
           "pos_rank": 4,
           "pct_owned": 99.8,
-          "pct_started": 75.0,
+          "pct_started": 75.3,
           "bye_weeks": [
             13
           ],
@@ -3068,7 +3068,7 @@
           "proj_avg": 9.6,
           "pos_rank": 11,
           "pct_owned": 60.6,
-          "pct_started": 48.6,
+          "pct_started": 48.5,
           "bye_weeks": [
             9
           ],
@@ -3158,7 +3158,7 @@
           "proj_avg": 1.7,
           "pos_rank": 18,
           "pct_owned": 75.7,
-          "pct_started": 54.7,
+          "pct_started": 54.6,
           "bye_weeks": [
             8
           ],
@@ -3248,7 +3248,7 @@
           "proj_avg": 10.7,
           "pos_rank": 42,
           "pct_owned": 68.9,
-          "pct_started": 18.3,
+          "pct_started": 18.5,
           "bye_weeks": [
             11
           ],
@@ -3375,8 +3375,8 @@
           "avg_pts": 12.6,
           "proj_avg": 12.1,
           "pos_rank": 25,
-          "pct_owned": 40.2,
-          "pct_started": 12.8,
+          "pct_owned": 40.0,
+          "pct_started": 12.7,
           "bye_weeks": [
             11
           ],
@@ -3504,7 +3504,7 @@
           "avg_pts": 9.7,
           "proj_avg": 10.1,
           "pos_rank": 62,
-          "pct_owned": 39.1,
+          "pct_owned": 39.0,
           "pct_started": 8.4,
           "bye_weeks": [
             13
@@ -3874,7 +3874,7 @@
           "avg_pts": 8.3,
           "proj_avg": 6.9,
           "pos_rank": 16,
-          "pct_owned": 35.2,
+          "pct_owned": 35.1,
           "pct_started": 15.8,
           "bye_weeks": [
             6
@@ -4002,7 +4002,7 @@
           "avg_pts": 5.4,
           "proj_avg": 6.6,
           "pos_rank": 75,
-          "pct_owned": 53.9,
+          "pct_owned": 53.8,
           "pct_started": 10.1,
           "bye_weeks": [
             10
@@ -4124,7 +4124,7 @@
           "avg_pts": 9.2,
           "proj_avg": 2.8,
           "pos_rank": 30,
-          "pct_owned": 41.4,
+          "pct_owned": 41.3,
           "pct_started": 5.6,
           "bye_weeks": [
             8
@@ -4267,7 +4267,7 @@
       "points_against": 1523.6,
       "standing": 4,
       "streak": "W1",
-      "playoff_pct": 96.1,
+      "playoff_pct": 95.7,
       "outcomes": [
         "L",
         "L",
@@ -4341,7 +4341,7 @@
           "proj_avg": 1.4,
           "pos_rank": 9,
           "pct_owned": 36.5,
-          "pct_started": 15.8,
+          "pct_started": 15.6,
           "bye_weeks": [
             11
           ],
@@ -4430,7 +4430,7 @@
           "proj_avg": 2.2,
           "pos_rank": 3,
           "pct_owned": 92.4,
-          "pct_started": 73.6,
+          "pct_started": 73.8,
           "bye_weeks": [
             11
           ],
@@ -4519,7 +4519,7 @@
           "proj_avg": 17.5,
           "pos_rank": 16,
           "pct_owned": 92.6,
-          "pct_started": 62.2,
+          "pct_started": 62.3,
           "bye_weeks": [
             10
           ],
@@ -4652,8 +4652,8 @@
           "avg_pts": 1.2,
           "proj_avg": 6.0,
           "pos_rank": 96,
-          "pct_owned": 23.6,
-          "pct_started": 13.4,
+          "pct_owned": 23.9,
+          "pct_started": 13.6,
           "bye_weeks": [
             6
           ],
@@ -4771,8 +4771,8 @@
           "avg_pts": 3.7,
           "proj_avg": 3.3,
           "pos_rank": 62,
-          "pct_owned": 27.2,
-          "pct_started": 2.5,
+          "pct_owned": 27.3,
+          "pct_started": 2.6,
           "bye_weeks": [
             6
           ],
@@ -5043,7 +5043,7 @@
           "proj_avg": 13.4,
           "pos_rank": 25,
           "pct_owned": 85.8,
-          "pct_started": 21.1,
+          "pct_started": 20.1,
           "bye_weeks": [
             6
           ],
@@ -5180,8 +5180,8 @@
           "avg_pts": 14.4,
           "proj_avg": 15.0,
           "pos_rank": 22,
-          "pct_owned": 92.2,
-          "pct_started": 70.6,
+          "pct_owned": 92.3,
+          "pct_started": 70.7,
           "bye_weeks": [
             9
           ],
@@ -5302,7 +5302,7 @@
           "avg_pts": 7.7,
           "proj_avg": 7.6,
           "pos_rank": 104,
-          "pct_owned": 50.3,
+          "pct_owned": 50.2,
           "pct_started": 7.2,
           "bye_weeks": [
             8
@@ -5409,8 +5409,8 @@
           "avg_pts": 10.5,
           "proj_avg": 11.0,
           "pos_rank": 51,
-          "pct_owned": 40.8,
-          "pct_started": 15.5,
+          "pct_owned": 40.9,
+          "pct_started": 15.6,
           "bye_weeks": [
             6
           ],
@@ -5526,7 +5526,7 @@
           "avg_pts": 9.2,
           "proj_avg": 9.6,
           "pos_rank": 45,
-          "pct_owned": 24.4,
+          "pct_owned": 24.3,
           "pct_started": 1.0,
           "bye_weeks": [
             7
@@ -6166,7 +6166,7 @@
           "proj_avg": 13.2,
           "pos_rank": 33,
           "pct_owned": 93.9,
-          "pct_started": 51.1,
+          "pct_started": 51.3,
           "bye_weeks": [
             13
           ],
@@ -6289,7 +6289,7 @@
           "avg_pts": 23.1,
           "proj_avg": 22.5,
           "pos_rank": 4,
-          "pct_owned": 98.8,
+          "pct_owned": 98.9,
           "pct_started": 78.2,
           "bye_weeks": [
             8
@@ -6435,7 +6435,7 @@
           "avg_pts": 23.1,
           "proj_avg": 22.5,
           "pos_rank": 4,
-          "pct_owned": 98.8,
+          "pct_owned": 98.9,
           "pct_started": 78.2,
           "bye_weeks": [
             8
@@ -6744,7 +6744,7 @@
           "proj_avg": 13.2,
           "pos_rank": 33,
           "pct_owned": 93.9,
-          "pct_started": 51.1,
+          "pct_started": 51.3,
           "bye_weeks": [
             13
           ],
@@ -7000,8 +7000,8 @@
           "avg_pts": 14.4,
           "proj_avg": 15.0,
           "pos_rank": 22,
-          "pct_owned": 92.2,
-          "pct_started": 70.6,
+          "pct_owned": 92.3,
+          "pct_started": 70.7,
           "bye_weeks": [
             9
           ],
@@ -7347,7 +7347,7 @@
           "proj_avg": 2.2,
           "pos_rank": 3,
           "pct_owned": 92.4,
-          "pct_started": 73.6,
+          "pct_started": 73.8,
           "bye_weeks": [
             11
           ],
@@ -7436,8 +7436,8 @@
           "avg_pts": 10.5,
           "proj_avg": 11.0,
           "pos_rank": 51,
-          "pct_owned": 40.8,
-          "pct_started": 15.5,
+          "pct_owned": 40.9,
+          "pct_started": 15.6,
           "bye_weeks": [
             6
           ],
@@ -7557,7 +7557,7 @@
           "proj_avg": 17.5,
           "pos_rank": 16,
           "pct_owned": 92.6,
-          "pct_started": 62.2,
+          "pct_started": 62.3,
           "bye_weeks": [
             10
           ],
@@ -7691,7 +7691,7 @@
           "proj_avg": 13.4,
           "pos_rank": 25,
           "pct_owned": 85.8,
-          "pct_started": 21.1,
+          "pct_started": 20.1,
           "bye_weeks": [
             6
           ],
@@ -7958,7 +7958,7 @@
           "avg_pts": 7.7,
           "proj_avg": 7.6,
           "pos_rank": 104,
-          "pct_owned": 50.3,
+          "pct_owned": 50.2,
           "pct_started": 7.2,
           "bye_weeks": [
             8
@@ -8065,8 +8065,8 @@
           "avg_pts": 1.2,
           "proj_avg": 6.0,
           "pos_rank": 96,
-          "pct_owned": 23.6,
-          "pct_started": 13.4,
+          "pct_owned": 23.9,
+          "pct_started": 13.6,
           "bye_weeks": [
             6
           ],
@@ -8184,7 +8184,7 @@
           "avg_pts": 9.2,
           "proj_avg": 9.6,
           "pos_rank": 45,
-          "pct_owned": 24.4,
+          "pct_owned": 24.3,
           "pct_started": 1.0,
           "bye_weeks": [
             7
@@ -8310,7 +8310,7 @@
           "proj_avg": 1.4,
           "pos_rank": 9,
           "pct_owned": 36.5,
-          "pct_started": 15.8,
+          "pct_started": 15.6,
           "bye_weeks": [
             11
           ],
@@ -8398,8 +8398,8 @@
           "avg_pts": 3.7,
           "proj_avg": 3.3,
           "pos_rank": 62,
-          "pct_owned": 27.2,
-          "pct_started": 2.5,
+          "pct_owned": 27.3,
+          "pct_started": 2.6,
           "bye_weeks": [
             6
           ],
@@ -8535,7 +8535,7 @@
       "points_against": 1494.4,
       "standing": 5,
       "streak": "W1",
-      "playoff_pct": 91.2,
+      "playoff_pct": 90.2,
       "outcomes": [
         "L",
         "W",
@@ -8609,7 +8609,7 @@
           "proj_avg": 2.1,
           "pos_rank": 4,
           "pct_owned": 69.2,
-          "pct_started": 47.1,
+          "pct_started": 47.0,
           "bye_weeks": [
             8
           ],
@@ -8698,7 +8698,7 @@
           "proj_avg": 8.7,
           "pos_rank": 46,
           "pct_owned": 25.0,
-          "pct_started": 6.4,
+          "pct_started": 6.5,
           "bye_weeks": [
             8
           ],
@@ -9061,8 +9061,8 @@
           "avg_pts": 7.0,
           "proj_avg": 9.0,
           "pos_rank": 76,
-          "pct_owned": 53.2,
-          "pct_started": 10.5,
+          "pct_owned": 53.3,
+          "pct_started": 10.6,
           "bye_weeks": [
             8
           ],
@@ -9179,7 +9179,7 @@
           "proj_avg": 10.8,
           "pos_rank": 32,
           "pct_owned": 66.3,
-          "pct_started": 20.7,
+          "pct_started": 20.9,
           "bye_weeks": [
             8
           ],
@@ -9323,7 +9323,7 @@
           "proj_avg": 16.3,
           "pos_rank": 18,
           "pct_owned": 94.0,
-          "pct_started": 22.8,
+          "pct_started": 22.4,
           "bye_weeks": [
             7
           ],
@@ -9466,7 +9466,7 @@
           "proj_avg": 17.2,
           "pos_rank": 6,
           "pct_owned": 97.6,
-          "pct_started": 81.1,
+          "pct_started": 81.2,
           "bye_weeks": [
             11
           ],
@@ -9625,7 +9625,7 @@
           "proj_avg": 10.8,
           "pos_rank": 31,
           "pct_owned": 96.2,
-          "pct_started": 74.9,
+          "pct_started": 75.1,
           "bye_weeks": [
             10
           ],
@@ -9761,7 +9761,7 @@
           "proj_avg": 20.1,
           "pos_rank": 54,
           "pct_owned": 92.1,
-          "pct_started": 58.1,
+          "pct_started": 58.2,
           "bye_weeks": [
             11
           ],
@@ -9870,7 +9870,7 @@
           "proj_avg": 9.8,
           "pos_rank": 29,
           "pct_owned": 43.0,
-          "pct_started": 15.5,
+          "pct_started": 15.6,
           "bye_weeks": [
             13
           ],
@@ -10017,7 +10017,7 @@
           "proj_avg": 21.4,
           "pos_rank": 2,
           "pct_owned": 99.9,
-          "pct_started": 29.9,
+          "pct_started": 29.6,
           "bye_weeks": [
             14
           ],
@@ -10249,8 +10249,8 @@
           "avg_pts": 19.6,
           "proj_avg": 17.2,
           "pos_rank": 24,
-          "pct_owned": 98.0,
-          "pct_started": 85.7,
+          "pct_owned": 98.1,
+          "pct_started": 85.8,
           "bye_weeks": [
             10
           ],
@@ -10363,7 +10363,7 @@
           "avg_pts": 8.4,
           "proj_avg": 8.1,
           "pos_rank": 15,
-          "pct_owned": 86.0,
+          "pct_owned": 85.9,
           "pct_started": 47.4,
           "bye_weeks": [
             11
@@ -10650,7 +10650,7 @@
           "proj_avg": 20.1,
           "pos_rank": 54,
           "pct_owned": 92.1,
-          "pct_started": 58.1,
+          "pct_started": 58.2,
           "bye_weeks": [
             11
           ],
@@ -10760,7 +10760,7 @@
           "proj_avg": 16.3,
           "pos_rank": 18,
           "pct_owned": 94.0,
-          "pct_started": 22.8,
+          "pct_started": 22.4,
           "bye_weeks": [
             7
           ],
@@ -10903,8 +10903,8 @@
           "avg_pts": 19.6,
           "proj_avg": 17.2,
           "pos_rank": 24,
-          "pct_owned": 98.0,
-          "pct_started": 85.7,
+          "pct_owned": 98.1,
+          "pct_started": 85.8,
           "bye_weeks": [
             10
           ],
@@ -11019,7 +11019,7 @@
           "proj_avg": 17.2,
           "pos_rank": 6,
           "pct_owned": 97.6,
-          "pct_started": 81.1,
+          "pct_started": 81.2,
           "bye_weeks": [
             11
           ],
@@ -11152,7 +11152,7 @@
           "avg_pts": 8.4,
           "proj_avg": 8.1,
           "pos_rank": 15,
-          "pct_owned": 86.0,
+          "pct_owned": 85.9,
           "pct_started": 47.4,
           "bye_weeks": [
             11
@@ -11378,7 +11378,7 @@
           "proj_avg": 2.1,
           "pos_rank": 4,
           "pct_owned": 69.2,
-          "pct_started": 47.1,
+          "pct_started": 47.0,
           "bye_weeks": [
             8
           ],
@@ -11468,7 +11468,7 @@
           "proj_avg": 21.4,
           "pos_rank": 2,
           "pct_owned": 99.9,
-          "pct_started": 29.9,
+          "pct_started": 29.6,
           "bye_weeks": [
             14
           ],
@@ -11615,7 +11615,7 @@
           "proj_avg": 10.8,
           "pos_rank": 32,
           "pct_owned": 66.3,
-          "pct_started": 20.7,
+          "pct_started": 20.9,
           "bye_weeks": [
             8
           ],
@@ -11759,7 +11759,7 @@
           "proj_avg": 10.8,
           "pos_rank": 31,
           "pct_owned": 96.2,
-          "pct_started": 74.9,
+          "pct_started": 75.1,
           "bye_weeks": [
             10
           ],
@@ -11895,7 +11895,7 @@
           "proj_avg": 9.8,
           "pos_rank": 29,
           "pct_owned": 43.0,
-          "pct_started": 15.5,
+          "pct_started": 15.6,
           "bye_weeks": [
             13
           ],
@@ -12041,8 +12041,8 @@
           "avg_pts": 7.0,
           "proj_avg": 9.0,
           "pos_rank": 76,
-          "pct_owned": 53.2,
-          "pct_started": 10.5,
+          "pct_owned": 53.3,
+          "pct_started": 10.6,
           "bye_weeks": [
             8
           ],
@@ -12159,7 +12159,7 @@
           "proj_avg": 8.7,
           "pos_rank": 46,
           "pct_owned": 25.0,
-          "pct_started": 6.4,
+          "pct_started": 6.5,
           "bye_weeks": [
             8
           ],
@@ -12286,7 +12286,7 @@
       "points_against": 1538.2,
       "standing": 8,
       "streak": "W1",
-      "playoff_pct": 55.5,
+      "playoff_pct": 55.9,
       "outcomes": [
         "L",
         "W",
@@ -12359,8 +12359,8 @@
           "avg_pts": 7.9,
           "proj_avg": 1.7,
           "pos_rank": 6,
-          "pct_owned": 81.9,
-          "pct_started": 73.2,
+          "pct_owned": 82.1,
+          "pct_started": 73.5,
           "bye_weeks": [
             10
           ],
@@ -12449,7 +12449,7 @@
           "proj_avg": 18.4,
           "pos_rank": 19,
           "pct_owned": 93.2,
-          "pct_started": 52.6,
+          "pct_started": 52.5,
           "bye_weeks": [
             7
           ],
@@ -12583,7 +12583,7 @@
           "avg_pts": 7.4,
           "proj_avg": 15.4,
           "pos_rank": 40,
-          "pct_owned": 26.3,
+          "pct_owned": 26.4,
           "pct_started": 15.7,
           "bye_weeks": [
             11
@@ -12687,7 +12687,7 @@
           "proj_avg": 14.3,
           "pos_rank": 10,
           "pct_owned": 98.1,
-          "pct_started": 87.2,
+          "pct_started": 87.3,
           "bye_weeks": [
             5
           ],
@@ -12947,7 +12947,7 @@
           "proj_avg": 11.4,
           "pos_rank": 26,
           "pct_owned": 77.0,
-          "pct_started": 39.2,
+          "pct_started": 39.4,
           "bye_weeks": [
             11
           ],
@@ -13088,8 +13088,8 @@
           "avg_pts": 12.2,
           "proj_avg": 6.7,
           "pos_rank": 21,
-          "pct_owned": 80.8,
-          "pct_started": 11.5,
+          "pct_owned": 80.7,
+          "pct_started": 11.4,
           "bye_weeks": [
             5
           ],
@@ -13362,7 +13362,7 @@
           "proj_avg": 9.8,
           "pos_rank": 7,
           "pct_owned": 43.9,
-          "pct_started": 35.6,
+          "pct_started": 35.5,
           "bye_weeks": [
             7
           ],
@@ -13451,7 +13451,7 @@
           "proj_avg": 8.8,
           "pos_rank": 13,
           "pct_owned": 26.4,
-          "pct_started": 13.7,
+          "pct_started": 13.6,
           "bye_weeks": [
             5
           ],
@@ -13578,7 +13578,7 @@
           "proj_avg": 18.1,
           "pos_rank": 10,
           "pct_owned": 97.5,
-          "pct_started": 78.8,
+          "pct_started": 78.5,
           "bye_weeks": [
             10
           ],
@@ -13939,8 +13939,8 @@
           "avg_pts": 6.9,
           "proj_avg": 6.8,
           "pos_rank": 73,
-          "pct_owned": 7.0,
-          "pct_started": 1.5,
+          "pct_owned": 6.9,
+          "pct_started": 1.4,
           "bye_weeks": [
             7
           ],
@@ -14059,7 +14059,7 @@
           "proj_avg": 23.3,
           "pos_rank": 8,
           "pct_owned": 99.9,
-          "pct_started": 91.7,
+          "pct_started": 91.8,
           "bye_weeks": [
             5
           ],
@@ -14201,8 +14201,8 @@
           "avg_pts": 7.2,
           "proj_avg": 8.7,
           "pos_rank": 30,
-          "pct_owned": 63.4,
-          "pct_started": 36.5,
+          "pct_owned": 63.3,
+          "pct_started": 36.4,
           "bye_weeks": [
             7
           ],
@@ -14323,7 +14323,7 @@
           "proj_avg": 18.4,
           "pos_rank": 19,
           "pct_owned": 93.2,
-          "pct_started": 52.6,
+          "pct_started": 52.5,
           "bye_weeks": [
             7
           ],
@@ -14459,7 +14459,7 @@
           "proj_avg": 23.3,
           "pos_rank": 8,
           "pct_owned": 99.9,
-          "pct_started": 91.7,
+          "pct_started": 91.8,
           "bye_weeks": [
             5
           ],
@@ -14733,7 +14733,7 @@
           "proj_avg": 14.3,
           "pos_rank": 10,
           "pct_owned": 98.1,
-          "pct_started": 87.2,
+          "pct_started": 87.3,
           "bye_weeks": [
             5
           ],
@@ -14863,7 +14863,7 @@
           "proj_avg": 11.4,
           "pos_rank": 26,
           "pct_owned": 77.0,
-          "pct_started": 39.2,
+          "pct_started": 39.4,
           "bye_weeks": [
             11
           ],
@@ -15005,8 +15005,8 @@
           "avg_pts": 7.2,
           "proj_avg": 8.7,
           "pos_rank": 30,
-          "pct_owned": 63.4,
-          "pct_started": 36.5,
+          "pct_owned": 63.3,
+          "pct_started": 36.4,
           "bye_weeks": [
             7
           ],
@@ -15126,7 +15126,7 @@
           "proj_avg": 9.8,
           "pos_rank": 7,
           "pct_owned": 43.9,
-          "pct_started": 35.6,
+          "pct_started": 35.5,
           "bye_weeks": [
             7
           ],
@@ -15215,8 +15215,8 @@
           "avg_pts": 7.9,
           "proj_avg": 1.7,
           "pos_rank": 6,
-          "pct_owned": 81.9,
-          "pct_started": 73.2,
+          "pct_owned": 82.1,
+          "pct_started": 73.5,
           "bye_weeks": [
             10
           ],
@@ -15306,7 +15306,7 @@
           "proj_avg": 18.1,
           "pos_rank": 10,
           "pct_owned": 97.5,
-          "pct_started": 78.8,
+          "pct_started": 78.5,
           "bye_weeks": [
             10
           ],
@@ -15460,7 +15460,7 @@
           "avg_pts": 7.4,
           "proj_avg": 15.4,
           "pos_rank": 40,
-          "pct_owned": 26.3,
+          "pct_owned": 26.4,
           "pct_started": 15.7,
           "bye_weeks": [
             11
@@ -15828,7 +15828,7 @@
           "proj_avg": 8.8,
           "pos_rank": 13,
           "pct_owned": 26.4,
-          "pct_started": 13.7,
+          "pct_started": 13.6,
           "bye_weeks": [
             5
           ],
@@ -15954,8 +15954,8 @@
           "avg_pts": 6.9,
           "proj_avg": 6.8,
           "pos_rank": 73,
-          "pct_owned": 7.0,
-          "pct_started": 1.5,
+          "pct_owned": 6.9,
+          "pct_started": 1.4,
           "bye_weeks": [
             7
           ],
@@ -16073,8 +16073,8 @@
           "avg_pts": 12.2,
           "proj_avg": 6.7,
           "pos_rank": 21,
-          "pct_owned": 80.8,
-          "pct_started": 11.5,
+          "pct_owned": 80.7,
+          "pct_started": 11.4,
           "bye_weeks": [
             5
           ],
@@ -16286,8 +16286,8 @@
           "avg_pts": 6.0,
           "proj_avg": 1.9,
           "pos_rank": 13,
-          "pct_owned": 61.2,
-          "pct_started": 42.8,
+          "pct_owned": 61.1,
+          "pct_started": 42.7,
           "bye_weeks": [
             7
           ],
@@ -16850,7 +16850,7 @@
           "proj_avg": 11.3,
           "pos_rank": 50,
           "pct_owned": 87.2,
-          "pct_started": 53.1,
+          "pct_started": 53.2,
           "bye_weeks": [
             7
           ],
@@ -17161,7 +17161,7 @@
           "proj_avg": 16.7,
           "pos_rank": 7,
           "pct_owned": 87.9,
-          "pct_started": 37.0,
+          "pct_started": 36.9,
           "bye_weeks": [
             11
           ],
@@ -17301,7 +17301,7 @@
           "proj_avg": 16.3,
           "pos_rank": 9,
           "pct_owned": 99.5,
-          "pct_started": 84.0,
+          "pct_started": 84.3,
           "bye_weeks": [
             13
           ],
@@ -17828,7 +17828,7 @@
           "proj_avg": 12.5,
           "pos_rank": 20,
           "pct_owned": 93.4,
-          "pct_started": 70.9,
+          "pct_started": 71.0,
           "bye_weeks": [
             6
           ],
@@ -17963,7 +17963,7 @@
           "proj_avg": 14.9,
           "pos_rank": 5,
           "pct_owned": 97.5,
-          "pct_started": 77.6,
+          "pct_started": 77.8,
           "bye_weeks": [
             11
           ],
@@ -18095,7 +18095,7 @@
           "proj_avg": 13.7,
           "pos_rank": 19,
           "pct_owned": 96.9,
-          "pct_started": 65.8,
+          "pct_started": 65.7,
           "bye_weeks": [
             6
           ],
@@ -18245,8 +18245,8 @@
           "avg_pts": 17.6,
           "proj_avg": 16.1,
           "pos_rank": 11,
-          "pct_owned": 74.8,
-          "pct_started": 39.1,
+          "pct_owned": 74.9,
+          "pct_started": 39.2,
           "bye_weeks": [
             5
           ],
@@ -18389,7 +18389,7 @@
           "proj_avg": 16.7,
           "pos_rank": 7,
           "pct_owned": 87.9,
-          "pct_started": 37.0,
+          "pct_started": 36.9,
           "bye_weeks": [
             11
           ],
@@ -18686,7 +18686,7 @@
           "proj_avg": 16.3,
           "pos_rank": 9,
           "pct_owned": 99.5,
-          "pct_started": 84.0,
+          "pct_started": 84.3,
           "bye_weeks": [
             13
           ],
@@ -18842,7 +18842,7 @@
           "proj_avg": 14.9,
           "pos_rank": 5,
           "pct_owned": 97.5,
-          "pct_started": 77.6,
+          "pct_started": 77.8,
           "bye_weeks": [
             11
           ],
@@ -18975,7 +18975,7 @@
           "proj_avg": 12.5,
           "pos_rank": 20,
           "pct_owned": 93.4,
-          "pct_started": 70.9,
+          "pct_started": 71.0,
           "bye_weeks": [
             6
           ],
@@ -19332,8 +19332,8 @@
           "avg_pts": 6.0,
           "proj_avg": 1.9,
           "pos_rank": 13,
-          "pct_owned": 61.2,
-          "pct_started": 42.8,
+          "pct_owned": 61.1,
+          "pct_started": 42.7,
           "bye_weeks": [
             7
           ],
@@ -19423,7 +19423,7 @@
           "proj_avg": 13.7,
           "pos_rank": 19,
           "pct_owned": 96.9,
-          "pct_started": 65.8,
+          "pct_started": 65.7,
           "bye_weeks": [
             6
           ],
@@ -19700,8 +19700,8 @@
           "avg_pts": 17.6,
           "proj_avg": 16.1,
           "pos_rank": 11,
-          "pct_owned": 74.8,
-          "pct_started": 39.1,
+          "pct_owned": 74.9,
+          "pct_started": 39.2,
           "bye_weeks": [
             5
           ],
@@ -19842,7 +19842,7 @@
           "proj_avg": 11.3,
           "pos_rank": 50,
           "pct_owned": 87.2,
-          "pct_started": 53.1,
+          "pct_started": 53.2,
           "bye_weeks": [
             7
           ],
@@ -20409,7 +20409,7 @@
       "points_against": 1458.4,
       "standing": 9,
       "streak": "L1",
-      "playoff_pct": 30.9,
+      "playoff_pct": 33.8,
       "outcomes": [
         "W",
         "L",
@@ -20482,7 +20482,7 @@
           "avg_pts": 7.2,
           "proj_avg": 2.2,
           "pos_rank": 7,
-          "pct_owned": 57.9,
+          "pct_owned": 57.8,
           "pct_started": 36.3,
           "bye_weeks": [
             5
@@ -20665,8 +20665,8 @@
           "avg_pts": 8.2,
           "proj_avg": 1.8,
           "pos_rank": 5,
-          "pct_owned": 60.0,
-          "pct_started": 45.1,
+          "pct_owned": 59.9,
+          "pct_started": 45.0,
           "bye_weeks": [
             10
           ],
@@ -20844,7 +20844,7 @@
           "proj_avg": 17.4,
           "pos_rank": 17,
           "pct_owned": 91.3,
-          "pct_started": 71.4,
+          "pct_started": 71.5,
           "bye_weeks": [
             11
           ],
@@ -20991,8 +20991,8 @@
           "avg_pts": 7.9,
           "proj_avg": 9.5,
           "pos_rank": 53,
-          "pct_owned": 46.1,
-          "pct_started": 24.2,
+          "pct_owned": 47.1,
+          "pct_started": 25.2,
           "bye_weeks": [
             11
           ],
@@ -21111,8 +21111,8 @@
           "avg_pts": 11.6,
           "proj_avg": 12.8,
           "pos_rank": 26,
-          "pct_owned": 91.7,
-          "pct_started": 42.5,
+          "pct_owned": 91.6,
+          "pct_started": 41.0,
           "bye_weeks": [
             11
           ],
@@ -21258,7 +21258,7 @@
           "avg_pts": 10.4,
           "proj_avg": 8.8,
           "pos_rank": 29,
-          "pct_owned": 50.7,
+          "pct_owned": 50.8,
           "pct_started": 15.5,
           "bye_weeks": [
             8
@@ -21390,8 +21390,8 @@
           "avg_pts": 9.5,
           "proj_avg": 0.0,
           "pos_rank": 42,
-          "pct_owned": 60.4,
-          "pct_started": 11.8,
+          "pct_owned": 60.2,
+          "pct_started": 11.6,
           "bye_weeks": [
             8
           ],
@@ -21516,8 +21516,8 @@
           "avg_pts": 17.8,
           "proj_avg": 18.3,
           "pos_rank": 10,
-          "pct_owned": 94.0,
-          "pct_started": 48.6,
+          "pct_owned": 93.9,
+          "pct_started": 48.4,
           "bye_weeks": [
             7
           ],
@@ -21664,7 +21664,7 @@
           "proj_avg": 14.2,
           "pos_rank": 19,
           "pct_owned": 98.9,
-          "pct_started": 87.7,
+          "pct_started": 87.8,
           "bye_weeks": [
             8
           ],
@@ -21933,7 +21933,7 @@
           "proj_avg": 14.2,
           "pos_rank": 1,
           "pct_owned": 99.8,
-          "pct_started": 32.4,
+          "pct_started": 32.1,
           "bye_weeks": [
             14
           ],
@@ -22326,8 +22326,8 @@
           "avg_pts": 20.1,
           "proj_avg": 19.5,
           "pos_rank": 5,
-          "pct_owned": 90.3,
-          "pct_started": 65.6,
+          "pct_owned": 90.4,
+          "pct_started": 65.7,
           "bye_weeks": [
             8
           ],
@@ -22477,8 +22477,8 @@
           "avg_pts": 20.1,
           "proj_avg": 19.5,
           "pos_rank": 5,
-          "pct_owned": 90.3,
-          "pct_started": 65.6,
+          "pct_owned": 90.4,
+          "pct_started": 65.7,
           "bye_weeks": [
             8
           ],
@@ -22628,7 +22628,7 @@
           "proj_avg": 17.4,
           "pos_rank": 17,
           "pct_owned": 91.3,
-          "pct_started": 71.4,
+          "pct_started": 71.5,
           "bye_weeks": [
             11
           ],
@@ -22776,8 +22776,8 @@
           "avg_pts": 11.6,
           "proj_avg": 12.8,
           "pos_rank": 26,
-          "pct_owned": 91.7,
-          "pct_started": 42.5,
+          "pct_owned": 91.6,
+          "pct_started": 41.0,
           "bye_weeks": [
             11
           ],
@@ -23066,7 +23066,7 @@
           "proj_avg": 14.2,
           "pos_rank": 19,
           "pct_owned": 98.9,
-          "pct_started": 87.7,
+          "pct_started": 87.8,
           "bye_weeks": [
             8
           ],
@@ -23195,7 +23195,7 @@
           "proj_avg": 14.2,
           "pos_rank": 1,
           "pct_owned": 99.8,
-          "pct_started": 32.4,
+          "pct_started": 32.1,
           "bye_weeks": [
             14
           ],
@@ -23427,7 +23427,7 @@
           "avg_pts": 7.2,
           "proj_avg": 2.2,
           "pos_rank": 7,
-          "pct_owned": 57.9,
+          "pct_owned": 57.8,
           "pct_started": 36.3,
           "bye_weeks": [
             5
@@ -23517,8 +23517,8 @@
           "avg_pts": 7.9,
           "proj_avg": 9.5,
           "pos_rank": 53,
-          "pct_owned": 46.1,
-          "pct_started": 24.2,
+          "pct_owned": 47.1,
+          "pct_started": 25.2,
           "bye_weeks": [
             11
           ],
@@ -23640,8 +23640,8 @@
           "avg_pts": 17.8,
           "proj_avg": 18.3,
           "pos_rank": 10,
-          "pct_owned": 94.0,
-          "pct_started": 48.6,
+          "pct_owned": 93.9,
+          "pct_started": 48.4,
           "bye_weeks": [
             7
           ],
@@ -23787,7 +23787,7 @@
           "avg_pts": 10.4,
           "proj_avg": 8.8,
           "pos_rank": 29,
-          "pct_owned": 50.7,
+          "pct_owned": 50.8,
           "pct_started": 15.5,
           "bye_weeks": [
             8
@@ -24172,8 +24172,8 @@
           "avg_pts": 8.2,
           "proj_avg": 1.8,
           "pos_rank": 5,
-          "pct_owned": 60.0,
-          "pct_started": 45.1,
+          "pct_owned": 59.9,
+          "pct_started": 45.0,
           "bye_weeks": [
             10
           ],
@@ -24355,8 +24355,8 @@
           "avg_pts": 9.5,
           "proj_avg": 0.0,
           "pos_rank": 42,
-          "pct_owned": 60.4,
-          "pct_started": 11.8,
+          "pct_owned": 60.2,
+          "pct_started": 11.6,
           "bye_weeks": [
             8
           ],
@@ -24550,8 +24550,8 @@
           "avg_pts": 6.5,
           "proj_avg": 1.9,
           "pos_rank": 11,
-          "pct_owned": 70.6,
-          "pct_started": 55.1,
+          "pct_owned": 70.7,
+          "pct_started": 55.2,
           "bye_weeks": [
             7
           ],
@@ -24640,7 +24640,7 @@
           "proj_avg": 1.5,
           "pos_rank": 21,
           "pct_owned": 38.4,
-          "pct_started": 24.9,
+          "pct_started": 25.0,
           "bye_weeks": [
             13
           ],
@@ -24729,7 +24729,7 @@
           "proj_avg": 11.0,
           "pos_rank": 36,
           "pct_owned": 68.3,
-          "pct_started": 24.1,
+          "pct_started": 24.3,
           "bye_weeks": [
             10
           ],
@@ -24853,8 +24853,8 @@
           "avg_pts": 11.7,
           "proj_avg": 9.7,
           "pos_rank": 52,
-          "pct_owned": 42.2,
-          "pct_started": 14.7,
+          "pct_owned": 42.3,
+          "pct_started": 14.8,
           "bye_weeks": [
             10
           ],
@@ -24970,7 +24970,7 @@
           "proj_avg": 9.7,
           "pos_rank": 18,
           "pct_owned": 85.4,
-          "pct_started": 18.8,
+          "pct_started": 18.7,
           "bye_weeks": [
             10
           ],
@@ -25235,8 +25235,8 @@
           "avg_pts": 16.0,
           "proj_avg": 17.0,
           "pos_rank": 12,
-          "pct_owned": 53.0,
-          "pct_started": 35.4,
+          "pct_owned": 53.1,
+          "pct_started": 35.5,
           "bye_weeks": [
             9
           ],
@@ -25385,7 +25385,7 @@
           "avg_pts": 8.0,
           "proj_avg": 7.4,
           "pos_rank": 48,
-          "pct_owned": 44.2,
+          "pct_owned": 44.1,
           "pct_started": 7.3,
           "bye_weeks": [
             10
@@ -25515,7 +25515,7 @@
           "proj_avg": 17.1,
           "pos_rank": 9,
           "pct_owned": 94.1,
-          "pct_started": 74.4,
+          "pct_started": 74.5,
           "bye_weeks": [
             6
           ],
@@ -26190,7 +26190,7 @@
           "avg_pts": 5.6,
           "proj_avg": 7.5,
           "pos_rank": 31,
-          "pct_owned": 26.4,
+          "pct_owned": 26.5,
           "pct_started": 18.9,
           "bye_weeks": [
             10
@@ -26464,8 +26464,8 @@
           "avg_pts": 8.7,
           "proj_avg": 7.9,
           "pos_rank": 17,
-          "pct_owned": 44.0,
-          "pct_started": 12.0,
+          "pct_owned": 44.2,
+          "pct_started": 12.2,
           "bye_weeks": [
             7
           ],
@@ -26589,7 +26589,7 @@
           "proj_avg": 13.7,
           "pos_rank": 13,
           "pct_owned": 98.4,
-          "pct_started": 73.2,
+          "pct_started": 73.5,
           "bye_weeks": [
             13
           ],
@@ -26726,7 +26726,7 @@
           "proj_avg": 17.1,
           "pos_rank": 9,
           "pct_owned": 94.1,
-          "pct_started": 74.4,
+          "pct_started": 74.5,
           "bye_weeks": [
             6
           ],
@@ -27312,7 +27312,7 @@
           "proj_avg": 13.7,
           "pos_rank": 13,
           "pct_owned": 98.4,
-          "pct_started": 73.2,
+          "pct_started": 73.5,
           "bye_weeks": [
             13
           ],
@@ -27447,8 +27447,8 @@
           "avg_pts": 8.7,
           "proj_avg": 7.9,
           "pos_rank": 17,
-          "pct_owned": 44.0,
-          "pct_started": 12.0,
+          "pct_owned": 44.2,
+          "pct_started": 12.2,
           "bye_weeks": [
             7
           ],
@@ -27662,8 +27662,8 @@
           "avg_pts": 6.5,
           "proj_avg": 1.9,
           "pos_rank": 11,
-          "pct_owned": 70.6,
-          "pct_started": 55.1,
+          "pct_owned": 70.7,
+          "pct_started": 55.2,
           "bye_weeks": [
             7
           ],
@@ -27898,8 +27898,8 @@
           "avg_pts": 16.0,
           "proj_avg": 17.0,
           "pos_rank": 12,
-          "pct_owned": 53.0,
-          "pct_started": 35.4,
+          "pct_owned": 53.1,
+          "pct_started": 35.5,
           "bye_weeks": [
             9
           ],
@@ -28049,7 +28049,7 @@
           "proj_avg": 11.0,
           "pos_rank": 36,
           "pct_owned": 68.3,
-          "pct_started": 24.1,
+          "pct_started": 24.3,
           "bye_weeks": [
             10
           ],
@@ -28332,8 +28332,8 @@
           "avg_pts": 11.7,
           "proj_avg": 9.7,
           "pos_rank": 52,
-          "pct_owned": 42.2,
-          "pct_started": 14.7,
+          "pct_owned": 42.3,
+          "pct_started": 14.8,
           "bye_weeks": [
             10
           ],
@@ -28448,7 +28448,7 @@
           "avg_pts": 5.6,
           "proj_avg": 7.5,
           "pos_rank": 31,
-          "pct_owned": 26.4,
+          "pct_owned": 26.5,
           "pct_started": 18.9,
           "bye_weeks": [
             10
@@ -28568,7 +28568,7 @@
           "avg_pts": 8.0,
           "proj_avg": 7.4,
           "pos_rank": 48,
-          "pct_owned": 44.2,
+          "pct_owned": 44.1,
           "pct_started": 7.3,
           "bye_weeks": [
             10
@@ -28698,7 +28698,7 @@
           "proj_avg": 9.7,
           "pos_rank": 18,
           "pct_owned": 85.4,
-          "pct_started": 18.8,
+          "pct_started": 18.7,
           "bye_weeks": [
             10
           ],
@@ -28821,7 +28821,7 @@
           "proj_avg": 1.5,
           "pos_rank": 21,
           "pct_owned": 38.4,
-          "pct_started": 24.9,
+          "pct_started": 25.0,
           "bye_weeks": [
             13
           ],
@@ -28905,7 +28905,7 @@
       "points_against": 1391.5,
       "standing": 10,
       "streak": "W1",
-      "playoff_pct": 17.0,
+      "playoff_pct": 17.8,
       "outcomes": [
         "L",
         "L",
@@ -28978,8 +28978,8 @@
           "avg_pts": 6.4,
           "proj_avg": 2.0,
           "pos_rank": 12,
-          "pct_owned": 64.3,
-          "pct_started": 56.9,
+          "pct_owned": 64.5,
+          "pct_started": 57.1,
           "bye_weeks": [
             11
           ],
@@ -29191,7 +29191,7 @@
           "proj_avg": 15.2,
           "pos_rank": 15,
           "pct_owned": 98.9,
-          "pct_started": 75.2,
+          "pct_started": 75.3,
           "bye_weeks": [
             8
           ],
@@ -29318,7 +29318,7 @@
           "avg_pts": 10.8,
           "proj_avg": 10.9,
           "pos_rank": 2,
-          "pct_owned": 94.7,
+          "pct_owned": 94.8,
           "pct_started": 90.9,
           "bye_weeks": [
             7
@@ -29408,7 +29408,7 @@
           "proj_avg": 10.7,
           "pos_rank": 6,
           "pct_owned": 93.2,
-          "pct_started": 70.3,
+          "pct_started": 70.4,
           "bye_weeks": [
             11
           ],
@@ -29538,7 +29538,7 @@
           "proj_avg": 9.3,
           "pos_rank": 38,
           "pct_owned": 76.1,
-          "pct_started": 26.3,
+          "pct_started": 26.5,
           "bye_weeks": [
             10
           ],
@@ -30420,7 +30420,7 @@
           "proj_avg": 12.4,
           "pos_rank": 2,
           "pct_owned": 97.6,
-          "pct_started": 79.5,
+          "pct_started": 79.4,
           "bye_weeks": [
             8
           ],
@@ -30678,7 +30678,7 @@
           "proj_avg": 11.4,
           "pos_rank": 35,
           "pct_owned": 79.2,
-          "pct_started": 32.1,
+          "pct_started": 32.2,
           "bye_weeks": [
             5
           ],
@@ -31237,7 +31237,7 @@
           "proj_avg": 9.3,
           "pos_rank": 38,
           "pct_owned": 76.1,
-          "pct_started": 26.3,
+          "pct_started": 26.5,
           "bye_weeks": [
             10
           ],
@@ -31360,7 +31360,7 @@
           "proj_avg": 15.2,
           "pos_rank": 15,
           "pct_owned": 98.9,
-          "pct_started": 75.2,
+          "pct_started": 75.3,
           "bye_weeks": [
             8
           ],
@@ -31617,7 +31617,7 @@
           "proj_avg": 12.4,
           "pos_rank": 2,
           "pct_owned": 97.6,
-          "pct_started": 79.5,
+          "pct_started": 79.4,
           "bye_weeks": [
             8
           ],
@@ -31748,7 +31748,7 @@
           "avg_pts": 10.8,
           "proj_avg": 10.9,
           "pos_rank": 2,
-          "pct_owned": 94.7,
+          "pct_owned": 94.8,
           "pct_started": 90.9,
           "bye_weeks": [
             7
@@ -31838,8 +31838,8 @@
           "avg_pts": 6.4,
           "proj_avg": 2.0,
           "pos_rank": 12,
-          "pct_owned": 64.3,
-          "pct_started": 56.9,
+          "pct_owned": 64.5,
+          "pct_started": 57.1,
           "bye_weeks": [
             11
           ],
@@ -32062,7 +32062,7 @@
           "proj_avg": 11.4,
           "pos_rank": 35,
           "pct_owned": 79.2,
-          "pct_started": 32.1,
+          "pct_started": 32.2,
           "bye_weeks": [
             5
           ],
@@ -32199,7 +32199,7 @@
           "proj_avg": 10.7,
           "pos_rank": 6,
           "pct_owned": 93.2,
-          "pct_started": 70.3,
+          "pct_started": 70.4,
           "bye_weeks": [
             11
           ],
@@ -32878,7 +32878,7 @@
           "proj_avg": 2.2,
           "pos_rank": 2,
           "pct_owned": 85.6,
-          "pct_started": 62.3,
+          "pct_started": 62.2,
           "bye_weeks": [
             9
           ],
@@ -33061,7 +33061,7 @@
           "proj_avg": 11.8,
           "pos_rank": 27,
           "pct_owned": 93.3,
-          "pct_started": 75.7,
+          "pct_started": 75.8,
           "bye_weeks": [
             7
           ],
@@ -33202,8 +33202,8 @@
           "avg_pts": 5.1,
           "proj_avg": 6.8,
           "pos_rank": 78,
-          "pct_owned": 21.7,
-          "pct_started": 7.0,
+          "pct_owned": 21.8,
+          "pct_started": 7.1,
           "bye_weeks": [
             11
           ],
@@ -33321,8 +33321,8 @@
           "avg_pts": 8.5,
           "proj_avg": 16.3,
           "pos_rank": 38,
-          "pct_owned": 45.8,
-          "pct_started": 25.9,
+          "pct_owned": 46.0,
+          "pct_started": 26.1,
           "bye_weeks": [
             13
           ],
@@ -33496,7 +33496,7 @@
           "proj_avg": 18.9,
           "pos_rank": 2,
           "pct_owned": 94.7,
-          "pct_started": 22.6,
+          "pct_started": 22.3,
           "bye_weeks": [
             14
           ],
@@ -33893,8 +33893,8 @@
           "avg_pts": 10.3,
           "proj_avg": 11.1,
           "pos_rank": 31,
-          "pct_owned": 81.1,
-          "pct_started": 28.6,
+          "pct_owned": 81.2,
+          "pct_started": 29.2,
           "bye_weeks": [
             7
           ],
@@ -34024,7 +34024,7 @@
           "proj_avg": 14.2,
           "pos_rank": 11,
           "pct_owned": 98.5,
-          "pct_started": 64.8,
+          "pct_started": 65.1,
           "bye_weeks": [
             6
           ],
@@ -34148,7 +34148,7 @@
           "proj_avg": 11.8,
           "pos_rank": 44,
           "pct_owned": 88.1,
-          "pct_started": 54.9,
+          "pct_started": 55.0,
           "bye_weeks": [
             8
           ],
@@ -34270,7 +34270,7 @@
           "proj_avg": 9.6,
           "pos_rank": 20,
           "pct_owned": 74.0,
-          "pct_started": 36.6,
+          "pct_started": 36.4,
           "bye_weeks": [
             11
           ],
@@ -34396,7 +34396,7 @@
           "proj_avg": 14.8,
           "pos_rank": 8,
           "pct_owned": 98.6,
-          "pct_started": 27.3,
+          "pct_started": 27.0,
           "bye_weeks": [
             14
           ],
@@ -34531,7 +34531,7 @@
           "avg_pts": 4.6,
           "proj_avg": 15.5,
           "pos_rank": 50,
-          "pct_owned": 11.0,
+          "pct_owned": 11.1,
           "pct_started": 5.9,
           "bye_weeks": [
             13
@@ -34789,7 +34789,7 @@
           "proj_avg": 15.7,
           "pos_rank": 48,
           "pct_owned": 91.1,
-          "pct_started": 77.1,
+          "pct_started": 77.2,
           "bye_weeks": [
             11
           ],
@@ -34902,8 +34902,8 @@
           "avg_pts": 8.5,
           "proj_avg": 16.3,
           "pos_rank": 38,
-          "pct_owned": 45.8,
-          "pct_started": 25.9,
+          "pct_owned": 46.0,
+          "pct_started": 26.1,
           "bye_weeks": [
             13
           ],
@@ -35166,7 +35166,7 @@
           "proj_avg": 15.7,
           "pos_rank": 48,
           "pct_owned": 91.1,
-          "pct_started": 77.1,
+          "pct_started": 77.2,
           "bye_weeks": [
             11
           ],
@@ -35279,7 +35279,7 @@
           "proj_avg": 14.2,
           "pos_rank": 11,
           "pct_owned": 98.5,
-          "pct_started": 64.8,
+          "pct_started": 65.1,
           "bye_weeks": [
             6
           ],
@@ -35404,7 +35404,7 @@
           "proj_avg": 14.8,
           "pos_rank": 8,
           "pct_owned": 98.6,
-          "pct_started": 27.3,
+          "pct_started": 27.0,
           "bye_weeks": [
             14
           ],
@@ -35541,7 +35541,7 @@
           "proj_avg": 9.6,
           "pos_rank": 20,
           "pct_owned": 74.0,
-          "pct_started": 36.6,
+          "pct_started": 36.4,
           "bye_weeks": [
             11
           ],
@@ -35763,7 +35763,7 @@
           "proj_avg": 2.2,
           "pos_rank": 2,
           "pct_owned": 85.6,
-          "pct_started": 62.3,
+          "pct_started": 62.2,
           "bye_weeks": [
             9
           ],
@@ -35853,7 +35853,7 @@
           "proj_avg": 11.8,
           "pos_rank": 44,
           "pct_owned": 88.1,
-          "pct_started": 54.9,
+          "pct_started": 55.0,
           "bye_weeks": [
             8
           ],
@@ -35977,7 +35977,7 @@
           "avg_pts": 4.6,
           "proj_avg": 15.5,
           "pos_rank": 50,
-          "pct_owned": 11.0,
+          "pct_owned": 11.1,
           "pct_started": 5.9,
           "bye_weeks": [
             13
@@ -36082,7 +36082,7 @@
           "proj_avg": 18.9,
           "pos_rank": 2,
           "pct_owned": 94.7,
-          "pct_started": 22.6,
+          "pct_started": 22.3,
           "bye_weeks": [
             14
           ],
@@ -36242,7 +36242,7 @@
           "proj_avg": 11.8,
           "pos_rank": 27,
           "pct_owned": 93.3,
-          "pct_started": 75.7,
+          "pct_started": 75.8,
           "bye_weeks": [
             7
           ],
@@ -36383,8 +36383,8 @@
           "avg_pts": 10.3,
           "proj_avg": 11.1,
           "pos_rank": 31,
-          "pct_owned": 81.1,
-          "pct_started": 28.6,
+          "pct_owned": 81.2,
+          "pct_started": 29.2,
           "bye_weeks": [
             7
           ],
@@ -36820,8 +36820,8 @@
           "avg_pts": 6.7,
           "proj_avg": 2.2,
           "pos_rank": 10,
-          "pct_owned": 65.7,
-          "pct_started": 28.1,
+          "pct_owned": 65.6,
+          "pct_started": 28.0,
           "bye_weeks": [
             11
           ],
@@ -36909,8 +36909,8 @@
           "avg_pts": 7.1,
           "proj_avg": 5.5,
           "pos_rank": 36,
-          "pct_owned": 47.0,
-          "pct_started": 10.5,
+          "pct_owned": 46.8,
+          "pct_started": 10.4,
           "bye_weeks": [
             7
           ],
@@ -37163,7 +37163,7 @@
           "proj_avg": 10.9,
           "pos_rank": 28,
           "pct_owned": 91.8,
-          "pct_started": 27.5,
+          "pct_started": 27.6,
           "bye_weeks": [
             8
           ],
@@ -37297,7 +37297,7 @@
           "proj_avg": 8.6,
           "pos_rank": 14,
           "pct_owned": 91.4,
-          "pct_started": 50.6,
+          "pct_started": 50.7,
           "bye_weeks": [
             13
           ],
@@ -37426,8 +37426,8 @@
           "avg_pts": 8.0,
           "proj_avg": 10.5,
           "pos_rank": 49,
-          "pct_owned": 42.2,
-          "pct_started": 11.7,
+          "pct_owned": 42.1,
+          "pct_started": 11.6,
           "bye_weeks": [
             8
           ],
@@ -37553,8 +37553,8 @@
           "avg_pts": 5.9,
           "proj_avg": 6.7,
           "pos_rank": 70,
-          "pct_owned": 28.4,
-          "pct_started": 5.3,
+          "pct_owned": 28.5,
+          "pct_started": 5.5,
           "bye_weeks": [
             7
           ],
@@ -38223,8 +38223,8 @@
           "avg_pts": 7.2,
           "proj_avg": 0.0,
           "pos_rank": 40,
-          "pct_owned": 41.6,
-          "pct_started": 3.7,
+          "pct_owned": 41.5,
+          "pct_started": 3.6,
           "bye_weeks": [
             10
           ],
@@ -38362,7 +38362,7 @@
           "proj_avg": 17.1,
           "pos_rank": 5,
           "pct_owned": 98.9,
-          "pct_started": 25.5,
+          "pct_started": 25.2,
           "bye_weeks": [
             14
           ],
@@ -38530,7 +38530,7 @@
           "proj_avg": 7.7,
           "pos_rank": 22,
           "pct_owned": 66.8,
-          "pct_started": 8.1,
+          "pct_started": 7.9,
           "bye_weeks": [
             14
           ],
@@ -38687,8 +38687,8 @@
           "avg_pts": 8.2,
           "proj_avg": 9.4,
           "pos_rank": 20,
-          "pct_owned": 59.1,
-          "pct_started": 51.3,
+          "pct_owned": 59.2,
+          "pct_started": 51.4,
           "bye_weeks": [
             7
           ],
@@ -38777,7 +38777,7 @@
           "proj_avg": 16.0,
           "pos_rank": 16,
           "pct_owned": 96.1,
-          "pct_started": 31.9,
+          "pct_started": 30.1,
           "bye_weeks": [
             7
           ],
@@ -39051,7 +39051,7 @@
           "proj_avg": 17.1,
           "pos_rank": 5,
           "pct_owned": 98.9,
-          "pct_started": 25.5,
+          "pct_started": 25.2,
           "bye_weeks": [
             14
           ],
@@ -39220,7 +39220,7 @@
           "proj_avg": 10.9,
           "pos_rank": 28,
           "pct_owned": 91.8,
-          "pct_started": 27.5,
+          "pct_started": 27.6,
           "bye_weeks": [
             8
           ],
@@ -39494,7 +39494,7 @@
           "proj_avg": 16.0,
           "pos_rank": 16,
           "pct_owned": 96.1,
-          "pct_started": 31.9,
+          "pct_started": 30.1,
           "bye_weeks": [
             7
           ],
@@ -39623,7 +39623,7 @@
           "proj_avg": 8.6,
           "pos_rank": 14,
           "pct_owned": 91.4,
-          "pct_started": 50.6,
+          "pct_started": 50.7,
           "bye_weeks": [
             13
           ],
@@ -39753,8 +39753,8 @@
           "avg_pts": 8.2,
           "proj_avg": 9.4,
           "pos_rank": 20,
-          "pct_owned": 59.1,
-          "pct_started": 51.3,
+          "pct_owned": 59.2,
+          "pct_started": 51.4,
           "bye_weeks": [
             7
           ],
@@ -39843,8 +39843,8 @@
           "avg_pts": 6.7,
           "proj_avg": 2.2,
           "pos_rank": 10,
-          "pct_owned": 65.7,
-          "pct_started": 28.1,
+          "pct_owned": 65.6,
+          "pct_started": 28.0,
           "bye_weeks": [
             11
           ],
@@ -40184,8 +40184,8 @@
           "avg_pts": 8.0,
           "proj_avg": 10.5,
           "pos_rank": 49,
-          "pct_owned": 42.2,
-          "pct_started": 11.7,
+          "pct_owned": 42.1,
+          "pct_started": 11.6,
           "bye_weeks": [
             8
           ],
@@ -40451,7 +40451,7 @@
           "proj_avg": 7.7,
           "pos_rank": 22,
           "pct_owned": 66.8,
-          "pct_started": 8.1,
+          "pct_started": 7.9,
           "bye_weeks": [
             14
           ],
@@ -40608,8 +40608,8 @@
           "avg_pts": 7.1,
           "proj_avg": 5.5,
           "pos_rank": 36,
-          "pct_owned": 47.0,
-          "pct_started": 10.5,
+          "pct_owned": 46.8,
+          "pct_started": 10.4,
           "bye_weeks": [
             7
           ],
@@ -40743,8 +40743,8 @@
           "avg_pts": 7.2,
           "proj_avg": 0.0,
           "pos_rank": 40,
-          "pct_owned": 41.6,
-          "pct_started": 3.7,
+          "pct_owned": 41.5,
+          "pct_started": 3.6,
           "bye_weeks": [
             10
           ],
@@ -40877,7 +40877,7 @@
       "points_against": 1469.2,
       "standing": 6,
       "streak": "W2",
-      "playoff_pct": 64.7,
+      "playoff_pct": 63.0,
       "outcomes": [
         "W",
         "W",
@@ -40951,7 +40951,7 @@
           "proj_avg": 2.1,
           "pos_rank": 7,
           "pct_owned": 89.1,
-          "pct_started": 72.0,
+          "pct_started": 71.9,
           "bye_weeks": [
             10
           ],
@@ -41039,8 +41039,8 @@
           "avg_pts": 10.1,
           "proj_avg": 7.8,
           "pos_rank": 33,
-          "pct_owned": 38.6,
-          "pct_started": 5.6,
+          "pct_owned": 38.5,
+          "pct_started": 5.7,
           "bye_weeks": [
             13
           ],
@@ -41167,8 +41167,8 @@
           "avg_pts": 8.8,
           "proj_avg": 9.7,
           "pos_rank": 8,
-          "pct_owned": 86.9,
-          "pct_started": 41.6,
+          "pct_owned": 86.8,
+          "pct_started": 41.2,
           "bye_weeks": [
             14
           ],
@@ -41410,7 +41410,7 @@
           "avg_pts": 7.5,
           "proj_avg": 8.3,
           "pos_rank": 21,
-          "pct_owned": 61.6,
+          "pct_owned": 61.8,
           "pct_started": 44.2,
           "bye_weeks": [
             11
@@ -41548,7 +41548,7 @@
           "proj_avg": 12.3,
           "pos_rank": 18,
           "pct_owned": 91.5,
-          "pct_started": 64.3,
+          "pct_started": 64.4,
           "bye_weeks": [
             10
           ],
@@ -41802,8 +41802,8 @@
           "avg_pts": 10.6,
           "proj_avg": 10.0,
           "pos_rank": 3,
-          "pct_owned": 65.4,
-          "pct_started": 52.5,
+          "pct_owned": 65.5,
+          "pct_started": 52.7,
           "bye_weeks": [
             13
           ],
@@ -41892,7 +41892,7 @@
           "proj_avg": 15.7,
           "pos_rank": 11,
           "pct_owned": 98.6,
-          "pct_started": 78.7,
+          "pct_started": 79.0,
           "bye_weeks": [
             13
           ],
@@ -42558,7 +42558,7 @@
           "proj_avg": 10.2,
           "pos_rank": 45,
           "pct_owned": 58.6,
-          "pct_started": 10.1,
+          "pct_started": 10.0,
           "bye_weeks": [
             9
           ],
@@ -42689,7 +42689,7 @@
           "proj_avg": 13.4,
           "pos_rank": 21,
           "pct_owned": 96.3,
-          "pct_started": 58.2,
+          "pct_started": 58.4,
           "bye_weeks": [
             13
           ],
@@ -42970,7 +42970,7 @@
           "proj_avg": 5.6,
           "pos_rank": 55,
           "pct_owned": 12.2,
-          "pct_started": 4.3,
+          "pct_started": 4.4,
           "bye_weeks": [
             7
           ],
@@ -43264,7 +43264,7 @@
           "proj_avg": 15.7,
           "pos_rank": 11,
           "pct_owned": 98.6,
-          "pct_started": 78.7,
+          "pct_started": 79.0,
           "bye_weeks": [
             13
           ],
@@ -43575,7 +43575,7 @@
           "proj_avg": 13.4,
           "pos_rank": 21,
           "pct_owned": 96.3,
-          "pct_started": 58.2,
+          "pct_started": 58.4,
           "bye_weeks": [
             13
           ],
@@ -43701,7 +43701,7 @@
           "proj_avg": 12.3,
           "pos_rank": 18,
           "pct_owned": 91.5,
-          "pct_started": 64.3,
+          "pct_started": 64.4,
           "bye_weeks": [
             10
           ],
@@ -43964,8 +43964,8 @@
           "avg_pts": 10.6,
           "proj_avg": 10.0,
           "pos_rank": 3,
-          "pct_owned": 65.4,
-          "pct_started": 52.5,
+          "pct_owned": 65.5,
+          "pct_started": 52.7,
           "bye_weeks": [
             13
           ],
@@ -44055,7 +44055,7 @@
           "proj_avg": 2.1,
           "pos_rank": 7,
           "pct_owned": 89.1,
-          "pct_started": 72.0,
+          "pct_started": 71.9,
           "bye_weeks": [
             10
           ],
@@ -44532,7 +44532,7 @@
           "avg_pts": 7.5,
           "proj_avg": 8.3,
           "pos_rank": 21,
-          "pct_owned": 61.6,
+          "pct_owned": 61.8,
           "pct_started": 44.2,
           "bye_weeks": [
             11
@@ -44670,7 +44670,7 @@
           "proj_avg": 10.2,
           "pos_rank": 45,
           "pct_owned": 58.6,
-          "pct_started": 10.1,
+          "pct_started": 10.0,
           "bye_weeks": [
             9
           ],
@@ -44800,8 +44800,8 @@
           "avg_pts": 10.1,
           "proj_avg": 7.8,
           "pos_rank": 33,
-          "pct_owned": 38.6,
-          "pct_started": 5.6,
+          "pct_owned": 38.5,
+          "pct_started": 5.7,
           "bye_weeks": [
             13
           ],
@@ -44928,8 +44928,8 @@
           "avg_pts": 8.8,
           "proj_avg": 9.7,
           "pos_rank": 8,
-          "pct_owned": 86.9,
-          "pct_started": 41.6,
+          "pct_owned": 86.8,
+          "pct_started": 41.2,
           "bye_weeks": [
             14
           ],
@@ -45023,7 +45023,7 @@
           "proj_avg": 5.6,
           "pos_rank": 55,
           "pct_owned": 12.2,
-          "pct_started": 4.3,
+          "pct_started": 4.4,
           "bye_weeks": [
             7
           ],
@@ -45269,7 +45269,7 @@
       "points_against": 1349.0,
       "standing": 7,
       "streak": "L2",
-      "playoff_pct": 45.4,
+      "playoff_pct": 44.4,
       "outcomes": [
         "W",
         "W",
@@ -45431,8 +45431,8 @@
           "avg_pts": 4.4,
           "proj_avg": 1.0,
           "pos_rank": 21,
-          "pct_owned": 19.0,
-          "pct_started": 17.1,
+          "pct_owned": 19.2,
+          "pct_started": 17.3,
           "bye_weeks": [
             13
           ],
@@ -45520,8 +45520,8 @@
           "avg_pts": 9.1,
           "proj_avg": 9.9,
           "pos_rank": 13,
-          "pct_owned": 80.0,
-          "pct_started": 75.6,
+          "pct_owned": 80.1,
+          "pct_started": 75.7,
           "bye_weeks": [
             6
           ],
@@ -45874,7 +45874,7 @@
           "avg_pts": 12.3,
           "proj_avg": 11.2,
           "pos_rank": 5,
-          "pct_owned": 95.6,
+          "pct_owned": 95.7,
           "pct_started": 77.2,
           "bye_weeks": [
             5
@@ -46006,7 +46006,7 @@
           "proj_avg": 10.9,
           "pos_rank": 23,
           "pct_owned": 88.7,
-          "pct_started": 46.5,
+          "pct_started": 46.4,
           "bye_weeks": [
             7
           ],
@@ -46133,7 +46133,7 @@
           "proj_avg": 15.3,
           "pos_rank": 12,
           "pct_owned": 99.0,
-          "pct_started": 76.1,
+          "pct_started": 76.4,
           "bye_weeks": [
             13
           ],
@@ -46287,7 +46287,7 @@
           "avg_pts": 14.7,
           "proj_avg": 13.0,
           "pos_rank": 15,
-          "pct_owned": 73.7,
+          "pct_owned": 73.6,
           "pct_started": 14.8,
           "bye_weeks": [
             11
@@ -46426,8 +46426,8 @@
           "avg_pts": 9.0,
           "proj_avg": 7.3,
           "pos_rank": 24,
-          "pct_owned": 59.8,
-          "pct_started": 11.1,
+          "pct_owned": 59.7,
+          "pct_started": 11.0,
           "bye_weeks": [
             10
           ],
@@ -46546,7 +46546,7 @@
           "proj_avg": 16.3,
           "pos_rank": 41,
           "pct_owned": 83.1,
-          "pct_started": 26.6,
+          "pct_started": 26.7,
           "bye_weeks": [
             8
           ],
@@ -46677,8 +46677,8 @@
           "avg_pts": 6.2,
           "proj_avg": 2.9,
           "pos_rank": 52,
-          "pct_owned": 26.5,
-          "pct_started": 5.5,
+          "pct_owned": 26.3,
+          "pct_started": 5.4,
           "bye_weeks": [
             8
           ],
@@ -46939,7 +46939,7 @@
           "proj_avg": 14.8,
           "pos_rank": 16,
           "pct_owned": 94.5,
-          "pct_started": 63.3,
+          "pct_started": 63.2,
           "bye_weeks": [
             9
           ],
@@ -47513,7 +47513,7 @@
           "proj_avg": 15.3,
           "pos_rank": 12,
           "pct_owned": 99.0,
-          "pct_started": 76.1,
+          "pct_started": 76.4,
           "bye_weeks": [
             13
           ],
@@ -47669,7 +47669,7 @@
           "proj_avg": 14.8,
           "pos_rank": 16,
           "pct_owned": 94.5,
-          "pct_started": 63.3,
+          "pct_started": 63.2,
           "bye_weeks": [
             9
           ],
@@ -47952,7 +47952,7 @@
           "proj_avg": 16.3,
           "pos_rank": 41,
           "pct_owned": 83.1,
-          "pct_started": 26.6,
+          "pct_started": 26.7,
           "bye_weeks": [
             8
           ],
@@ -48084,7 +48084,7 @@
           "avg_pts": 12.3,
           "proj_avg": 11.2,
           "pos_rank": 5,
-          "pct_owned": 95.6,
+          "pct_owned": 95.7,
           "pct_started": 77.2,
           "bye_weeks": [
             5
@@ -48216,8 +48216,8 @@
           "avg_pts": 9.1,
           "proj_avg": 9.9,
           "pos_rank": 13,
-          "pct_owned": 80.0,
-          "pct_started": 75.6,
+          "pct_owned": 80.1,
+          "pct_started": 75.7,
           "bye_weeks": [
             6
           ],
@@ -48397,7 +48397,7 @@
           "proj_avg": 10.9,
           "pos_rank": 23,
           "pct_owned": 88.7,
-          "pct_started": 46.5,
+          "pct_started": 46.4,
           "bye_weeks": [
             7
           ],
@@ -48526,7 +48526,7 @@
           "avg_pts": 14.7,
           "proj_avg": 13.0,
           "pos_rank": 15,
-          "pct_owned": 73.7,
+          "pct_owned": 73.6,
           "pct_started": 14.8,
           "bye_weeks": [
             11
@@ -48796,8 +48796,8 @@
           "avg_pts": 9.0,
           "proj_avg": 7.3,
           "pos_rank": 24,
-          "pct_owned": 59.8,
-          "pct_started": 11.1,
+          "pct_owned": 59.7,
+          "pct_started": 11.0,
           "bye_weeks": [
             10
           ],
@@ -49148,8 +49148,8 @@
           "avg_pts": 4.4,
           "proj_avg": 1.0,
           "pos_rank": 21,
-          "pct_owned": 19.0,
-          "pct_started": 17.1,
+          "pct_owned": 19.2,
+          "pct_started": 17.3,
           "bye_weeks": [
             13
           ],
@@ -50027,8 +50027,8 @@
       "avg_pts": 8.8,
       "proj_avg": 9.4,
       "pos_rank": 15,
-      "pct_owned": 40.8,
-      "pct_started": 32.1,
+      "pct_owned": 40.7,
+      "pct_started": 32.0,
       "bye_weeks": [
         8
       ],
@@ -50116,7 +50116,7 @@
       "proj_avg": 9.3,
       "pos_rank": 17,
       "pct_owned": 35.0,
-      "pct_started": 29.9,
+      "pct_started": 30.0,
       "bye_weeks": [
         10
       ],
@@ -50203,7 +50203,7 @@
       "avg_pts": 8.2,
       "proj_avg": 9.1,
       "pos_rank": 19,
-      "pct_owned": 6.7,
+      "pct_owned": 6.8,
       "pct_started": 4.6,
       "bye_weeks": [
         11
@@ -50501,7 +50501,7 @@
       "avg_pts": 9.6,
       "proj_avg": 8.5,
       "pos_rank": 8,
-      "pct_owned": 20.8,
+      "pct_owned": 20.9,
       "pct_started": 11.8,
       "bye_weeks": [
         13
@@ -50589,7 +50589,7 @@
       "avg_pts": 8.0,
       "proj_avg": 8.5,
       "pos_rank": 21,
-      "pct_owned": 54.4,
+      "pct_owned": 54.3,
       "pct_started": 39.2,
       "bye_weeks": [
         11
@@ -50677,8 +50677,8 @@
       "avg_pts": 9.3,
       "proj_avg": 8.4,
       "pos_rank": 11,
-      "pct_owned": 32.5,
-      "pct_started": 24.6,
+      "pct_owned": 32.4,
+      "pct_started": 24.5,
       "bye_weeks": [
         10
       ],
@@ -50765,8 +50765,8 @@
       "avg_pts": 8.9,
       "proj_avg": 7.9,
       "pos_rank": 14,
-      "pct_owned": 23.8,
-      "pct_started": 19.3,
+      "pct_owned": 23.7,
+      "pct_started": 19.2,
       "bye_weeks": [
         6
       ],
@@ -52058,7 +52058,7 @@
       "avg_pts": 7.2,
       "proj_avg": 6.8,
       "pos_rank": 54,
-      "pct_owned": 27.7,
+      "pct_owned": 27.6,
       "pct_started": 3.6,
       "bye_weeks": [
         9
@@ -52185,7 +52185,7 @@
       "proj_avg": 6.8,
       "pos_rank": 60,
       "pct_owned": 13.4,
-      "pct_started": 1.9,
+      "pct_started": 2.0,
       "bye_weeks": [
         13
       ],
@@ -52429,7 +52429,7 @@
       "avg_pts": 5.8,
       "proj_avg": 6.7,
       "pos_rank": 72,
-      "pct_owned": 3.5,
+      "pct_owned": 3.4,
       "pct_started": 0.7,
       "bye_weeks": [
         10
@@ -53101,7 +53101,7 @@
       "avg_pts": 8.6,
       "proj_avg": 7.9,
       "pos_rank": 39,
-      "pct_owned": 22.1,
+      "pct_owned": 22.0,
       "pct_started": 1.8,
       "bye_weeks": [
         14
@@ -53235,7 +53235,7 @@
       "avg_pts": 7.3,
       "proj_avg": 6.2,
       "pos_rank": 53,
-      "pct_owned": 50.5,
+      "pct_owned": 50.4,
       "pct_started": 7.4,
       "bye_weeks": [
         5
@@ -53604,7 +53604,7 @@
       "proj_avg": 7.7,
       "pos_rank": 29,
       "pct_owned": 14.6,
-      "pct_started": 9.1,
+      "pct_started": 9.0,
       "bye_weeks": [
         13
       ],
@@ -54433,7 +54433,7 @@
       "proj_avg": 1.6,
       "pos_rank": 18,
       "pct_owned": 14.8,
-      "pct_started": 8.1,
+      "pct_started": 8.0,
       "bye_weeks": [
         8
       ],
@@ -54520,8 +54520,8 @@
       "avg_pts": 5.7,
       "proj_avg": 1.6,
       "pos_rank": 15,
-      "pct_owned": 33.6,
-      "pct_started": 19.6,
+      "pct_owned": 33.5,
+      "pct_started": 19.4,
       "bye_weeks": [
         6
       ],
@@ -55004,7 +55004,7 @@
       "avg_pts": 7.9,
       "proj_avg": 5.4,
       "pos_rank": 18,
-      "pct_owned": 28.8,
+      "pct_owned": 28.7,
       "pct_started": 10.5,
       "bye_weeks": [
         8
@@ -56045,8 +56045,8 @@
       "avg_pts": 4.0,
       "proj_avg": 1.4,
       "pos_rank": 23,
-      "pct_owned": 23.4,
-      "pct_started": 19.9,
+      "pct_owned": 23.6,
+      "pct_started": 20.0,
       "bye_weeks": [
         5
       ],
@@ -56259,8 +56259,8 @@
       "avg_pts": 6.3,
       "proj_avg": 4.9,
       "pos_rank": 29,
-      "pct_owned": 4.5,
-      "pct_started": 1.3,
+      "pct_owned": 4.4,
+      "pct_started": 1.2,
       "bye_weeks": [
         9
       ],
@@ -56383,8 +56383,8 @@
       "avg_pts": 5.8,
       "proj_avg": 1.4,
       "pos_rank": 14,
-      "pct_owned": 22.0,
-      "pct_started": 12.8,
+      "pct_owned": 21.9,
+      "pct_started": 12.7,
       "bye_weeks": [
         7
       ],
@@ -57722,8 +57722,8 @@
       "avg_pts": 3.0,
       "proj_avg": 1.2,
       "pos_rank": 29,
-      "pct_owned": 2.5,
-      "pct_started": 1.3,
+      "pct_owned": 2.4,
+      "pct_started": 1.2,
       "bye_weeks": [
         14
       ],
@@ -58686,8 +58686,8 @@
       "avg_pts": 3.6,
       "proj_avg": 1.1,
       "pos_rank": 25,
-      "pct_owned": 45.5,
-      "pct_started": 35.8,
+      "pct_owned": 45.4,
+      "pct_started": 35.7,
       "bye_weeks": [
         10
       ],
@@ -63083,5 +63083,5 @@
     }
   ],
   "extras_ok": true,
-  "pulled_at": "2026-12-13T04:36:46+00:00"
+  "pulled_at": "2026-12-13T10:04:11+00:00"
 }
