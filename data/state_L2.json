@@ -94,7 +94,7 @@
           "position": "D/ST",
           "nfl_team": "CLE",
           "injury_status": null,
-          "projected": 33.43893007,
+          "projected": 33.43896306,
           "adp": 170.0,
           "week_projected": 7.14,
           "opponent": "ATL",
@@ -107,8 +107,8 @@
           "avg_pts": 6.4,
           "proj_avg": 2.0,
           "pos_rank": 12,
-          "pct_owned": 63.4,
-          "pct_started": 55.7,
+          "pct_owned": 64.3,
+          "pct_started": 56.9,
           "bye_weeks": [
             11
           ],
@@ -196,8 +196,8 @@
           "avg_pts": 7.2,
           "proj_avg": 2.2,
           "pos_rank": 7,
-          "pct_owned": 58.0,
-          "pct_started": 36.5,
+          "pct_owned": 57.9,
+          "pct_started": 36.3,
           "bye_weeks": [
             5
           ],
@@ -272,7 +272,7 @@
           "position": "K",
           "nfl_team": "JAC",
           "injury_status": null,
-          "projected": 54.61587739,
+          "projected": 54.61587577,
           "adp": 170.0,
           "week_projected": 10.41,
           "opponent": "PIT",
@@ -361,7 +361,7 @@
           "position": "RB",
           "nfl_team": "NYG",
           "injury_status": null,
-          "projected": 54.65294047,
+          "projected": 54.6513102,
           "adp": 170.0,
           "week_projected": 8.47,
           "opponent": "SEA",
@@ -375,7 +375,7 @@
           "proj_avg": 10.9,
           "pos_rank": 28,
           "pct_owned": 91.8,
-          "pct_started": 26.7,
+          "pct_started": 27.5,
           "bye_weeks": [
             8
           ],
@@ -495,7 +495,7 @@
           "position": "TE",
           "nfl_team": "LAC",
           "injury_status": null,
-          "projected": 27.47051871,
+          "projected": 27.4674695,
           "adp": 170.0,
           "week_projected": 5.86,
           "opponent": "LV",
@@ -597,7 +597,7 @@
           "position": "WR",
           "nfl_team": "BUF",
           "injury_status": null,
-          "projected": 61.62492656,
+          "projected": 61.61655294,
           "adp": 170.0,
           "week_projected": 12.09,
           "opponent": "GB",
@@ -727,7 +727,7 @@
           "position": "QB",
           "nfl_team": "CIN",
           "injury_status": null,
-          "projected": 106.28504049,
+          "projected": 106.28415927,
           "adp": 170.0,
           "week_projected": 18.57,
           "opponent": "KC",
@@ -741,7 +741,7 @@
           "proj_avg": 21.3,
           "pos_rank": 1,
           "pct_owned": 99.5,
-          "pct_started": 82.2,
+          "pct_started": 82.0,
           "bye_weeks": [
             6
           ],
@@ -878,7 +878,7 @@
           "position": "RB",
           "nfl_team": "IND",
           "injury_status": null,
-          "projected": 81.56902133,
+          "projected": 81.56785656,
           "adp": 170.0,
           "week_projected": 17.13,
           "opponent": "PHI",
@@ -892,7 +892,7 @@
           "proj_avg": 16.3,
           "pos_rank": 9,
           "pct_owned": 99.5,
-          "pct_started": 82.6,
+          "pct_started": 84.0,
           "bye_weeks": [
             13
           ],
@@ -1033,7 +1033,7 @@
           "position": "WR",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 91.99707708,
+          "projected": 91.99349026,
           "adp": 170.0,
           "week_projected": 20.3,
           "opponent": "TEN",
@@ -1167,7 +1167,7 @@
           "position": "RB",
           "nfl_team": "CAR",
           "injury_status": null,
-          "projected": 104.47201237,
+          "projected": 104.47276058,
           "adp": 170.0,
           "week_projected": 22.54,
           "opponent": "NO",
@@ -1181,7 +1181,7 @@
           "proj_avg": 20.9,
           "pos_rank": 3,
           "pct_owned": 98.9,
-          "pct_started": 91.3,
+          "pct_started": 91.4,
           "bye_weeks": [
             5
           ],
@@ -1336,7 +1336,7 @@
           "proj_avg": 14.2,
           "pos_rank": 1,
           "pct_owned": 99.8,
-          "pct_started": 34.4,
+          "pct_started": 32.4,
           "bye_weeks": [
             14
           ],
@@ -1477,8 +1477,8 @@
           "avg_pts": 10.2,
           "proj_avg": 7.7,
           "pos_rank": 22,
-          "pct_owned": 67.0,
-          "pct_started": 8.8,
+          "pct_owned": 66.8,
+          "pct_started": 8.1,
           "bye_weeks": [
             14
           ],
@@ -1622,7 +1622,7 @@
           "position": "WR",
           "nfl_team": "DAL",
           "injury_status": null,
-          "projected": 59.01971368,
+          "projected": 59.01950009,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "BYE",
@@ -1636,7 +1636,7 @@
           "proj_avg": 14.8,
           "pos_rank": 8,
           "pct_owned": 98.6,
-          "pct_started": 28.9,
+          "pct_started": 27.3,
           "bye_weeks": [
             14
           ],
@@ -1758,7 +1758,7 @@
           "position": "RB",
           "nfl_team": "SEA",
           "injury_status": null,
-          "projected": 78.55003415,
+          "projected": 78.55021032,
           "adp": 170.0,
           "week_projected": 17.48,
           "opponent": "NYG",
@@ -1771,8 +1771,8 @@
           "avg_pts": 12.3,
           "proj_avg": 15.7,
           "pos_rank": 48,
-          "pct_owned": 90.9,
-          "pct_started": 76.6,
+          "pct_owned": 91.1,
+          "pct_started": 77.1,
           "bye_weeks": [
             11
           ],
@@ -1870,7 +1870,7 @@
           "position": "WR",
           "nfl_team": "BAL",
           "injury_status": null,
-          "projected": 68.39975461,
+          "projected": 68.39273327,
           "adp": 170.0,
           "week_projected": 14.02,
           "opponent": "TB",
@@ -1883,8 +1883,8 @@
           "avg_pts": 16.1,
           "proj_avg": 13.7,
           "pos_rank": 13,
-          "pct_owned": 98.3,
-          "pct_started": 71.8,
+          "pct_owned": 98.4,
+          "pct_started": 73.2,
           "bye_weeks": [
             13
           ],
@@ -2007,7 +2007,7 @@
           "position": "QB",
           "nfl_team": "CIN",
           "injury_status": null,
-          "projected": 106.28504049,
+          "projected": 106.28415927,
           "adp": 170.0,
           "week_projected": 18.57,
           "opponent": "KC",
@@ -2021,7 +2021,7 @@
           "proj_avg": 21.3,
           "pos_rank": 1,
           "pct_owned": 99.5,
-          "pct_started": 82.2,
+          "pct_started": 82.0,
           "bye_weeks": [
             6
           ],
@@ -2159,7 +2159,7 @@
           "position": "RB",
           "nfl_team": "CAR",
           "injury_status": null,
-          "projected": 104.47201237,
+          "projected": 104.47276058,
           "adp": 170.0,
           "week_projected": 22.54,
           "opponent": "NO",
@@ -2173,7 +2173,7 @@
           "proj_avg": 20.9,
           "pos_rank": 3,
           "pct_owned": 98.9,
-          "pct_started": 91.3,
+          "pct_started": 91.4,
           "bye_weeks": [
             5
           ],
@@ -2315,7 +2315,7 @@
           "position": "RB",
           "nfl_team": "IND",
           "injury_status": null,
-          "projected": 81.56902133,
+          "projected": 81.56785656,
           "adp": 170.0,
           "week_projected": 17.13,
           "opponent": "PHI",
@@ -2329,7 +2329,7 @@
           "proj_avg": 16.3,
           "pos_rank": 9,
           "pct_owned": 99.5,
-          "pct_started": 82.6,
+          "pct_started": 84.0,
           "bye_weeks": [
             13
           ],
@@ -2471,7 +2471,7 @@
           "position": "WR",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 91.99707708,
+          "projected": 91.99349026,
           "adp": 170.0,
           "week_projected": 20.3,
           "opponent": "TEN",
@@ -2606,7 +2606,7 @@
           "position": "WR",
           "nfl_team": "BAL",
           "injury_status": null,
-          "projected": 68.39975461,
+          "projected": 68.39273327,
           "adp": 170.0,
           "week_projected": 14.02,
           "opponent": "TB",
@@ -2619,8 +2619,8 @@
           "avg_pts": 16.1,
           "proj_avg": 13.7,
           "pos_rank": 13,
-          "pct_owned": 98.3,
-          "pct_started": 71.8,
+          "pct_owned": 98.4,
+          "pct_started": 73.2,
           "bye_weeks": [
             13
           ],
@@ -2756,7 +2756,7 @@
           "proj_avg": 14.2,
           "pos_rank": 1,
           "pct_owned": 99.8,
-          "pct_started": 34.4,
+          "pct_started": 32.4,
           "bye_weeks": [
             14
           ],
@@ -2885,7 +2885,7 @@
           "position": "K",
           "nfl_team": "JAC",
           "injury_status": null,
-          "projected": 54.61587739,
+          "projected": 54.61587577,
           "adp": 170.0,
           "week_projected": 10.41,
           "opponent": "PIT",
@@ -2988,8 +2988,8 @@
           "avg_pts": 7.2,
           "proj_avg": 2.2,
           "pos_rank": 7,
-          "pct_owned": 58.0,
-          "pct_started": 36.5,
+          "pct_owned": 57.9,
+          "pct_started": 36.3,
           "bye_weeks": [
             5
           ],
@@ -3065,7 +3065,7 @@
           "position": "RB",
           "nfl_team": "SEA",
           "injury_status": null,
-          "projected": 78.55003415,
+          "projected": 78.55021032,
           "adp": 170.0,
           "week_projected": 17.48,
           "opponent": "NYG",
@@ -3078,8 +3078,8 @@
           "avg_pts": 12.3,
           "proj_avg": 15.7,
           "pos_rank": 48,
-          "pct_owned": 90.9,
-          "pct_started": 76.6,
+          "pct_owned": 91.1,
+          "pct_started": 77.1,
           "bye_weeks": [
             11
           ],
@@ -3180,7 +3180,7 @@
           "position": "WR",
           "nfl_team": "BUF",
           "injury_status": null,
-          "projected": 61.62492656,
+          "projected": 61.61655294,
           "adp": 170.0,
           "week_projected": 12.09,
           "opponent": "GB",
@@ -3310,7 +3310,7 @@
           "position": "WR",
           "nfl_team": "DAL",
           "injury_status": null,
-          "projected": 59.01971368,
+          "projected": 59.01950009,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "BYE",
@@ -3324,7 +3324,7 @@
           "proj_avg": 14.8,
           "pos_rank": 8,
           "pct_owned": 98.6,
-          "pct_started": 28.9,
+          "pct_started": 27.3,
           "bye_weeks": [
             14
           ],
@@ -3446,7 +3446,7 @@
           "position": "RB",
           "nfl_team": "NYG",
           "injury_status": null,
-          "projected": 54.65294047,
+          "projected": 54.6513102,
           "adp": 170.0,
           "week_projected": 8.47,
           "opponent": "SEA",
@@ -3460,7 +3460,7 @@
           "proj_avg": 10.9,
           "pos_rank": 28,
           "pct_owned": 91.8,
-          "pct_started": 26.7,
+          "pct_started": 27.5,
           "bye_weeks": [
             8
           ],
@@ -3580,7 +3580,7 @@
           "position": "D/ST",
           "nfl_team": "CLE",
           "injury_status": null,
-          "projected": 33.43893007,
+          "projected": 33.43896306,
           "adp": 170.0,
           "week_projected": 7.14,
           "opponent": "ATL",
@@ -3593,8 +3593,8 @@
           "avg_pts": 6.4,
           "proj_avg": 2.0,
           "pos_rank": 12,
-          "pct_owned": 63.4,
-          "pct_started": 55.7,
+          "pct_owned": 64.3,
+          "pct_started": 56.9,
           "bye_weeks": [
             11
           ],
@@ -3682,8 +3682,8 @@
           "avg_pts": 10.2,
           "proj_avg": 7.7,
           "pos_rank": 22,
-          "pct_owned": 67.0,
-          "pct_started": 8.8,
+          "pct_owned": 66.8,
+          "pct_started": 8.1,
           "bye_weeks": [
             14
           ],
@@ -3827,7 +3827,7 @@
           "position": "TE",
           "nfl_team": "LAC",
           "injury_status": null,
-          "projected": 27.47051871,
+          "projected": 27.4674695,
           "adp": 170.0,
           "week_projected": 5.86,
           "opponent": "LV",
@@ -4011,8 +4011,8 @@
           "avg_pts": 6.0,
           "proj_avg": 1.9,
           "pos_rank": 13,
-          "pct_owned": 61.7,
-          "pct_started": 43.6,
+          "pct_owned": 61.2,
+          "pct_started": 42.8,
           "bye_weeks": [
             7
           ],
@@ -4194,8 +4194,8 @@
           "avg_pts": 13.1,
           "proj_avg": 17.4,
           "pos_rank": 17,
-          "pct_owned": 91.2,
-          "pct_started": 71.0,
+          "pct_owned": 91.3,
+          "pct_started": 71.4,
           "bye_weeks": [
             11
           ],
@@ -4329,7 +4329,7 @@
           "position": "WR",
           "nfl_team": "CHI",
           "injury_status": null,
-          "projected": 61.56901325,
+          "projected": 61.56710407,
           "adp": 170.0,
           "week_projected": 12.86,
           "opponent": "MIA",
@@ -4342,8 +4342,8 @@
           "avg_pts": 12.8,
           "proj_avg": 12.3,
           "pos_rank": 18,
-          "pct_owned": 91.4,
-          "pct_started": 63.8,
+          "pct_owned": 91.5,
+          "pct_started": 64.3,
           "bye_weeks": [
             10
           ],
@@ -4457,7 +4457,7 @@
           "position": "WR",
           "nfl_team": "LAC",
           "injury_status": null,
-          "projected": 56.33828628,
+          "projected": 56.3319481,
           "adp": 170.0,
           "week_projected": 12.04,
           "opponent": "LV",
@@ -4470,8 +4470,8 @@
           "avg_pts": 10.6,
           "proj_avg": 11.3,
           "pos_rank": 50,
-          "pct_owned": 87.1,
-          "pct_started": 52.3,
+          "pct_owned": 87.2,
+          "pct_started": 53.1,
           "bye_weeks": [
             7
           ],
@@ -4828,7 +4828,7 @@
           "position": "RB",
           "nfl_team": "LAC",
           "injury_status": null,
-          "projected": 59.08090574,
+          "projected": 59.07940678,
           "adp": 170.0,
           "week_projected": 15.88,
           "opponent": "LV",
@@ -4841,8 +4841,8 @@
           "avg_pts": 10.1,
           "proj_avg": 11.8,
           "pos_rank": 27,
-          "pct_owned": 93.2,
-          "pct_started": 75.3,
+          "pct_owned": 93.3,
+          "pct_started": 75.7,
           "bye_weeks": [
             7
           ],
@@ -4970,7 +4970,7 @@
           "position": "RB",
           "nfl_team": "CLE",
           "injury_status": "Out",
-          "projected": 51.29139036,
+          "projected": 51.29142725,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "ATL",
@@ -4983,8 +4983,8 @@
           "avg_pts": 11.6,
           "proj_avg": 12.8,
           "pos_rank": 26,
-          "pct_owned": 91.9,
-          "pct_started": 49.7,
+          "pct_owned": 91.7,
+          "pct_started": 42.5,
           "bye_weeks": [
             11
           ],
@@ -5131,7 +5131,7 @@
           "proj_avg": 11.2,
           "pos_rank": 5,
           "pct_owned": 95.6,
-          "pct_started": 77.3,
+          "pct_started": 77.2,
           "bye_weeks": [
             5
           ],
@@ -5248,7 +5248,7 @@
           "position": "WR",
           "nfl_team": "MIN",
           "injury_status": null,
-          "projected": 98.32833416,
+          "projected": 98.28039091,
           "adp": 170.0,
           "week_projected": 19.79,
           "opponent": "NE",
@@ -5386,7 +5386,7 @@
           "position": "RB",
           "nfl_team": "DAL",
           "injury_status": "Questionable",
-          "projected": 68.46317273,
+          "projected": 68.46343172,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "BYE",
@@ -5399,8 +5399,8 @@
           "avg_pts": 17.9,
           "proj_avg": 17.1,
           "pos_rank": 5,
-          "pct_owned": 99.0,
-          "pct_started": 27.0,
+          "pct_owned": 98.9,
+          "pct_started": 25.5,
           "bye_weeks": [
             14
           ],
@@ -5568,7 +5568,7 @@
           "proj_avg": 23.3,
           "pos_rank": 8,
           "pct_owned": 99.9,
-          "pct_started": 91.2,
+          "pct_started": 91.7,
           "bye_weeks": [
             5
           ],
@@ -5711,7 +5711,7 @@
           "proj_avg": 14.9,
           "pos_rank": 5,
           "pct_owned": 97.5,
-          "pct_started": 77.1,
+          "pct_started": 77.6,
           "bye_weeks": [
             11
           ],
@@ -6007,7 +6007,7 @@
           "proj_avg": 23.3,
           "pos_rank": 8,
           "pct_owned": 99.9,
-          "pct_started": 91.2,
+          "pct_started": 91.7,
           "bye_weeks": [
             5
           ],
@@ -6150,8 +6150,8 @@
           "avg_pts": 13.1,
           "proj_avg": 17.4,
           "pos_rank": 17,
-          "pct_owned": 91.2,
-          "pct_started": 71.0,
+          "pct_owned": 91.3,
+          "pct_started": 71.4,
           "bye_weeks": [
             11
           ],
@@ -6286,7 +6286,7 @@
           "position": "WR",
           "nfl_team": "MIN",
           "injury_status": null,
-          "projected": 98.32833416,
+          "projected": 98.28039091,
           "adp": 170.0,
           "week_projected": 19.79,
           "opponent": "NE",
@@ -6439,7 +6439,7 @@
           "proj_avg": 14.9,
           "pos_rank": 5,
           "pct_owned": 97.5,
-          "pct_started": 77.1,
+          "pct_started": 77.6,
           "bye_weeks": [
             11
           ],
@@ -6572,7 +6572,7 @@
           "proj_avg": 11.2,
           "pos_rank": 5,
           "pct_owned": 95.6,
-          "pct_started": 77.3,
+          "pct_started": 77.2,
           "bye_weeks": [
             5
           ],
@@ -6798,8 +6798,8 @@
           "avg_pts": 6.0,
           "proj_avg": 1.9,
           "pos_rank": 13,
-          "pct_owned": 61.7,
-          "pct_started": 43.6,
+          "pct_owned": 61.2,
+          "pct_started": 42.8,
           "bye_weeks": [
             7
           ],
@@ -6875,7 +6875,7 @@
           "position": "RB",
           "nfl_team": "DAL",
           "injury_status": "Questionable",
-          "projected": 68.46317273,
+          "projected": 68.46343172,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "BYE",
@@ -6888,8 +6888,8 @@
           "avg_pts": 17.9,
           "proj_avg": 17.1,
           "pos_rank": 5,
-          "pct_owned": 99.0,
-          "pct_started": 27.0,
+          "pct_owned": 98.9,
+          "pct_started": 25.5,
           "bye_weeks": [
             14
           ],
@@ -7046,7 +7046,7 @@
           "position": "WR",
           "nfl_team": "CHI",
           "injury_status": null,
-          "projected": 61.56901325,
+          "projected": 61.56710407,
           "adp": 170.0,
           "week_projected": 12.86,
           "opponent": "MIA",
@@ -7059,8 +7059,8 @@
           "avg_pts": 12.8,
           "proj_avg": 12.3,
           "pos_rank": 18,
-          "pct_owned": 91.4,
-          "pct_started": 63.8,
+          "pct_owned": 91.5,
+          "pct_started": 64.3,
           "bye_weeks": [
             10
           ],
@@ -7174,7 +7174,7 @@
           "position": "RB",
           "nfl_team": "LAC",
           "injury_status": null,
-          "projected": 59.08090574,
+          "projected": 59.07940678,
           "adp": 170.0,
           "week_projected": 15.88,
           "opponent": "LV",
@@ -7187,8 +7187,8 @@
           "avg_pts": 10.1,
           "proj_avg": 11.8,
           "pos_rank": 27,
-          "pct_owned": 93.2,
-          "pct_started": 75.3,
+          "pct_owned": 93.3,
+          "pct_started": 75.7,
           "bye_weeks": [
             7
           ],
@@ -7316,7 +7316,7 @@
           "position": "WR",
           "nfl_team": "LAC",
           "injury_status": null,
-          "projected": 56.33828628,
+          "projected": 56.3319481,
           "adp": 170.0,
           "week_projected": 12.04,
           "opponent": "LV",
@@ -7329,8 +7329,8 @@
           "avg_pts": 10.6,
           "proj_avg": 11.3,
           "pos_rank": 50,
-          "pct_owned": 87.1,
-          "pct_started": 52.3,
+          "pct_owned": 87.2,
+          "pct_started": 53.1,
           "bye_weeks": [
             7
           ],
@@ -7432,7 +7432,7 @@
           "position": "RB",
           "nfl_team": "CLE",
           "injury_status": "Out",
-          "projected": 51.29139036,
+          "projected": 51.29142725,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "ATL",
@@ -7445,8 +7445,8 @@
           "avg_pts": 11.6,
           "proj_avg": 12.8,
           "pos_rank": 26,
-          "pct_owned": 91.9,
-          "pct_started": 49.7,
+          "pct_owned": 91.7,
+          "pct_started": 42.5,
           "bye_weeks": [
             11
           ],
@@ -7667,7 +7667,7 @@
           "current_slot": "D/ST"
         }
       ],
-      "projected": 660.5,
+      "projected": 660.4,
       "unfilled": [],
       "rank": 2
     },
@@ -7742,7 +7742,7 @@
           "position": "D/ST",
           "nfl_team": "TB",
           "injury_status": null,
-          "projected": 30.67741468,
+          "projected": 30.67739435,
           "adp": 170.0,
           "week_projected": 6.08,
           "opponent": "BAL",
@@ -7755,8 +7755,8 @@
           "avg_pts": 8.2,
           "proj_avg": 1.8,
           "pos_rank": 5,
-          "pct_owned": 60.2,
-          "pct_started": 45.4,
+          "pct_owned": 60.0,
+          "pct_started": 45.1,
           "bye_weeks": [
             10
           ],
@@ -7831,7 +7831,7 @@
           "position": "TE",
           "nfl_team": "LV",
           "injury_status": "Questionable",
-          "projected": 75.02824547,
+          "projected": 75.02154886,
           "adp": 170.0,
           "week_projected": 15.71,
           "opponent": "LAC",
@@ -7845,7 +7845,7 @@
           "proj_avg": 18.8,
           "pos_rank": 4,
           "pct_owned": 99.8,
-          "pct_started": 73.4,
+          "pct_started": 75.0,
           "bye_weeks": [
             13
           ],
@@ -7951,7 +7951,7 @@
           "position": "RB",
           "nfl_team": "MIA",
           "injury_status": "Doubtful",
-          "projected": 53.72902002,
+          "projected": 53.72789762,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "CHI",
@@ -7964,8 +7964,8 @@
           "avg_pts": 10.6,
           "proj_avg": 13.4,
           "pos_rank": 25,
-          "pct_owned": 86.2,
-          "pct_started": 25.2,
+          "pct_owned": 85.8,
+          "pct_started": 21.1,
           "bye_weeks": [
             6
           ],
@@ -8089,7 +8089,7 @@
           "position": "WR",
           "nfl_team": "TEN",
           "injury_status": null,
-          "projected": 74.8009765,
+          "projected": 74.80096612,
           "adp": 170.0,
           "week_projected": 15.1,
           "opponent": "DET",
@@ -8102,8 +8102,8 @@
           "avg_pts": 14.4,
           "proj_avg": 15.0,
           "pos_rank": 22,
-          "pct_owned": 92.1,
-          "pct_started": 69.9,
+          "pct_owned": 92.2,
+          "pct_started": 70.6,
           "bye_weeks": [
             9
           ],
@@ -8211,7 +8211,7 @@
           "position": "RB",
           "nfl_team": "DEN",
           "injury_status": null,
-          "projected": 83.05806356,
+          "projected": 83.0574529,
           "adp": 170.0,
           "week_projected": 16.53,
           "opponent": "NYJ",
@@ -8225,7 +8225,7 @@
           "proj_avg": 16.6,
           "pos_rank": 23,
           "pct_owned": 94.1,
-          "pct_started": 86.3,
+          "pct_started": 86.4,
           "bye_weeks": [
             10
           ],
@@ -8340,7 +8340,7 @@
           "position": "WR",
           "nfl_team": "WAS",
           "injury_status": null,
-          "projected": 54.341031,
+          "projected": 54.34230315,
           "adp": 170.0,
           "week_projected": 10.53,
           "opponent": "HOU",
@@ -8353,8 +8353,8 @@
           "avg_pts": 12.6,
           "proj_avg": 10.9,
           "pos_rank": 23,
-          "pct_owned": 88.8,
-          "pct_started": 46.8,
+          "pct_owned": 88.7,
+          "pct_started": 46.5,
           "bye_weeks": [
             7
           ],
@@ -8481,7 +8481,7 @@
           "proj_avg": 10.3,
           "pos_rank": 5,
           "pct_owned": 89.8,
-          "pct_started": 80.3,
+          "pct_started": 80.5,
           "bye_weeks": [
             8
           ],
@@ -8556,7 +8556,7 @@
           "position": "RB",
           "nfl_team": "GB",
           "injury_status": "Questionable",
-          "projected": 80.21879195,
+          "projected": 80.21864478,
           "adp": 170.0,
           "week_projected": 15.57,
           "opponent": "BUF",
@@ -8678,8 +8678,8 @@
           "avg_pts": 13.9,
           "proj_avg": 16.3,
           "pos_rank": 41,
-          "pct_owned": 83.0,
-          "pct_started": 26.1,
+          "pct_owned": 83.1,
+          "pct_started": 26.6,
           "bye_weeks": [
             8
           ],
@@ -8797,9 +8797,9 @@
           "position": "QB",
           "nfl_team": "JAC",
           "injury_status": null,
-          "projected": 91.34621292,
+          "projected": 91.29410087,
           "adp": 170.0,
-          "week_projected": 15.36,
+          "week_projected": 15.31,
           "opponent": "PIT",
           "on_bye": false,
           "week_pts": 0.0,
@@ -8811,7 +8811,7 @@
           "proj_avg": 18.3,
           "pos_rank": 10,
           "pct_owned": 94.0,
-          "pct_started": 49.5,
+          "pct_started": 48.6,
           "bye_weeks": [
             7
           ],
@@ -8944,7 +8944,7 @@
           "position": "RB",
           "nfl_team": "NO",
           "injury_status": null,
-          "projected": 59.12388418,
+          "projected": 59.12437633,
           "adp": 170.0,
           "week_projected": 12.34,
           "opponent": "CAR",
@@ -8958,7 +8958,7 @@
           "proj_avg": 11.8,
           "pos_rank": 44,
           "pct_owned": 88.1,
-          "pct_started": 54.5,
+          "pct_started": 54.9,
           "bye_weeks": [
             8
           ],
@@ -9079,8 +9079,8 @@
           "avg_pts": 7.5,
           "proj_avg": 9.6,
           "pos_rank": 20,
-          "pct_owned": 74.3,
-          "pct_started": 37.3,
+          "pct_owned": 74.0,
+          "pct_started": 36.6,
           "bye_weeks": [
             11
           ],
@@ -9192,7 +9192,7 @@
           "position": "WR",
           "nfl_team": "HOU",
           "injury_status": null,
-          "projected": 71.13685735,
+          "projected": 71.13477416,
           "adp": 170.0,
           "week_projected": 14.12,
           "opponent": "WSH",
@@ -9206,7 +9206,7 @@
           "proj_avg": 14.2,
           "pos_rank": 19,
           "pct_owned": 98.9,
-          "pct_started": 87.4,
+          "pct_started": 87.7,
           "bye_weeks": [
             8
           ],
@@ -9320,9 +9320,9 @@
           "position": "RB",
           "nfl_team": "NYJ",
           "injury_status": null,
-          "projected": 65.80178025,
+          "projected": 65.79839846,
           "adp": 170.0,
-          "week_projected": 12.64,
+          "week_projected": 12.63,
           "opponent": "DEN",
           "on_bye": false,
           "week_pts": 0.0,
@@ -9334,7 +9334,7 @@
           "proj_avg": 13.2,
           "pos_rank": 33,
           "pct_owned": 93.9,
-          "pct_started": 50.0,
+          "pct_started": 51.1,
           "bye_weeks": [
             13
           ],
@@ -9444,7 +9444,7 @@
           "position": "RB",
           "nfl_team": "ATL",
           "injury_status": null,
-          "projected": 98.24352498,
+          "projected": 98.24426674,
           "adp": 170.0,
           "week_projected": 17.99,
           "opponent": "CLE",
@@ -9599,9 +9599,9 @@
           "position": "QB",
           "nfl_team": "JAC",
           "injury_status": null,
-          "projected": 91.34621292,
+          "projected": 91.29410087,
           "adp": 170.0,
-          "week_projected": 15.36,
+          "week_projected": 15.31,
           "opponent": "PIT",
           "on_bye": false,
           "week_pts": 0.0,
@@ -9613,7 +9613,7 @@
           "proj_avg": 18.3,
           "pos_rank": 10,
           "pct_owned": 94.0,
-          "pct_started": 49.5,
+          "pct_started": 48.6,
           "bye_weeks": [
             7
           ],
@@ -9747,7 +9747,7 @@
           "position": "RB",
           "nfl_team": "ATL",
           "injury_status": null,
-          "projected": 98.24352498,
+          "projected": 98.24426674,
           "adp": 170.0,
           "week_projected": 17.99,
           "opponent": "CLE",
@@ -9901,7 +9901,7 @@
           "position": "RB",
           "nfl_team": "DEN",
           "injury_status": null,
-          "projected": 83.05806356,
+          "projected": 83.0574529,
           "adp": 170.0,
           "week_projected": 16.53,
           "opponent": "NYJ",
@@ -9915,7 +9915,7 @@
           "proj_avg": 16.6,
           "pos_rank": 23,
           "pct_owned": 94.1,
-          "pct_started": 86.3,
+          "pct_started": 86.4,
           "bye_weeks": [
             10
           ],
@@ -10031,7 +10031,7 @@
           "position": "WR",
           "nfl_team": "TEN",
           "injury_status": null,
-          "projected": 74.8009765,
+          "projected": 74.80096612,
           "adp": 170.0,
           "week_projected": 15.1,
           "opponent": "DET",
@@ -10044,8 +10044,8 @@
           "avg_pts": 14.4,
           "proj_avg": 15.0,
           "pos_rank": 22,
-          "pct_owned": 92.1,
-          "pct_started": 69.9,
+          "pct_owned": 92.2,
+          "pct_started": 70.6,
           "bye_weeks": [
             9
           ],
@@ -10154,7 +10154,7 @@
           "position": "WR",
           "nfl_team": "HOU",
           "injury_status": null,
-          "projected": 71.13685735,
+          "projected": 71.13477416,
           "adp": 170.0,
           "week_projected": 14.12,
           "opponent": "WSH",
@@ -10168,7 +10168,7 @@
           "proj_avg": 14.2,
           "pos_rank": 19,
           "pct_owned": 98.9,
-          "pct_started": 87.4,
+          "pct_started": 87.7,
           "bye_weeks": [
             8
           ],
@@ -10283,7 +10283,7 @@
           "position": "TE",
           "nfl_team": "LV",
           "injury_status": "Questionable",
-          "projected": 75.02824547,
+          "projected": 75.02154886,
           "adp": 170.0,
           "week_projected": 15.71,
           "opponent": "LAC",
@@ -10297,7 +10297,7 @@
           "proj_avg": 18.8,
           "pos_rank": 4,
           "pct_owned": 99.8,
-          "pct_started": 73.4,
+          "pct_started": 75.0,
           "bye_weeks": [
             13
           ],
@@ -10418,7 +10418,7 @@
           "proj_avg": 10.3,
           "pos_rank": 5,
           "pct_owned": 89.8,
-          "pct_started": 80.3,
+          "pct_started": 80.5,
           "bye_weeks": [
             8
           ],
@@ -10494,7 +10494,7 @@
           "position": "D/ST",
           "nfl_team": "TB",
           "injury_status": null,
-          "projected": 30.67741468,
+          "projected": 30.67739435,
           "adp": 170.0,
           "week_projected": 6.08,
           "opponent": "BAL",
@@ -10507,8 +10507,8 @@
           "avg_pts": 8.2,
           "proj_avg": 1.8,
           "pos_rank": 5,
-          "pct_owned": 60.2,
-          "pct_started": 45.4,
+          "pct_owned": 60.0,
+          "pct_started": 45.1,
           "bye_weeks": [
             10
           ],
@@ -10584,7 +10584,7 @@
           "position": "RB",
           "nfl_team": "GB",
           "injury_status": "Questionable",
-          "projected": 80.21879195,
+          "projected": 80.21864478,
           "adp": 170.0,
           "week_projected": 15.57,
           "opponent": "BUF",
@@ -10696,9 +10696,9 @@
           "position": "RB",
           "nfl_team": "NYJ",
           "injury_status": null,
-          "projected": 65.80178025,
+          "projected": 65.79839846,
           "adp": 170.0,
-          "week_projected": 12.64,
+          "week_projected": 12.63,
           "opponent": "DEN",
           "on_bye": false,
           "week_pts": 0.0,
@@ -10710,7 +10710,7 @@
           "proj_avg": 13.2,
           "pos_rank": 33,
           "pct_owned": 93.9,
-          "pct_started": 50.0,
+          "pct_started": 51.1,
           "bye_weeks": [
             13
           ],
@@ -10833,8 +10833,8 @@
           "avg_pts": 13.9,
           "proj_avg": 16.3,
           "pos_rank": 41,
-          "pct_owned": 83.0,
-          "pct_started": 26.1,
+          "pct_owned": 83.1,
+          "pct_started": 26.6,
           "bye_weeks": [
             8
           ],
@@ -10952,7 +10952,7 @@
           "position": "RB",
           "nfl_team": "NO",
           "injury_status": null,
-          "projected": 59.12388418,
+          "projected": 59.12437633,
           "adp": 170.0,
           "week_projected": 12.34,
           "opponent": "CAR",
@@ -10966,7 +10966,7 @@
           "proj_avg": 11.8,
           "pos_rank": 44,
           "pct_owned": 88.1,
-          "pct_started": 54.5,
+          "pct_started": 54.9,
           "bye_weeks": [
             8
           ],
@@ -11074,7 +11074,7 @@
           "position": "WR",
           "nfl_team": "WAS",
           "injury_status": null,
-          "projected": 54.341031,
+          "projected": 54.34230315,
           "adp": 170.0,
           "week_projected": 10.53,
           "opponent": "HOU",
@@ -11087,8 +11087,8 @@
           "avg_pts": 12.6,
           "proj_avg": 10.9,
           "pos_rank": 23,
-          "pct_owned": 88.8,
-          "pct_started": 46.8,
+          "pct_owned": 88.7,
+          "pct_started": 46.5,
           "bye_weeks": [
             7
           ],
@@ -11201,7 +11201,7 @@
           "position": "RB",
           "nfl_team": "MIA",
           "injury_status": "Doubtful",
-          "projected": 53.72902002,
+          "projected": 53.72789762,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "CHI",
@@ -11214,8 +11214,8 @@
           "avg_pts": 10.6,
           "proj_avg": 13.4,
           "pos_rank": 25,
-          "pct_owned": 86.2,
-          "pct_started": 25.2,
+          "pct_owned": 85.8,
+          "pct_started": 21.1,
           "bye_weeks": [
             6
           ],
@@ -11352,8 +11352,8 @@
           "avg_pts": 7.5,
           "proj_avg": 9.6,
           "pos_rank": 20,
-          "pct_owned": 74.3,
-          "pct_started": 37.3,
+          "pct_owned": 74.0,
+          "pct_started": 36.6,
           "bye_weeks": [
             11
           ],
@@ -11459,7 +11459,7 @@
           "current_slot": "TE"
         }
       ],
-      "projected": 656.0,
+      "projected": 655.9,
       "unfilled": [],
       "rank": 3
     },
@@ -11547,8 +11547,8 @@
           "avg_pts": 7.9,
           "proj_avg": 1.7,
           "pos_rank": 6,
-          "pct_owned": 81.2,
-          "pct_started": 72.0,
+          "pct_owned": 81.9,
+          "pct_started": 73.2,
           "bye_weeks": [
             10
           ],
@@ -11623,7 +11623,7 @@
           "position": "D/ST",
           "nfl_team": "SEA",
           "injury_status": null,
-          "projected": 38.32558111,
+          "projected": 38.32561524,
           "adp": 170.0,
           "week_projected": 8.02,
           "opponent": "NYG",
@@ -11636,8 +11636,8 @@
           "avg_pts": 8.8,
           "proj_avg": 2.2,
           "pos_rank": 3,
-          "pct_owned": 92.1,
-          "pct_started": 72.7,
+          "pct_owned": 92.4,
+          "pct_started": 73.6,
           "bye_weeks": [
             11
           ],
@@ -11725,8 +11725,8 @@
           "avg_pts": 10.4,
           "proj_avg": 10.8,
           "pos_rank": 43,
-          "pct_owned": 93.7,
-          "pct_started": 53.1,
+          "pct_owned": 93.6,
+          "pct_started": 53.0,
           "bye_weeks": [
             5
           ],
@@ -11843,8 +11843,8 @@
           "avg_pts": 17.2,
           "proj_avg": 17.2,
           "pos_rank": 6,
-          "pct_owned": 97.5,
-          "pct_started": 80.6,
+          "pct_owned": 97.6,
+          "pct_started": 81.1,
           "bye_weeks": [
             11
           ],
@@ -11963,9 +11963,9 @@
           "position": "TE",
           "nfl_team": "CLE",
           "injury_status": null,
-          "projected": 53.2870193,
+          "projected": 53.28785084,
           "adp": 170.0,
-          "week_projected": 11.13,
+          "week_projected": 11.14,
           "opponent": "ATL",
           "on_bye": false,
           "week_pts": 0.0,
@@ -11976,8 +11976,8 @@
           "avg_pts": 11.7,
           "proj_avg": 10.7,
           "pos_rank": 6,
-          "pct_owned": 93.1,
-          "pct_started": 69.7,
+          "pct_owned": 93.2,
+          "pct_started": 70.3,
           "bye_weeks": [
             11
           ],
@@ -12106,8 +12106,8 @@
           "avg_pts": 9.7,
           "proj_avg": 9.8,
           "pos_rank": 7,
-          "pct_owned": 44.2,
-          "pct_started": 35.9,
+          "pct_owned": 43.9,
+          "pct_started": 35.6,
           "bye_weeks": [
             7
           ],
@@ -12182,7 +12182,7 @@
           "position": "QB",
           "nfl_team": "KC",
           "injury_status": null,
-          "projected": 94.79512284,
+          "projected": 94.79520163,
           "adp": 170.0,
           "week_projected": 17.31,
           "opponent": "CIN",
@@ -12325,7 +12325,7 @@
           "position": "RB",
           "nfl_team": "CHI",
           "injury_status": "Questionable",
-          "projected": 72.18350354,
+          "projected": 72.18244075,
           "adp": 170.0,
           "week_projected": 15.25,
           "opponent": "MIA",
@@ -12339,7 +12339,7 @@
           "proj_avg": 18.1,
           "pos_rank": 10,
           "pct_owned": 97.5,
-          "pct_started": 79.7,
+          "pct_started": 78.8,
           "bye_weeks": [
             10
           ],
@@ -12477,7 +12477,7 @@
           "position": "RB",
           "nfl_team": "BUF",
           "injury_status": null,
-          "projected": 87.6962713,
+          "projected": 87.69361153,
           "adp": 170.0,
           "week_projected": 17.5,
           "opponent": "GB",
@@ -12631,7 +12631,7 @@
           "position": "WR",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 62.31301183,
+          "projected": 62.31093448,
           "adp": 170.0,
           "week_projected": 13.81,
           "opponent": "TEN",
@@ -12645,7 +12645,7 @@
           "proj_avg": 12.5,
           "pos_rank": 20,
           "pct_owned": 93.4,
-          "pct_started": 70.5,
+          "pct_started": 70.9,
           "bye_weeks": [
             6
           ],
@@ -12766,7 +12766,7 @@
           "position": "TE",
           "nfl_team": "WAS",
           "injury_status": null,
-          "projected": 43.23405712,
+          "projected": 43.2351195,
           "adp": 170.0,
           "week_projected": 8.41,
           "opponent": "HOU",
@@ -12779,8 +12779,8 @@
           "avg_pts": 7.2,
           "proj_avg": 8.7,
           "pos_rank": 30,
-          "pct_owned": 63.6,
-          "pct_started": 36.8,
+          "pct_owned": 63.4,
+          "pct_started": 36.5,
           "bye_weeks": [
             7
           ],
@@ -12885,7 +12885,7 @@
           "position": "RB",
           "nfl_team": "PIT",
           "injury_status": null,
-          "projected": 73.98555973,
+          "projected": 73.98501761,
           "adp": 170.0,
           "week_projected": 12.92,
           "opponent": "JAX",
@@ -12899,7 +12899,7 @@
           "proj_avg": 14.8,
           "pos_rank": 16,
           "pct_owned": 94.5,
-          "pct_started": 63.4,
+          "pct_started": 63.3,
           "bye_weeks": [
             9
           ],
@@ -13035,7 +13035,7 @@
           "position": "QB",
           "nfl_team": "CAR",
           "injury_status": null,
-          "projected": 80.72856434,
+          "projected": 80.7274422,
           "adp": 170.0,
           "week_projected": 17.68,
           "opponent": "NO",
@@ -13048,8 +13048,8 @@
           "avg_pts": 17.6,
           "proj_avg": 16.1,
           "pos_rank": 11,
-          "pct_owned": 74.7,
-          "pct_started": 38.7,
+          "pct_owned": 74.8,
+          "pct_started": 39.1,
           "bye_weeks": [
             5
           ],
@@ -13176,7 +13176,7 @@
           "position": "WR",
           "nfl_team": "SEA",
           "injury_status": null,
-          "projected": 98.15681595,
+          "projected": 98.15650746,
           "adp": 170.0,
           "week_projected": 19.81,
           "opponent": "NYG",
@@ -13190,7 +13190,7 @@
           "proj_avg": 19.6,
           "pos_rank": 1,
           "pct_owned": 99.9,
-          "pct_started": 97.9,
+          "pct_started": 98.0,
           "bye_weeks": [
             11
           ],
@@ -13318,7 +13318,7 @@
           "position": "QB",
           "nfl_team": "KC",
           "injury_status": null,
-          "projected": 94.79512284,
+          "projected": 94.79520163,
           "adp": 170.0,
           "week_projected": 17.31,
           "opponent": "CIN",
@@ -13462,7 +13462,7 @@
           "position": "RB",
           "nfl_team": "BUF",
           "injury_status": null,
-          "projected": 87.6962713,
+          "projected": 87.69361153,
           "adp": 170.0,
           "week_projected": 17.5,
           "opponent": "GB",
@@ -13617,7 +13617,7 @@
           "position": "RB",
           "nfl_team": "PIT",
           "injury_status": null,
-          "projected": 73.98555973,
+          "projected": 73.98501761,
           "adp": 170.0,
           "week_projected": 12.92,
           "opponent": "JAX",
@@ -13631,7 +13631,7 @@
           "proj_avg": 14.8,
           "pos_rank": 16,
           "pct_owned": 94.5,
-          "pct_started": 63.4,
+          "pct_started": 63.3,
           "bye_weeks": [
             9
           ],
@@ -13768,7 +13768,7 @@
           "position": "WR",
           "nfl_team": "SEA",
           "injury_status": null,
-          "projected": 98.15681595,
+          "projected": 98.15650746,
           "adp": 170.0,
           "week_projected": 19.81,
           "opponent": "NYG",
@@ -13782,7 +13782,7 @@
           "proj_avg": 19.6,
           "pos_rank": 1,
           "pct_owned": 99.9,
-          "pct_started": 97.9,
+          "pct_started": 98.0,
           "bye_weeks": [
             11
           ],
@@ -13922,8 +13922,8 @@
           "avg_pts": 17.2,
           "proj_avg": 17.2,
           "pos_rank": 6,
-          "pct_owned": 97.5,
-          "pct_started": 80.6,
+          "pct_owned": 97.6,
+          "pct_started": 81.1,
           "bye_weeks": [
             11
           ],
@@ -14043,9 +14043,9 @@
           "position": "TE",
           "nfl_team": "CLE",
           "injury_status": null,
-          "projected": 53.2870193,
+          "projected": 53.28785084,
           "adp": 170.0,
-          "week_projected": 11.13,
+          "week_projected": 11.14,
           "opponent": "ATL",
           "on_bye": false,
           "week_pts": 0.0,
@@ -14056,8 +14056,8 @@
           "avg_pts": 11.7,
           "proj_avg": 10.7,
           "pos_rank": 6,
-          "pct_owned": 93.1,
-          "pct_started": 69.7,
+          "pct_owned": 93.2,
+          "pct_started": 70.3,
           "bye_weeks": [
             11
           ],
@@ -14187,8 +14187,8 @@
           "avg_pts": 9.7,
           "proj_avg": 9.8,
           "pos_rank": 7,
-          "pct_owned": 44.2,
-          "pct_started": 35.9,
+          "pct_owned": 43.9,
+          "pct_started": 35.6,
           "bye_weeks": [
             7
           ],
@@ -14264,7 +14264,7 @@
           "position": "D/ST",
           "nfl_team": "SEA",
           "injury_status": null,
-          "projected": 38.32558111,
+          "projected": 38.32561524,
           "adp": 170.0,
           "week_projected": 8.02,
           "opponent": "NYG",
@@ -14277,8 +14277,8 @@
           "avg_pts": 8.8,
           "proj_avg": 2.2,
           "pos_rank": 3,
-          "pct_owned": 92.1,
-          "pct_started": 72.7,
+          "pct_owned": 92.4,
+          "pct_started": 73.6,
           "bye_weeks": [
             11
           ],
@@ -14354,7 +14354,7 @@
           "position": "RB",
           "nfl_team": "CHI",
           "injury_status": "Questionable",
-          "projected": 72.18350354,
+          "projected": 72.18244075,
           "adp": 170.0,
           "week_projected": 15.25,
           "opponent": "MIA",
@@ -14368,7 +14368,7 @@
           "proj_avg": 18.1,
           "pos_rank": 10,
           "pct_owned": 97.5,
-          "pct_started": 79.7,
+          "pct_started": 78.8,
           "bye_weeks": [
             10
           ],
@@ -14509,7 +14509,7 @@
           "position": "QB",
           "nfl_team": "CAR",
           "injury_status": null,
-          "projected": 80.72856434,
+          "projected": 80.7274422,
           "adp": 170.0,
           "week_projected": 17.68,
           "opponent": "NO",
@@ -14522,8 +14522,8 @@
           "avg_pts": 17.6,
           "proj_avg": 16.1,
           "pos_rank": 11,
-          "pct_owned": 74.7,
-          "pct_started": 38.7,
+          "pct_owned": 74.8,
+          "pct_started": 39.1,
           "bye_weeks": [
             5
           ],
@@ -14650,7 +14650,7 @@
           "position": "WR",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 62.31301183,
+          "projected": 62.31093448,
           "adp": 170.0,
           "week_projected": 13.81,
           "opponent": "TEN",
@@ -14664,7 +14664,7 @@
           "proj_avg": 12.5,
           "pos_rank": 20,
           "pct_owned": 93.4,
-          "pct_started": 70.5,
+          "pct_started": 70.9,
           "bye_weeks": [
             6
           ],
@@ -14798,8 +14798,8 @@
           "avg_pts": 10.4,
           "proj_avg": 10.8,
           "pos_rank": 43,
-          "pct_owned": 93.7,
-          "pct_started": 53.1,
+          "pct_owned": 93.6,
+          "pct_started": 53.0,
           "bye_weeks": [
             5
           ],
@@ -14903,7 +14903,7 @@
           "position": "TE",
           "nfl_team": "WAS",
           "injury_status": null,
-          "projected": 43.23405712,
+          "projected": 43.2351195,
           "adp": 170.0,
           "week_projected": 8.41,
           "opponent": "HOU",
@@ -14916,8 +14916,8 @@
           "avg_pts": 7.2,
           "proj_avg": 8.7,
           "pos_rank": 30,
-          "pct_owned": 63.6,
-          "pct_started": 36.8,
+          "pct_owned": 63.4,
+          "pct_started": 36.5,
           "bye_weeks": [
             7
           ],
@@ -15035,8 +15035,8 @@
           "avg_pts": 7.9,
           "proj_avg": 1.7,
           "pos_rank": 6,
-          "pct_owned": 81.2,
-          "pct_started": 72.0,
+          "pct_owned": 81.9,
+          "pct_started": 73.2,
           "bye_weeks": [
             10
           ],
@@ -15180,7 +15180,7 @@
           "position": "D/ST",
           "nfl_team": "NYG",
           "injury_status": null,
-          "projected": 27.7185771,
+          "projected": 27.70390535,
           "adp": 170.0,
           "week_projected": 5.35,
           "opponent": "SEA",
@@ -15193,7 +15193,7 @@
           "avg_pts": 5.5,
           "proj_avg": 1.6,
           "pos_rank": 18,
-          "pct_owned": 14.9,
+          "pct_owned": 14.8,
           "pct_started": 8.1,
           "bye_weeks": [
             8
@@ -15269,7 +15269,7 @@
           "position": "RB",
           "nfl_team": "TB",
           "injury_status": null,
-          "projected": 102.0518242,
+          "projected": 102.05100472,
           "adp": 170.0,
           "week_projected": 20.24,
           "opponent": "BAL",
@@ -15282,7 +15282,7 @@
           "avg_pts": 19.1,
           "proj_avg": 20.4,
           "pos_rank": 6,
-          "pct_owned": 99.2,
+          "pct_owned": 99.3,
           "pct_started": 94.0,
           "bye_weeks": [
             10
@@ -15421,7 +15421,7 @@
           "position": "RB",
           "nfl_team": "JAC",
           "injury_status": "Questionable",
-          "projected": 65.06993745,
+          "projected": 65.0698723,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "PIT",
@@ -15434,8 +15434,8 @@
           "avg_pts": 15.6,
           "proj_avg": 16.3,
           "pos_rank": 18,
-          "pct_owned": 94.1,
-          "pct_started": 25.3,
+          "pct_owned": 94.0,
+          "pct_started": 22.8,
           "bye_weeks": [
             7
           ],
@@ -15564,7 +15564,7 @@
           "position": "RB",
           "nfl_team": "LV",
           "injury_status": null,
-          "projected": 78.28625936,
+          "projected": 78.28151859,
           "adp": 170.0,
           "week_projected": 16.45,
           "opponent": "LAC",
@@ -15578,7 +15578,7 @@
           "proj_avg": 15.7,
           "pos_rank": 11,
           "pct_owned": 98.6,
-          "pct_started": 77.3,
+          "pct_started": 78.7,
           "bye_weeks": [
             13
           ],
@@ -15851,7 +15851,7 @@
           "proj_avg": 13.9,
           "pos_rank": 3,
           "pct_owned": 99.3,
-          "pct_started": 93.3,
+          "pct_started": 93.4,
           "bye_weeks": [
             8
           ],
@@ -15969,7 +15969,7 @@
           "position": "QB",
           "nfl_team": "BUF",
           "injury_status": null,
-          "projected": 98.72584703,
+          "projected": 98.72259935,
           "adp": 170.0,
           "week_projected": 19.26,
           "opponent": "GB",
@@ -15980,10 +15980,10 @@
           "kickoff": "2026-12-14T01:20",
           "season_pts": 260.4,
           "avg_pts": 21.7,
-          "proj_avg": 19.8,
+          "proj_avg": 19.7,
           "pos_rank": 3,
           "pct_owned": 99.9,
-          "pct_started": 90.4,
+          "pct_started": 90.2,
           "bye_weeks": [
             7
           ],
@@ -16124,7 +16124,7 @@
           "position": "TE",
           "nfl_team": "MIN",
           "injury_status": null,
-          "projected": 57.32233662,
+          "projected": 58.59886578,
           "adp": 170.0,
           "week_projected": 11.57,
           "opponent": "NE",
@@ -16135,7 +16135,7 @@
           "kickoff": "2026-12-11T01:15",
           "season_pts": 136.2,
           "avg_pts": 11.3,
-          "proj_avg": 11.5,
+          "proj_avg": 11.7,
           "pos_rank": 7,
           "pct_owned": 92.6,
           "pct_started": 70.1,
@@ -16364,7 +16364,7 @@
           "position": "RB",
           "nfl_team": "TEN",
           "injury_status": null,
-          "projected": 91.15123999,
+          "projected": 91.15124819,
           "adp": 170.0,
           "week_projected": 16.99,
           "opponent": "DET",
@@ -16511,7 +16511,7 @@
           "position": "WR",
           "nfl_team": "DAL",
           "injury_status": "Questionable",
-          "projected": 85.69486697,
+          "projected": 85.6945499,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "BYE",
@@ -16525,7 +16525,7 @@
           "proj_avg": 21.4,
           "pos_rank": 2,
           "pct_owned": 99.9,
-          "pct_started": 31.6,
+          "pct_started": 29.9,
           "bye_weeks": [
             14
           ],
@@ -16669,7 +16669,7 @@
           "proj_avg": 10.2,
           "pos_rank": 1,
           "pct_owned": 90.7,
-          "pct_started": 85.9,
+          "pct_started": 85.8,
           "bye_weeks": [
             7
           ],
@@ -16757,7 +16757,7 @@
           "avg_pts": 9.3,
           "proj_avg": 9.6,
           "pos_rank": 40,
-          "pct_owned": 81.6,
+          "pct_owned": 81.5,
           "pct_started": 28.4,
           "bye_weeks": [
             10
@@ -16877,7 +16877,7 @@
           "position": "QB",
           "nfl_team": "HOU",
           "injury_status": null,
-          "projected": 97.65839474,
+          "projected": 97.65733006,
           "adp": 170.0,
           "week_projected": 18.89,
           "opponent": "WSH",
@@ -16891,7 +16891,7 @@
           "proj_avg": 19.5,
           "pos_rank": 5,
           "pct_owned": 90.3,
-          "pct_started": 65.2,
+          "pct_started": 65.6,
           "bye_weeks": [
             8
           ],
@@ -17028,7 +17028,7 @@
           "position": "QB",
           "nfl_team": "BUF",
           "injury_status": null,
-          "projected": 98.72584703,
+          "projected": 98.72259935,
           "adp": 170.0,
           "week_projected": 19.26,
           "opponent": "GB",
@@ -17039,10 +17039,10 @@
           "kickoff": "2026-12-14T01:20",
           "season_pts": 260.4,
           "avg_pts": 21.7,
-          "proj_avg": 19.8,
+          "proj_avg": 19.7,
           "pos_rank": 3,
           "pct_owned": 99.9,
-          "pct_started": 90.4,
+          "pct_started": 90.2,
           "bye_weeks": [
             7
           ],
@@ -17184,7 +17184,7 @@
           "position": "RB",
           "nfl_team": "TB",
           "injury_status": null,
-          "projected": 102.0518242,
+          "projected": 102.05100472,
           "adp": 170.0,
           "week_projected": 20.24,
           "opponent": "BAL",
@@ -17197,7 +17197,7 @@
           "avg_pts": 19.1,
           "proj_avg": 20.4,
           "pos_rank": 6,
-          "pct_owned": 99.2,
+          "pct_owned": 99.3,
           "pct_started": 94.0,
           "bye_weeks": [
             10
@@ -17337,7 +17337,7 @@
           "position": "RB",
           "nfl_team": "TEN",
           "injury_status": null,
-          "projected": 91.15123999,
+          "projected": 91.15124819,
           "adp": 170.0,
           "week_projected": 16.99,
           "opponent": "DET",
@@ -17485,7 +17485,7 @@
           "position": "WR",
           "nfl_team": "DAL",
           "injury_status": "Questionable",
-          "projected": 85.69486697,
+          "projected": 85.6945499,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "BYE",
@@ -17499,7 +17499,7 @@
           "proj_avg": 21.4,
           "pos_rank": 2,
           "pct_owned": 99.9,
-          "pct_started": 31.6,
+          "pct_started": 29.9,
           "bye_weeks": [
             14
           ],
@@ -17643,7 +17643,7 @@
           "avg_pts": 9.3,
           "proj_avg": 9.6,
           "pos_rank": 40,
-          "pct_owned": 81.6,
+          "pct_owned": 81.5,
           "pct_started": 28.4,
           "bye_weeks": [
             10
@@ -17778,7 +17778,7 @@
           "proj_avg": 13.9,
           "pos_rank": 3,
           "pct_owned": 99.3,
-          "pct_started": 93.3,
+          "pct_started": 93.4,
           "bye_weeks": [
             8
           ],
@@ -17911,7 +17911,7 @@
           "proj_avg": 10.2,
           "pos_rank": 1,
           "pct_owned": 90.7,
-          "pct_started": 85.9,
+          "pct_started": 85.8,
           "bye_weeks": [
             7
           ],
@@ -17987,7 +17987,7 @@
           "position": "D/ST",
           "nfl_team": "NYG",
           "injury_status": null,
-          "projected": 27.7185771,
+          "projected": 27.70390535,
           "adp": 170.0,
           "week_projected": 5.35,
           "opponent": "SEA",
@@ -18000,7 +18000,7 @@
           "avg_pts": 5.5,
           "proj_avg": 1.6,
           "pos_rank": 18,
-          "pct_owned": 14.9,
+          "pct_owned": 14.8,
           "pct_started": 8.1,
           "bye_weeks": [
             8
@@ -18077,7 +18077,7 @@
           "position": "RB",
           "nfl_team": "LV",
           "injury_status": null,
-          "projected": 78.28625936,
+          "projected": 78.28151859,
           "adp": 170.0,
           "week_projected": 16.45,
           "opponent": "LAC",
@@ -18091,7 +18091,7 @@
           "proj_avg": 15.7,
           "pos_rank": 11,
           "pct_owned": 98.6,
-          "pct_started": 77.3,
+          "pct_started": 78.7,
           "bye_weeks": [
             13
           ],
@@ -18233,7 +18233,7 @@
           "position": "QB",
           "nfl_team": "HOU",
           "injury_status": null,
-          "projected": 97.65839474,
+          "projected": 97.65733006,
           "adp": 170.0,
           "week_projected": 18.89,
           "opponent": "WSH",
@@ -18247,7 +18247,7 @@
           "proj_avg": 19.5,
           "pos_rank": 5,
           "pct_owned": 90.3,
-          "pct_started": 65.2,
+          "pct_started": 65.6,
           "bye_weeks": [
             8
           ],
@@ -18382,7 +18382,7 @@
           "position": "RB",
           "nfl_team": "JAC",
           "injury_status": "Questionable",
-          "projected": 65.06993745,
+          "projected": 65.0698723,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "PIT",
@@ -18395,8 +18395,8 @@
           "avg_pts": 15.6,
           "proj_avg": 16.3,
           "pos_rank": 18,
-          "pct_owned": 94.1,
-          "pct_started": 25.3,
+          "pct_owned": 94.0,
+          "pct_started": 22.8,
           "bye_weeks": [
             7
           ],
@@ -18525,7 +18525,7 @@
           "position": "TE",
           "nfl_team": "MIN",
           "injury_status": null,
-          "projected": 57.32233662,
+          "projected": 58.59886578,
           "adp": 170.0,
           "week_projected": 11.57,
           "opponent": "NE",
@@ -18536,7 +18536,7 @@
           "kickoff": "2026-12-11T01:15",
           "season_pts": 136.2,
           "avg_pts": 11.3,
-          "proj_avg": 11.5,
+          "proj_avg": 11.7,
           "pos_rank": 7,
           "pct_owned": 92.6,
           "pct_started": 70.1,
@@ -18954,7 +18954,7 @@
           "position": "D/ST",
           "nfl_team": "PHI",
           "injury_status": null,
-          "projected": 18.73747516,
+          "projected": 18.73750834,
           "adp": 170.0,
           "week_projected": 4.98,
           "opponent": "IND",
@@ -18967,8 +18967,8 @@
           "avg_pts": 3.6,
           "proj_avg": 1.1,
           "pos_rank": 25,
-          "pct_owned": 45.9,
-          "pct_started": 36.2,
+          "pct_owned": 45.5,
+          "pct_started": 35.8,
           "bye_weeks": [
             10
           ],
@@ -19034,7 +19034,7 @@
               "played": true
             }
           ],
-          "current_slot": "D/ST"
+          "current_slot": "BE"
         },
         {
           "player_id": "espn_-16033",
@@ -19043,7 +19043,7 @@
           "position": "D/ST",
           "nfl_team": "BAL",
           "injury_status": null,
-          "projected": 25.54057029,
+          "projected": 25.53864188,
           "adp": 170.0,
           "week_projected": 5.43,
           "opponent": "TB",
@@ -19057,7 +19057,7 @@
           "proj_avg": 1.5,
           "pos_rank": 21,
           "pct_owned": 38.4,
-          "pct_started": 24.8,
+          "pct_started": 24.9,
           "bye_weeks": [
             13
           ],
@@ -19123,7 +19123,7 @@
               "played": true
             }
           ],
-          "current_slot": "BE"
+          "current_slot": "D/ST"
         },
         {
           "player_id": "p_10859",
@@ -19132,7 +19132,7 @@
           "position": "TE",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 50.53690725,
+          "projected": 50.53518758,
           "adp": 170.0,
           "week_projected": 11.14,
           "opponent": "TEN",
@@ -19146,7 +19146,7 @@
           "proj_avg": 10.1,
           "pos_rank": 8,
           "pct_owned": 96.3,
-          "pct_started": 80.7,
+          "pct_started": 80.9,
           "bye_weeks": [
             6
           ],
@@ -19263,7 +19263,7 @@
           "position": "WR",
           "nfl_team": "TB",
           "injury_status": null,
-          "projected": 57.09930259,
+          "projected": 57.09842701,
           "adp": 170.0,
           "week_projected": 11.77,
           "opponent": "BAL",
@@ -19277,7 +19277,7 @@
           "proj_avg": 11.4,
           "pos_rank": 38,
           "pct_owned": 91.3,
-          "pct_started": 52.1,
+          "pct_started": 52.4,
           "bye_weeks": [
             10
           ],
@@ -19393,7 +19393,7 @@
           "position": "RB",
           "nfl_team": "WAS",
           "injury_status": null,
-          "projected": 55.50142809,
+          "projected": 55.50175548,
           "adp": 170.0,
           "week_projected": 10.25,
           "opponent": "HOU",
@@ -19406,8 +19406,8 @@
           "avg_pts": 11.0,
           "proj_avg": 11.1,
           "pos_rank": 34,
-          "pct_owned": 74.3,
-          "pct_started": 30.4,
+          "pct_owned": 74.2,
+          "pct_started": 30.3,
           "bye_weeks": [
             7
           ],
@@ -19524,7 +19524,7 @@
           "position": "WR",
           "nfl_team": "CLE",
           "injury_status": null,
-          "projected": 53.68801728,
+          "projected": 53.68872125,
           "adp": 170.0,
           "week_projected": 11.19,
           "opponent": "ATL",
@@ -19537,8 +19537,8 @@
           "avg_pts": 9.8,
           "proj_avg": 10.7,
           "pos_rank": 42,
-          "pct_owned": 68.6,
-          "pct_started": 17.1,
+          "pct_owned": 68.9,
+          "pct_started": 18.3,
           "bye_weeks": [
             11
           ],
@@ -19649,7 +19649,7 @@
           "position": "K",
           "nfl_team": "PIT",
           "injury_status": null,
-          "projected": 47.77610629,
+          "projected": 47.77526599,
           "adp": 170.0,
           "week_projected": 8.73,
           "opponent": "JAX",
@@ -19662,8 +19662,8 @@
           "avg_pts": 9.3,
           "proj_avg": 9.6,
           "pos_rank": 11,
-          "pct_owned": 60.8,
-          "pct_started": 48.8,
+          "pct_owned": 60.6,
+          "pct_started": 48.6,
           "bye_weeks": [
             9
           ],
@@ -19847,7 +19847,7 @@
           "position": "RB",
           "nfl_team": "BAL",
           "injury_status": null,
-          "projected": 76.75322095,
+          "projected": 76.75073178,
           "adp": 170.0,
           "week_projected": 16.53,
           "opponent": "TB",
@@ -19861,7 +19861,7 @@
           "proj_avg": 15.3,
           "pos_rank": 12,
           "pct_owned": 99.0,
-          "pct_started": 74.8,
+          "pct_started": 76.1,
           "bye_weeks": [
             13
           ],
@@ -20002,7 +20002,7 @@
           "position": "QB",
           "nfl_team": "DAL",
           "injury_status": null,
-          "projected": 75.58919323,
+          "projected": 75.58904709,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "BYE",
@@ -20016,7 +20016,7 @@
           "proj_avg": 18.9,
           "pos_rank": 2,
           "pct_owned": 94.7,
-          "pct_started": 23.9,
+          "pct_started": 22.6,
           "bye_weeks": [
             14
           ],
@@ -20324,7 +20324,7 @@
           "position": "WR",
           "nfl_team": "CIN",
           "injury_status": null,
-          "projected": 70.74055605,
+          "projected": 70.74026752,
           "adp": 170.0,
           "week_projected": 13.3,
           "opponent": "KC",
@@ -20338,7 +20338,7 @@
           "proj_avg": 14.2,
           "pos_rank": 11,
           "pct_owned": 98.5,
-          "pct_started": 62.9,
+          "pct_started": 64.8,
           "bye_weeks": [
             6
           ],
@@ -20448,7 +20448,7 @@
           "position": "RB",
           "nfl_team": "NE",
           "injury_status": null,
-          "projected": 83.85903408,
+          "projected": 83.85500618,
           "adp": 170.0,
           "week_projected": 16.5,
           "opponent": "MIN",
@@ -20610,7 +20610,7 @@
           "position": "WR",
           "nfl_team": "NO",
           "injury_status": null,
-          "projected": 67.95766835,
+          "projected": 67.95937469,
           "adp": 170.0,
           "week_projected": 14.0,
           "opponent": "CAR",
@@ -20624,7 +20624,7 @@
           "proj_avg": 13.6,
           "pos_rank": 9,
           "pct_owned": 98.9,
-          "pct_started": 86.1,
+          "pct_started": 86.2,
           "bye_weeks": [
             8
           ],
@@ -20751,7 +20751,7 @@
           "proj_avg": 22.5,
           "pos_rank": 4,
           "pct_owned": 98.8,
-          "pct_started": 77.8,
+          "pct_started": 78.2,
           "bye_weeks": [
             8
           ],
@@ -20897,7 +20897,7 @@
           "proj_avg": 22.5,
           "pos_rank": 4,
           "pct_owned": 98.8,
-          "pct_started": 77.8,
+          "pct_started": 78.2,
           "bye_weeks": [
             8
           ],
@@ -21191,7 +21191,7 @@
           "position": "RB",
           "nfl_team": "NE",
           "injury_status": null,
-          "projected": 83.85903408,
+          "projected": 83.85500618,
           "adp": 170.0,
           "week_projected": 16.5,
           "opponent": "MIN",
@@ -21354,7 +21354,7 @@
           "position": "WR",
           "nfl_team": "CIN",
           "injury_status": null,
-          "projected": 70.74055605,
+          "projected": 70.74026752,
           "adp": 170.0,
           "week_projected": 13.3,
           "opponent": "KC",
@@ -21368,7 +21368,7 @@
           "proj_avg": 14.2,
           "pos_rank": 11,
           "pct_owned": 98.5,
-          "pct_started": 62.9,
+          "pct_started": 64.8,
           "bye_weeks": [
             6
           ],
@@ -21479,7 +21479,7 @@
           "position": "WR",
           "nfl_team": "NO",
           "injury_status": null,
-          "projected": 67.95766835,
+          "projected": 67.95937469,
           "adp": 170.0,
           "week_projected": 14.0,
           "opponent": "CAR",
@@ -21493,7 +21493,7 @@
           "proj_avg": 13.6,
           "pos_rank": 9,
           "pct_owned": 98.9,
-          "pct_started": 86.1,
+          "pct_started": 86.2,
           "bye_weeks": [
             8
           ],
@@ -21607,7 +21607,7 @@
           "position": "TE",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 50.53690725,
+          "projected": 50.53518758,
           "adp": 170.0,
           "week_projected": 11.14,
           "opponent": "TEN",
@@ -21621,7 +21621,7 @@
           "proj_avg": 10.1,
           "pos_rank": 8,
           "pct_owned": 96.3,
-          "pct_started": 80.7,
+          "pct_started": 80.9,
           "bye_weeks": [
             6
           ],
@@ -21739,7 +21739,7 @@
           "position": "K",
           "nfl_team": "PIT",
           "injury_status": null,
-          "projected": 47.77610629,
+          "projected": 47.77526599,
           "adp": 170.0,
           "week_projected": 8.73,
           "opponent": "JAX",
@@ -21752,8 +21752,8 @@
           "avg_pts": 9.3,
           "proj_avg": 9.6,
           "pos_rank": 11,
-          "pct_owned": 60.8,
-          "pct_started": 48.8,
+          "pct_owned": 60.6,
+          "pct_started": 48.6,
           "bye_weeks": [
             9
           ],
@@ -21829,7 +21829,7 @@
           "position": "D/ST",
           "nfl_team": "BAL",
           "injury_status": null,
-          "projected": 25.54057029,
+          "projected": 25.53864188,
           "adp": 170.0,
           "week_projected": 5.43,
           "opponent": "TB",
@@ -21843,7 +21843,7 @@
           "proj_avg": 1.5,
           "pos_rank": 21,
           "pct_owned": 38.4,
-          "pct_started": 24.8,
+          "pct_started": 24.9,
           "bye_weeks": [
             13
           ],
@@ -21909,7 +21909,7 @@
               "played": true
             }
           ],
-          "current_slot": "BE",
+          "current_slot": "D/ST",
           "slot": "D/ST"
         },
         {
@@ -21919,7 +21919,7 @@
           "position": "RB",
           "nfl_team": "BAL",
           "injury_status": null,
-          "projected": 76.75322095,
+          "projected": 76.75073178,
           "adp": 170.0,
           "week_projected": 16.53,
           "opponent": "TB",
@@ -21933,7 +21933,7 @@
           "proj_avg": 15.3,
           "pos_rank": 12,
           "pct_owned": 99.0,
-          "pct_started": 74.8,
+          "pct_started": 76.1,
           "bye_weeks": [
             13
           ],
@@ -22077,7 +22077,7 @@
           "position": "QB",
           "nfl_team": "DAL",
           "injury_status": null,
-          "projected": 75.58919323,
+          "projected": 75.58904709,
           "adp": 170.0,
           "week_projected": 0.0,
           "opponent": "BYE",
@@ -22091,7 +22091,7 @@
           "proj_avg": 18.9,
           "pos_rank": 2,
           "pct_owned": 94.7,
-          "pct_started": 23.9,
+          "pct_started": 22.6,
           "bye_weeks": [
             14
           ],
@@ -22237,7 +22237,7 @@
           "position": "WR",
           "nfl_team": "TB",
           "injury_status": null,
-          "projected": 57.09930259,
+          "projected": 57.09842701,
           "adp": 170.0,
           "week_projected": 11.77,
           "opponent": "BAL",
@@ -22251,7 +22251,7 @@
           "proj_avg": 11.4,
           "pos_rank": 38,
           "pct_owned": 91.3,
-          "pct_started": 52.1,
+          "pct_started": 52.4,
           "bye_weeks": [
             10
           ],
@@ -22367,7 +22367,7 @@
           "position": "RB",
           "nfl_team": "WAS",
           "injury_status": null,
-          "projected": 55.50142809,
+          "projected": 55.50175548,
           "adp": 170.0,
           "week_projected": 10.25,
           "opponent": "HOU",
@@ -22380,8 +22380,8 @@
           "avg_pts": 11.0,
           "proj_avg": 11.1,
           "pos_rank": 34,
-          "pct_owned": 74.3,
-          "pct_started": 30.4,
+          "pct_owned": 74.2,
+          "pct_started": 30.3,
           "bye_weeks": [
             7
           ],
@@ -22607,7 +22607,7 @@
           "position": "WR",
           "nfl_team": "CLE",
           "injury_status": null,
-          "projected": 53.68801728,
+          "projected": 53.68872125,
           "adp": 170.0,
           "week_projected": 11.19,
           "opponent": "ATL",
@@ -22620,8 +22620,8 @@
           "avg_pts": 9.8,
           "proj_avg": 10.7,
           "pos_rank": 42,
-          "pct_owned": 68.6,
-          "pct_started": 17.1,
+          "pct_owned": 68.9,
+          "pct_started": 18.3,
           "bye_weeks": [
             11
           ],
@@ -22732,7 +22732,7 @@
           "position": "D/ST",
           "nfl_team": "PHI",
           "injury_status": null,
-          "projected": 18.73747516,
+          "projected": 18.73750834,
           "adp": 170.0,
           "week_projected": 4.98,
           "opponent": "IND",
@@ -22745,8 +22745,8 @@
           "avg_pts": 3.6,
           "proj_avg": 1.1,
           "pos_rank": 25,
-          "pct_owned": 45.9,
-          "pct_started": 36.2,
+          "pct_owned": 45.5,
+          "pct_started": 35.8,
           "bye_weeks": [
             10
           ],
@@ -22812,7 +22812,7 @@
               "played": true
             }
           ],
-          "current_slot": "D/ST"
+          "current_slot": "BE"
         }
       ],
       "projected": 638.4,
@@ -22903,8 +22903,8 @@
           "avg_pts": 6.7,
           "proj_avg": 2.2,
           "pos_rank": 10,
-          "pct_owned": 66.0,
-          "pct_started": 28.5,
+          "pct_owned": 65.7,
+          "pct_started": 28.1,
           "bye_weeks": [
             11
           ],
@@ -22979,9 +22979,9 @@
           "position": "D/ST",
           "nfl_team": "PIT",
           "injury_status": null,
-          "projected": 37.70080437,
+          "projected": 37.66985699,
           "adp": 170.0,
-          "week_projected": 6.06,
+          "week_projected": 5.95,
           "opponent": "JAX",
           "on_bye": false,
           "week_pts": 0.0,
@@ -23081,8 +23081,8 @@
           "avg_pts": 8.8,
           "proj_avg": 9.7,
           "pos_rank": 8,
-          "pct_owned": 87.3,
-          "pct_started": 43.7,
+          "pct_owned": 86.9,
+          "pct_started": 41.6,
           "bye_weeks": [
             14
           ],
@@ -23162,7 +23162,7 @@
           "position": "WR",
           "nfl_team": "NYG",
           "injury_status": null,
-          "projected": 75.85945439,
+          "projected": 75.86037327,
           "adp": 170.0,
           "week_projected": 13.81,
           "opponent": "SEA",
@@ -23176,7 +23176,7 @@
           "proj_avg": 15.2,
           "pos_rank": 15,
           "pct_owned": 98.9,
-          "pct_started": 74.8,
+          "pct_started": 75.2,
           "bye_weeks": [
             8
           ],
@@ -23281,7 +23281,7 @@
               "rey": 27.0
             }
           ],
-          "current_slot": "BE"
+          "current_slot": "RB/WR/TE"
         },
         {
           "player_id": "p_11729",
@@ -23290,7 +23290,7 @@
           "position": "RB",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 16.4059133,
+          "projected": 16.40573838,
           "adp": 170.0,
           "week_projected": 6.09,
           "opponent": "TEN",
@@ -23303,8 +23303,8 @@
           "avg_pts": 3.7,
           "proj_avg": 3.3,
           "pos_rank": 62,
-          "pct_owned": 27.0,
-          "pct_started": 2.4,
+          "pct_owned": 27.2,
+          "pct_started": 2.5,
           "bye_weeks": [
             6
           ],
@@ -23431,7 +23431,7 @@
           "position": "WR",
           "nfl_team": "CAR",
           "injury_status": null,
-          "projected": 71.70257821,
+          "projected": 71.70408196,
           "adp": 170.0,
           "week_projected": 14.77,
           "opponent": "NO",
@@ -23445,7 +23445,7 @@
           "proj_avg": 14.3,
           "pos_rank": 10,
           "pct_owned": 98.1,
-          "pct_started": 87.0,
+          "pct_started": 87.2,
           "bye_weeks": [
             5
           ],
@@ -23560,7 +23560,7 @@
           "position": "RB",
           "nfl_team": "PHI",
           "injury_status": null,
-          "projected": 53.87092653,
+          "projected": 53.87094619,
           "adp": 170.0,
           "week_projected": 13.32,
           "opponent": "IND",
@@ -23574,7 +23574,7 @@
           "proj_avg": 10.8,
           "pos_rank": 31,
           "pct_owned": 96.2,
-          "pct_started": 74.4,
+          "pct_started": 74.9,
           "bye_weeks": [
             10
           ],
@@ -23709,7 +23709,7 @@
           "avg_pts": 15.8,
           "proj_avg": 0.0,
           "pos_rank": 32,
-          "pct_owned": 69.1,
+          "pct_owned": 69.0,
           "pct_started": 10.3,
           "bye_weeks": [
             13
@@ -23820,8 +23820,8 @@
           "avg_pts": 10.2,
           "proj_avg": 10.9,
           "pos_rank": 6,
-          "pct_owned": 39.5,
-          "pct_started": 34.0,
+          "pct_owned": 40.4,
+          "pct_started": 35.1,
           "bye_weeks": [
             13
           ],
@@ -23910,7 +23910,7 @@
           "proj_avg": 16.7,
           "pos_rank": 7,
           "pct_owned": 87.9,
-          "pct_started": 37.2,
+          "pct_started": 37.0,
           "bye_weeks": [
             11
           ],
@@ -24036,7 +24036,7 @@
           "position": "WR",
           "nfl_team": "ATL",
           "injury_status": null,
-          "projected": 72.90836055,
+          "projected": 72.9083648,
           "adp": 170.0,
           "week_projected": 13.45,
           "opponent": "CLE",
@@ -24167,7 +24167,7 @@
           "position": "TE",
           "nfl_team": "NYG",
           "injury_status": null,
-          "projected": 61.85139501,
+          "projected": 61.85211058,
           "adp": 170.0,
           "week_projected": 11.3,
           "opponent": "SEA",
@@ -24180,7 +24180,7 @@
           "avg_pts": 15.3,
           "proj_avg": 12.4,
           "pos_rank": 2,
-          "pct_owned": 97.5,
+          "pct_owned": 97.6,
           "pct_started": 79.5,
           "bye_weeks": [
             8
@@ -24298,7 +24298,7 @@
           "position": "RB",
           "nfl_team": "LA",
           "injury_status": null,
-          "projected": 58.49834394,
+          "projected": 58.49841599,
           "adp": 170.0,
           "week_projected": 12.18,
           "opponent": "SF",
@@ -24311,8 +24311,8 @@
           "avg_pts": 15.3,
           "proj_avg": 11.7,
           "pos_rank": 13,
-          "pct_owned": 96.8,
-          "pct_started": 50.9,
+          "pct_owned": 96.7,
+          "pct_started": 51.0,
           "bye_weeks": [
             11
           ],
@@ -24454,7 +24454,7 @@
           "position": "RB",
           "nfl_team": "DET",
           "injury_status": "Questionable",
-          "projected": 126.88165245,
+          "projected": 126.88011966,
           "adp": 170.0,
           "week_projected": 26.39,
           "opponent": "TEN",
@@ -24612,10 +24612,10 @@
           "name": "Parker Washington",
           "position": "WR",
           "nfl_team": "JAC",
-          "injury_status": "Questionable",
-          "projected": 78.6191223,
+          "injury_status": "Out",
+          "projected": 64.0549411,
           "adp": 170.0,
-          "week_projected": 14.56,
+          "week_projected": 0.0,
           "opponent": "PIT",
           "on_bye": false,
           "week_pts": 0.0,
@@ -24624,10 +24624,10 @@
           "kickoff": "2026-12-15T01:15",
           "season_pts": 156.1,
           "avg_pts": 15.6,
-          "proj_avg": 19.6,
+          "proj_avg": 16.0,
           "pos_rank": 16,
-          "pct_owned": 96.2,
-          "pct_started": 45.7,
+          "pct_owned": 96.1,
+          "pct_started": 31.9,
           "bye_weeks": [
             7
           ],
@@ -24732,7 +24732,7 @@
               "played": false
             }
           ],
-          "current_slot": "RB/WR/TE"
+          "current_slot": "BE"
         }
       ],
       "starters": [
@@ -24757,7 +24757,7 @@
           "proj_avg": 16.7,
           "pos_rank": 7,
           "pct_owned": 87.9,
-          "pct_started": 37.2,
+          "pct_started": 37.0,
           "bye_weeks": [
             11
           ],
@@ -24884,7 +24884,7 @@
           "position": "RB",
           "nfl_team": "DET",
           "injury_status": "Questionable",
-          "projected": 126.88165245,
+          "projected": 126.88011966,
           "adp": 170.0,
           "week_projected": 26.39,
           "opponent": "TEN",
@@ -25044,7 +25044,7 @@
           "position": "RB",
           "nfl_team": "LA",
           "injury_status": null,
-          "projected": 58.49834394,
+          "projected": 58.49841599,
           "adp": 170.0,
           "week_projected": 12.18,
           "opponent": "SF",
@@ -25057,8 +25057,8 @@
           "avg_pts": 15.3,
           "proj_avg": 11.7,
           "pos_rank": 13,
-          "pct_owned": 96.8,
-          "pct_started": 50.9,
+          "pct_owned": 96.7,
+          "pct_started": 51.0,
           "bye_weeks": [
             11
           ],
@@ -25195,142 +25195,13 @@
           "slot": "RB"
         },
         {
-          "player_id": "p_9487",
-          "espn_id": "4432620",
-          "name": "Parker Washington",
-          "position": "WR",
-          "nfl_team": "JAC",
-          "injury_status": "Questionable",
-          "projected": 78.6191223,
-          "adp": 170.0,
-          "week_projected": 14.56,
-          "opponent": "PIT",
-          "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
-          "opp_rank": 11,
-          "kickoff": "2026-12-15T01:15",
-          "season_pts": 156.1,
-          "avg_pts": 15.6,
-          "proj_avg": 19.6,
-          "pos_rank": 16,
-          "pct_owned": 96.2,
-          "pct_started": 45.7,
-          "bye_weeks": [
-            7
-          ],
-          "history": [
-            {
-              "w": 1,
-              "pts": 19.3,
-              "played": true,
-              "tgt": 6.0,
-              "rec": 5.0,
-              "rey": 83.0,
-              "retd": 1.0
-            },
-            {
-              "w": 2,
-              "pts": 16.8,
-              "played": true,
-              "tgt": 12.0,
-              "rec": 7.0,
-              "rey": 98.0
-            },
-            {
-              "w": 3,
-              "pts": 13.0,
-              "played": true,
-              "tgt": 5.0,
-              "rec": 3.0,
-              "rey": 40.0,
-              "retd": 1.0
-            },
-            {
-              "w": 4,
-              "pts": 2.0,
-              "played": true,
-              "tgt": 3.0,
-              "rec": 1.0,
-              "rey": 7.0,
-              "car": 1.0,
-              "ruy": 3.0
-            },
-            {
-              "w": 5,
-              "pts": 30.4,
-              "played": true,
-              "tgt": 9.0,
-              "rec": 6.0,
-              "rey": 124.0,
-              "retd": 2.0
-            },
-            {
-              "w": 6,
-              "pts": 10.4,
-              "played": true,
-              "tgt": 11.0,
-              "rec": 4.0,
-              "rey": 64.0
-            },
-            {
-              "w": 8,
-              "pts": 3.6,
-              "played": true,
-              "tgt": 2.0,
-              "rec": 1.0,
-              "rey": 16.0,
-              "car": 1.0,
-              "ruy": 10.0
-            },
-            {
-              "w": 9,
-              "pts": 14.1,
-              "played": true,
-              "tgt": 7.0,
-              "rec": 2.0,
-              "rey": 61.0,
-              "retd": 1.0
-            },
-            {
-              "w": 10,
-              "pts": 28.2,
-              "played": true,
-              "tgt": 9.0,
-              "rec": 7.0,
-              "rey": 152.0,
-              "retd": 1.0
-            },
-            {
-              "w": 11,
-              "pts": 18.3,
-              "played": true,
-              "tgt": 17.0,
-              "rec": 8.0,
-              "rey": 103.0
-            },
-            {
-              "w": 12,
-              "pts": 0.0,
-              "played": false
-            },
-            {
-              "w": 13,
-              "pts": 0.0,
-              "played": false
-            }
-          ],
-          "current_slot": "RB/WR/TE",
-          "slot": "WR"
-        },
-        {
           "player_id": "p_11632",
           "espn_id": "4595348",
           "name": "Malik Nabers",
           "position": "WR",
           "nfl_team": "NYG",
           "injury_status": null,
-          "projected": 75.85945439,
+          "projected": 75.86037327,
           "adp": 170.0,
           "week_projected": 13.81,
           "opponent": "SEA",
@@ -25344,7 +25215,7 @@
           "proj_avg": 15.2,
           "pos_rank": 15,
           "pct_owned": 98.9,
-          "pct_started": 74.8,
+          "pct_started": 75.2,
           "bye_weeks": [
             8
           ],
@@ -25449,7 +25320,139 @@
               "rey": 27.0
             }
           ],
-          "current_slot": "BE",
+          "current_slot": "RB/WR/TE",
+          "slot": "WR"
+        },
+        {
+          "player_id": "p_8112",
+          "espn_id": "4426502",
+          "name": "Drake London",
+          "position": "WR",
+          "nfl_team": "ATL",
+          "injury_status": null,
+          "projected": 72.9083648,
+          "adp": 170.0,
+          "week_projected": 13.45,
+          "opponent": "CLE",
+          "on_bye": false,
+          "week_pts": 0.0,
+          "played": 0,
+          "opp_rank": 9,
+          "kickoff": "2026-12-13T18:00",
+          "season_pts": 178.1,
+          "avg_pts": 14.8,
+          "proj_avg": 14.6,
+          "pos_rank": 12,
+          "pct_owned": 99.1,
+          "pct_started": 85.5,
+          "bye_weeks": [
+            11
+          ],
+          "history": [
+            {
+              "w": 1,
+              "pts": 5.5,
+              "played": true,
+              "tgt": 5.0,
+              "rec": 2.0,
+              "rey": 29.0,
+              "car": 1.0,
+              "ruy": 6.0
+            },
+            {
+              "w": 2,
+              "pts": 8.9,
+              "played": true,
+              "tgt": 5.0,
+              "rec": 4.0,
+              "rey": 51.0,
+              "car": 1.0,
+              "ruy": -2.0
+            },
+            {
+              "w": 3,
+              "pts": 28.4,
+              "played": true,
+              "tgt": 10.0,
+              "rec": 9.0,
+              "rey": 194.0
+            },
+            {
+              "w": 4,
+              "pts": 14.6,
+              "played": true,
+              "tgt": 6.0,
+              "rec": 5.0,
+              "rey": 96.0
+            },
+            {
+              "w": 5,
+              "pts": 18.8,
+              "played": true,
+              "tgt": 11.0,
+              "rec": 7.0,
+              "rey": 118.0
+            },
+            {
+              "w": 6,
+              "pts": 12.2,
+              "played": true,
+              "tgt": 10.0,
+              "rec": 4.0,
+              "rey": 62.0
+            },
+            {
+              "w": 7,
+              "pts": 19.6,
+              "played": true,
+              "tgt": 10.0,
+              "rec": 7.0,
+              "rey": 66.0,
+              "retd": 1.0
+            },
+            {
+              "w": 8,
+              "pts": 1.8,
+              "played": true,
+              "tgt": 6.0,
+              "rec": 1.0,
+              "rey": 8.0
+            },
+            {
+              "w": 9,
+              "pts": 11.8,
+              "played": true,
+              "tgt": 5.0,
+              "rec": 5.0,
+              "rey": 68.0
+            },
+            {
+              "w": 10,
+              "pts": 16.9,
+              "played": true,
+              "tgt": 12.0,
+              "rec": 6.0,
+              "rey": 109.0
+            },
+            {
+              "w": 12,
+              "pts": 16.8,
+              "played": true,
+              "tgt": 10.0,
+              "rec": 6.0,
+              "rey": 108.0
+            },
+            {
+              "w": 13,
+              "pts": 22.8,
+              "played": true,
+              "tgt": 11.0,
+              "rec": 8.0,
+              "rey": 88.0,
+              "retd": 1.0
+            }
+          ],
+          "current_slot": "WR",
           "slot": "WR"
         },
         {
@@ -25459,7 +25462,7 @@
           "position": "TE",
           "nfl_team": "NYG",
           "injury_status": null,
-          "projected": 61.85139501,
+          "projected": 61.85211058,
           "adp": 170.0,
           "week_projected": 11.3,
           "opponent": "SEA",
@@ -25472,7 +25475,7 @@
           "avg_pts": 15.3,
           "proj_avg": 12.4,
           "pos_rank": 2,
-          "pct_owned": 97.5,
+          "pct_owned": 97.6,
           "pct_started": 79.5,
           "bye_weeks": [
             8
@@ -25604,8 +25607,8 @@
           "avg_pts": 8.8,
           "proj_avg": 9.7,
           "pos_rank": 8,
-          "pct_owned": 87.3,
-          "pct_started": 43.7,
+          "pct_owned": 86.9,
+          "pct_started": 41.6,
           "bye_weeks": [
             14
           ],
@@ -25686,9 +25689,9 @@
           "position": "D/ST",
           "nfl_team": "PIT",
           "injury_status": null,
-          "projected": 37.70080437,
+          "projected": 37.66985699,
           "adp": 170.0,
-          "week_projected": 6.06,
+          "week_projected": 5.95,
           "opponent": "JAX",
           "on_bye": false,
           "week_pts": 0.0,
@@ -25770,147 +25773,13 @@
           "slot": "D/ST"
         },
         {
-          "player_id": "p_8112",
-          "espn_id": "4426502",
-          "name": "Drake London",
-          "position": "WR",
-          "nfl_team": "ATL",
-          "injury_status": null,
-          "projected": 72.90836055,
-          "adp": 170.0,
-          "week_projected": 13.45,
-          "opponent": "CLE",
-          "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
-          "opp_rank": 9,
-          "kickoff": "2026-12-13T18:00",
-          "season_pts": 178.1,
-          "avg_pts": 14.8,
-          "proj_avg": 14.6,
-          "pos_rank": 12,
-          "pct_owned": 99.1,
-          "pct_started": 85.5,
-          "bye_weeks": [
-            11
-          ],
-          "history": [
-            {
-              "w": 1,
-              "pts": 5.5,
-              "played": true,
-              "tgt": 5.0,
-              "rec": 2.0,
-              "rey": 29.0,
-              "car": 1.0,
-              "ruy": 6.0
-            },
-            {
-              "w": 2,
-              "pts": 8.9,
-              "played": true,
-              "tgt": 5.0,
-              "rec": 4.0,
-              "rey": 51.0,
-              "car": 1.0,
-              "ruy": -2.0
-            },
-            {
-              "w": 3,
-              "pts": 28.4,
-              "played": true,
-              "tgt": 10.0,
-              "rec": 9.0,
-              "rey": 194.0
-            },
-            {
-              "w": 4,
-              "pts": 14.6,
-              "played": true,
-              "tgt": 6.0,
-              "rec": 5.0,
-              "rey": 96.0
-            },
-            {
-              "w": 5,
-              "pts": 18.8,
-              "played": true,
-              "tgt": 11.0,
-              "rec": 7.0,
-              "rey": 118.0
-            },
-            {
-              "w": 6,
-              "pts": 12.2,
-              "played": true,
-              "tgt": 10.0,
-              "rec": 4.0,
-              "rey": 62.0
-            },
-            {
-              "w": 7,
-              "pts": 19.6,
-              "played": true,
-              "tgt": 10.0,
-              "rec": 7.0,
-              "rey": 66.0,
-              "retd": 1.0
-            },
-            {
-              "w": 8,
-              "pts": 1.8,
-              "played": true,
-              "tgt": 6.0,
-              "rec": 1.0,
-              "rey": 8.0
-            },
-            {
-              "w": 9,
-              "pts": 11.8,
-              "played": true,
-              "tgt": 5.0,
-              "rec": 5.0,
-              "rey": 68.0
-            },
-            {
-              "w": 10,
-              "pts": 16.9,
-              "played": true,
-              "tgt": 12.0,
-              "rec": 6.0,
-              "rey": 109.0
-            },
-            {
-              "w": 12,
-              "pts": 16.8,
-              "played": true,
-              "tgt": 10.0,
-              "rec": 6.0,
-              "rey": 108.0
-            },
-            {
-              "w": 13,
-              "pts": 22.8,
-              "played": true,
-              "tgt": 11.0,
-              "rec": 8.0,
-              "rey": 88.0,
-              "retd": 1.0
-            }
-          ],
-          "current_slot": "WR",
-          "slot": "FLEX"
-        }
-      ],
-      "bench": [
-        {
           "player_id": "p_12526",
           "espn_id": "4685472",
           "name": "Tetairoa McMillan",
           "position": "WR",
           "nfl_team": "CAR",
           "injury_status": null,
-          "projected": 71.70257821,
+          "projected": 71.70408196,
           "adp": 170.0,
           "week_projected": 14.77,
           "opponent": "NO",
@@ -25924,7 +25793,7 @@
           "proj_avg": 14.3,
           "pos_rank": 10,
           "pct_owned": 98.1,
-          "pct_started": 87.0,
+          "pct_started": 87.2,
           "bye_weeks": [
             5
           ],
@@ -26030,7 +25899,138 @@
               "retd": 1.0
             }
           ],
-          "current_slot": "WR"
+          "current_slot": "WR",
+          "slot": "FLEX"
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "p_9487",
+          "espn_id": "4432620",
+          "name": "Parker Washington",
+          "position": "WR",
+          "nfl_team": "JAC",
+          "injury_status": "Out",
+          "projected": 64.0549411,
+          "adp": 170.0,
+          "week_projected": 0.0,
+          "opponent": "PIT",
+          "on_bye": false,
+          "week_pts": 0.0,
+          "played": 0,
+          "opp_rank": 11,
+          "kickoff": "2026-12-15T01:15",
+          "season_pts": 156.1,
+          "avg_pts": 15.6,
+          "proj_avg": 16.0,
+          "pos_rank": 16,
+          "pct_owned": 96.1,
+          "pct_started": 31.9,
+          "bye_weeks": [
+            7
+          ],
+          "history": [
+            {
+              "w": 1,
+              "pts": 19.3,
+              "played": true,
+              "tgt": 6.0,
+              "rec": 5.0,
+              "rey": 83.0,
+              "retd": 1.0
+            },
+            {
+              "w": 2,
+              "pts": 16.8,
+              "played": true,
+              "tgt": 12.0,
+              "rec": 7.0,
+              "rey": 98.0
+            },
+            {
+              "w": 3,
+              "pts": 13.0,
+              "played": true,
+              "tgt": 5.0,
+              "rec": 3.0,
+              "rey": 40.0,
+              "retd": 1.0
+            },
+            {
+              "w": 4,
+              "pts": 2.0,
+              "played": true,
+              "tgt": 3.0,
+              "rec": 1.0,
+              "rey": 7.0,
+              "car": 1.0,
+              "ruy": 3.0
+            },
+            {
+              "w": 5,
+              "pts": 30.4,
+              "played": true,
+              "tgt": 9.0,
+              "rec": 6.0,
+              "rey": 124.0,
+              "retd": 2.0
+            },
+            {
+              "w": 6,
+              "pts": 10.4,
+              "played": true,
+              "tgt": 11.0,
+              "rec": 4.0,
+              "rey": 64.0
+            },
+            {
+              "w": 8,
+              "pts": 3.6,
+              "played": true,
+              "tgt": 2.0,
+              "rec": 1.0,
+              "rey": 16.0,
+              "car": 1.0,
+              "ruy": 10.0
+            },
+            {
+              "w": 9,
+              "pts": 14.1,
+              "played": true,
+              "tgt": 7.0,
+              "rec": 2.0,
+              "rey": 61.0,
+              "retd": 1.0
+            },
+            {
+              "w": 10,
+              "pts": 28.2,
+              "played": true,
+              "tgt": 9.0,
+              "rec": 7.0,
+              "rey": 152.0,
+              "retd": 1.0
+            },
+            {
+              "w": 11,
+              "pts": 18.3,
+              "played": true,
+              "tgt": 17.0,
+              "rec": 8.0,
+              "rey": 103.0
+            },
+            {
+              "w": 12,
+              "pts": 0.0,
+              "played": false
+            },
+            {
+              "w": 13,
+              "pts": 0.0,
+              "played": false
+            }
+          ],
+          "current_slot": "BE"
         },
         {
           "player_id": "p_4866",
@@ -26039,7 +26039,7 @@
           "position": "RB",
           "nfl_team": "PHI",
           "injury_status": null,
-          "projected": 53.87092653,
+          "projected": 53.87094619,
           "adp": 170.0,
           "week_projected": 13.32,
           "opponent": "IND",
@@ -26053,7 +26053,7 @@
           "proj_avg": 10.8,
           "pos_rank": 31,
           "pct_owned": 96.2,
-          "pct_started": 74.4,
+          "pct_started": 74.9,
           "bye_weeks": [
             10
           ],
@@ -26188,8 +26188,8 @@
           "avg_pts": 6.7,
           "proj_avg": 2.2,
           "pos_rank": 10,
-          "pct_owned": 66.0,
-          "pct_started": 28.5,
+          "pct_owned": 65.7,
+          "pct_started": 28.1,
           "bye_weeks": [
             11
           ],
@@ -26264,7 +26264,7 @@
           "position": "RB",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 16.4059133,
+          "projected": 16.40573838,
           "adp": 170.0,
           "week_projected": 6.09,
           "opponent": "TEN",
@@ -26277,8 +26277,8 @@
           "avg_pts": 3.7,
           "proj_avg": 3.3,
           "pos_rank": 62,
-          "pct_owned": 27.0,
-          "pct_started": 2.4,
+          "pct_owned": 27.2,
+          "pct_started": 2.5,
           "bye_weeks": [
             6
           ],
@@ -26418,7 +26418,7 @@
           "avg_pts": 15.8,
           "proj_avg": 0.0,
           "pos_rank": 32,
-          "pct_owned": 69.1,
+          "pct_owned": 69.0,
           "pct_started": 10.3,
           "bye_weeks": [
             13
@@ -26510,7 +26510,7 @@
           "current_slot": "IR"
         }
       ],
-      "projected": 634.8,
+      "projected": 627.8,
       "unfilled": [],
       "rank": 7
     },
@@ -26585,7 +26585,7 @@
           "position": "D/ST",
           "nfl_team": "DEN",
           "injury_status": null,
-          "projected": 35.63332635,
+          "projected": 35.62394936,
           "adp": 170.0,
           "week_projected": 5.74,
           "opponent": "NYJ",
@@ -26598,8 +26598,8 @@
           "avg_pts": 7.2,
           "proj_avg": 2.1,
           "pos_rank": 7,
-          "pct_owned": 89.2,
-          "pct_started": 72.2,
+          "pct_owned": 89.1,
+          "pct_started": 72.0,
           "bye_weeks": [
             10
           ],
@@ -26687,8 +26687,8 @@
           "avg_pts": 9.1,
           "proj_avg": 9.9,
           "pos_rank": 13,
-          "pct_owned": 79.4,
-          "pct_started": 74.8,
+          "pct_owned": 80.0,
+          "pct_started": 75.6,
           "bye_weeks": [
             6
           ],
@@ -26763,7 +26763,7 @@
           "position": "QB",
           "nfl_team": "WAS",
           "injury_status": null,
-          "projected": 91.8859891,
+          "projected": 91.88486078,
           "adp": 170.0,
           "week_projected": 17.79,
           "opponent": "HOU",
@@ -26777,7 +26777,7 @@
           "proj_avg": 18.4,
           "pos_rank": 19,
           "pct_owned": 93.2,
-          "pct_started": 53.1,
+          "pct_started": 52.6,
           "bye_weeks": [
             7
           ],
@@ -26898,7 +26898,7 @@
           "position": "TE",
           "nfl_team": "SEA",
           "injury_status": null,
-          "projected": 41.36757745,
+          "projected": 41.36740833,
           "adp": 170.0,
           "week_projected": 8.55,
           "opponent": "NYG",
@@ -26911,8 +26911,8 @@
           "avg_pts": 7.5,
           "proj_avg": 8.3,
           "pos_rank": 21,
-          "pct_owned": 61.1,
-          "pct_started": 43.9,
+          "pct_owned": 61.6,
+          "pct_started": 44.2,
           "bye_weeks": [
             11
           ],
@@ -27035,7 +27035,7 @@
           "position": "RB",
           "nfl_team": "HOU",
           "injury_status": null,
-          "projected": 54.16726814,
+          "projected": 54.16657543,
           "adp": 170.0,
           "week_projected": 10.14,
           "opponent": "WSH",
@@ -27048,8 +27048,8 @@
           "avg_pts": 8.7,
           "proj_avg": 10.8,
           "pos_rank": 32,
-          "pct_owned": 66.1,
-          "pct_started": 20.1,
+          "pct_owned": 66.3,
+          "pct_started": 20.7,
           "bye_weeks": [
             8
           ],
@@ -27179,7 +27179,7 @@
           "position": "TE",
           "nfl_team": "IND",
           "injury_status": null,
-          "projected": 42.90894589,
+          "projected": 42.9079568,
           "adp": 170.0,
           "week_projected": 8.87,
           "opponent": "PHI",
@@ -27192,8 +27192,8 @@
           "avg_pts": 10.2,
           "proj_avg": 8.6,
           "pos_rank": 14,
-          "pct_owned": 91.3,
-          "pct_started": 49.7,
+          "pct_owned": 91.4,
+          "pct_started": 50.6,
           "bye_weeks": [
             13
           ],
@@ -27309,7 +27309,7 @@
           "position": "WR",
           "nfl_team": "CHI",
           "injury_status": null,
-          "projected": 60.32538972,
+          "projected": 60.32336067,
           "adp": 170.0,
           "week_projected": 12.58,
           "opponent": "MIA",
@@ -27323,7 +27323,7 @@
           "proj_avg": 12.1,
           "pos_rank": 17,
           "pct_owned": 93.2,
-          "pct_started": 58.3,
+          "pct_started": 58.7,
           "bye_weeks": [
             10
           ],
@@ -27466,7 +27466,7 @@
           "proj_avg": 18.8,
           "pos_rank": 27,
           "pct_owned": 93.5,
-          "pct_started": 64.3,
+          "pct_started": 64.1,
           "bye_weeks": [
             8
           ],
@@ -27572,7 +27572,7 @@
           "position": "QB",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 85.31048561,
+          "projected": 85.30906492,
           "adp": 170.0,
           "week_projected": 20.72,
           "opponent": "TEN",
@@ -27585,8 +27585,8 @@
           "avg_pts": 18.3,
           "proj_avg": 17.1,
           "pos_rank": 9,
-          "pct_owned": 94.0,
-          "pct_started": 73.9,
+          "pct_owned": 94.1,
+          "pct_started": 74.4,
           "bye_weeks": [
             6
           ],
@@ -27719,7 +27719,7 @@
           "position": "RB",
           "nfl_team": "MIN",
           "injury_status": null,
-          "projected": 52.42828747,
+          "projected": 52.41692636,
           "adp": 170.0,
           "week_projected": 10.71,
           "opponent": "NE",
@@ -27878,7 +27878,7 @@
           "position": "WR",
           "nfl_team": "PHI",
           "injury_status": null,
-          "projected": 86.18926135,
+          "projected": 86.1891001,
           "adp": 170.0,
           "week_projected": 17.9,
           "opponent": "IND",
@@ -27892,7 +27892,7 @@
           "proj_avg": 17.2,
           "pos_rank": 24,
           "pct_owned": 98.0,
-          "pct_started": 85.3,
+          "pct_started": 85.7,
           "bye_weeks": [
             10
           ],
@@ -27992,7 +27992,7 @@
           "position": "WR",
           "nfl_team": "CIN",
           "injury_status": null,
-          "projected": 107.89283747,
+          "projected": 107.89240652,
           "adp": 170.0,
           "week_projected": 20.37,
           "opponent": "KC",
@@ -28136,7 +28136,7 @@
           "avg_pts": 7.2,
           "proj_avg": 0.0,
           "pos_rank": 40,
-          "pct_owned": 41.8,
+          "pct_owned": 41.6,
           "pct_started": 3.7,
           "bye_weeks": [
             10
@@ -28261,9 +28261,9 @@
           "position": "WR",
           "nfl_team": "NYJ",
           "injury_status": null,
-          "projected": 66.84115281,
+          "projected": 66.83426055,
           "adp": 170.0,
-          "week_projected": 13.01,
+          "week_projected": 13.0,
           "opponent": "DEN",
           "on_bye": false,
           "week_pts": 0.0,
@@ -28275,7 +28275,7 @@
           "proj_avg": 13.4,
           "pos_rank": 21,
           "pct_owned": 96.3,
-          "pct_started": 57.1,
+          "pct_started": 58.2,
           "bye_weeks": [
             13
           ],
@@ -28386,7 +28386,7 @@
           "position": "RB",
           "nfl_team": "CIN",
           "injury_status": null,
-          "projected": 68.22587529,
+          "projected": 68.22566564,
           "adp": 170.0,
           "week_projected": 12.36,
           "opponent": "KC",
@@ -28400,7 +28400,7 @@
           "proj_avg": 13.7,
           "pos_rank": 19,
           "pct_owned": 96.9,
-          "pct_started": 66.0,
+          "pct_started": 65.8,
           "bye_weeks": [
             6
           ],
@@ -28539,7 +28539,7 @@
           "position": "QB",
           "nfl_team": "WAS",
           "injury_status": null,
-          "projected": 91.8859891,
+          "projected": 91.88486078,
           "adp": 170.0,
           "week_projected": 17.79,
           "opponent": "HOU",
@@ -28553,7 +28553,7 @@
           "proj_avg": 18.4,
           "pos_rank": 19,
           "pct_owned": 93.2,
-          "pct_started": 53.1,
+          "pct_started": 52.6,
           "bye_weeks": [
             7
           ],
@@ -28675,7 +28675,7 @@
           "position": "RB",
           "nfl_team": "CIN",
           "injury_status": null,
-          "projected": 68.22587529,
+          "projected": 68.22566564,
           "adp": 170.0,
           "week_projected": 12.36,
           "opponent": "KC",
@@ -28689,7 +28689,7 @@
           "proj_avg": 13.7,
           "pos_rank": 19,
           "pct_owned": 96.9,
-          "pct_started": 66.0,
+          "pct_started": 65.8,
           "bye_weeks": [
             6
           ],
@@ -28827,7 +28827,7 @@
           "position": "RB",
           "nfl_team": "HOU",
           "injury_status": null,
-          "projected": 54.16726814,
+          "projected": 54.16657543,
           "adp": 170.0,
           "week_projected": 10.14,
           "opponent": "WSH",
@@ -28840,8 +28840,8 @@
           "avg_pts": 8.7,
           "proj_avg": 10.8,
           "pos_rank": 32,
-          "pct_owned": 66.1,
-          "pct_started": 20.1,
+          "pct_owned": 66.3,
+          "pct_started": 20.7,
           "bye_weeks": [
             8
           ],
@@ -28972,7 +28972,7 @@
           "position": "WR",
           "nfl_team": "CIN",
           "injury_status": null,
-          "projected": 107.89283747,
+          "projected": 107.89240652,
           "adp": 170.0,
           "week_projected": 20.37,
           "opponent": "KC",
@@ -29104,7 +29104,7 @@
           "position": "WR",
           "nfl_team": "PHI",
           "injury_status": null,
-          "projected": 86.18926135,
+          "projected": 86.1891001,
           "adp": 170.0,
           "week_projected": 17.9,
           "opponent": "IND",
@@ -29118,7 +29118,7 @@
           "proj_avg": 17.2,
           "pos_rank": 24,
           "pct_owned": 98.0,
-          "pct_started": 85.3,
+          "pct_started": 85.7,
           "bye_weeks": [
             10
           ],
@@ -29219,7 +29219,7 @@
           "position": "TE",
           "nfl_team": "IND",
           "injury_status": null,
-          "projected": 42.90894589,
+          "projected": 42.9079568,
           "adp": 170.0,
           "week_projected": 8.87,
           "opponent": "PHI",
@@ -29232,8 +29232,8 @@
           "avg_pts": 10.2,
           "proj_avg": 8.6,
           "pos_rank": 14,
-          "pct_owned": 91.3,
-          "pct_started": 49.7,
+          "pct_owned": 91.4,
+          "pct_started": 50.6,
           "bye_weeks": [
             13
           ],
@@ -29363,8 +29363,8 @@
           "avg_pts": 9.1,
           "proj_avg": 9.9,
           "pos_rank": 13,
-          "pct_owned": 79.4,
-          "pct_started": 74.8,
+          "pct_owned": 80.0,
+          "pct_started": 75.6,
           "bye_weeks": [
             6
           ],
@@ -29440,7 +29440,7 @@
           "position": "D/ST",
           "nfl_team": "DEN",
           "injury_status": null,
-          "projected": 35.63332635,
+          "projected": 35.62394936,
           "adp": 170.0,
           "week_projected": 5.74,
           "opponent": "NYJ",
@@ -29453,8 +29453,8 @@
           "avg_pts": 7.2,
           "proj_avg": 2.1,
           "pos_rank": 7,
-          "pct_owned": 89.2,
-          "pct_started": 72.2,
+          "pct_owned": 89.1,
+          "pct_started": 72.0,
           "bye_weeks": [
             10
           ],
@@ -29544,7 +29544,7 @@
           "proj_avg": 18.8,
           "pos_rank": 27,
           "pct_owned": 93.5,
-          "pct_started": 64.3,
+          "pct_started": 64.1,
           "bye_weeks": [
             8
           ],
@@ -29653,7 +29653,7 @@
           "position": "QB",
           "nfl_team": "DET",
           "injury_status": null,
-          "projected": 85.31048561,
+          "projected": 85.30906492,
           "adp": 170.0,
           "week_projected": 20.72,
           "opponent": "TEN",
@@ -29666,8 +29666,8 @@
           "avg_pts": 18.3,
           "proj_avg": 17.1,
           "pos_rank": 9,
-          "pct_owned": 94.0,
-          "pct_started": 73.9,
+          "pct_owned": 94.1,
+          "pct_started": 74.4,
           "bye_weeks": [
             6
           ],
@@ -29800,9 +29800,9 @@
           "position": "WR",
           "nfl_team": "NYJ",
           "injury_status": null,
-          "projected": 66.84115281,
+          "projected": 66.83426055,
           "adp": 170.0,
-          "week_projected": 13.01,
+          "week_projected": 13.0,
           "opponent": "DEN",
           "on_bye": false,
           "week_pts": 0.0,
@@ -29814,7 +29814,7 @@
           "proj_avg": 13.4,
           "pos_rank": 21,
           "pct_owned": 96.3,
-          "pct_started": 57.1,
+          "pct_started": 58.2,
           "bye_weeks": [
             13
           ],
@@ -29925,7 +29925,7 @@
           "position": "WR",
           "nfl_team": "CHI",
           "injury_status": null,
-          "projected": 60.32538972,
+          "projected": 60.32336067,
           "adp": 170.0,
           "week_projected": 12.58,
           "opponent": "MIA",
@@ -29939,7 +29939,7 @@
           "proj_avg": 12.1,
           "pos_rank": 17,
           "pct_owned": 93.2,
-          "pct_started": 58.3,
+          "pct_started": 58.7,
           "bye_weeks": [
             10
           ],
@@ -30068,7 +30068,7 @@
           "position": "RB",
           "nfl_team": "MIN",
           "injury_status": null,
-          "projected": 52.42828747,
+          "projected": 52.41692636,
           "adp": 170.0,
           "week_projected": 10.71,
           "opponent": "NE",
@@ -30227,7 +30227,7 @@
           "position": "TE",
           "nfl_team": "SEA",
           "injury_status": null,
-          "projected": 41.36757745,
+          "projected": 41.36740833,
           "adp": 170.0,
           "week_projected": 8.55,
           "opponent": "NYG",
@@ -30240,8 +30240,8 @@
           "avg_pts": 7.5,
           "proj_avg": 8.3,
           "pos_rank": 21,
-          "pct_owned": 61.1,
-          "pct_started": 43.9,
+          "pct_owned": 61.6,
+          "pct_started": 44.2,
           "bye_weeks": [
             11
           ],
@@ -30377,7 +30377,7 @@
           "avg_pts": 7.2,
           "proj_avg": 0.0,
           "pos_rank": 40,
-          "pct_owned": 41.8,
+          "pct_owned": 41.6,
           "pct_started": 3.7,
           "bye_weeks": [
             10
@@ -30509,7 +30509,7 @@
       "position": "QB",
       "nfl_team": "CHI",
       "injury_status": null,
-      "projected": 87.62378345,
+      "projected": 87.62267246,
       "adp": 170.0,
       "week_projected": 18.78,
       "opponent": "MIA",
@@ -30522,8 +30522,8 @@
       "avg_pts": 19.0,
       "proj_avg": 17.5,
       "pos_rank": 16,
-      "pct_owned": 92.5,
-      "pct_started": 61.6,
+      "pct_owned": 92.6,
+      "pct_started": 62.2,
       "bye_weeks": [
         10
       ],
@@ -30656,7 +30656,7 @@
       "proj_avg": 17.1,
       "pos_rank": 18,
       "pct_owned": 66.5,
-      "pct_started": 29.6,
+      "pct_started": 29.7,
       "bye_weeks": [
         10
       ],
@@ -30790,7 +30790,7 @@
       "position": "QB",
       "nfl_team": "TEN",
       "injury_status": null,
-      "projected": 84.99551229,
+      "projected": 84.99550764,
       "adp": 170.0,
       "week_projected": 16.4,
       "opponent": "DET",
@@ -30803,8 +30803,8 @@
       "avg_pts": 16.0,
       "proj_avg": 17.0,
       "pos_rank": 12,
-      "pct_owned": 52.6,
-      "pct_started": 34.9,
+      "pct_owned": 53.0,
+      "pct_started": 35.4,
       "bye_weeks": [
         9
       ],
@@ -30939,7 +30939,7 @@
       "position": "QB",
       "nfl_team": "LV",
       "injury_status": null,
-      "projected": 81.57662017,
+      "projected": 81.57434352,
       "adp": 170.0,
       "week_projected": 18.01,
       "opponent": "LAC",
@@ -30952,8 +30952,8 @@
       "avg_pts": 8.5,
       "proj_avg": 16.3,
       "pos_rank": 38,
-      "pct_owned": 45.2,
-      "pct_started": 25.1,
+      "pct_owned": 45.8,
+      "pct_started": 25.9,
       "bye_weeks": [
         13
       ],
@@ -31046,7 +31046,7 @@
       "position": "QB",
       "nfl_team": "NYG",
       "injury_status": null,
-      "projected": 80.83788796,
+      "projected": 80.83810189,
       "adp": 170.0,
       "week_projected": 12.58,
       "opponent": "SEA",
@@ -31059,8 +31059,8 @@
       "avg_pts": 11.5,
       "proj_avg": 16.2,
       "pos_rank": 29,
-      "pct_owned": 28.2,
-      "pct_started": 9.0,
+      "pct_owned": 28.0,
+      "pct_started": 8.8,
       "bye_weeks": [
         8
       ],
@@ -31169,7 +31169,7 @@
       "position": "QB",
       "nfl_team": "IND",
       "injury_status": null,
-      "projected": 77.50958107,
+      "projected": 77.50962395,
       "adp": 170.0,
       "week_projected": 16.49,
       "opponent": "PHI",
@@ -31182,8 +31182,8 @@
       "avg_pts": 4.6,
       "proj_avg": 15.5,
       "pos_rank": 50,
-      "pct_owned": 10.7,
-      "pct_started": 5.6,
+      "pct_owned": 11.0,
+      "pct_started": 5.9,
       "bye_weeks": [
         13
       ],
@@ -31272,7 +31272,7 @@
       "position": "QB",
       "nfl_team": "CLE",
       "injury_status": null,
-      "projected": 77.01312984,
+      "projected": 77.01101216,
       "adp": 170.0,
       "week_projected": 16.8,
       "opponent": "ATL",
@@ -31285,8 +31285,8 @@
       "avg_pts": 7.4,
       "proj_avg": 15.4,
       "pos_rank": 40,
-      "pct_owned": 25.8,
-      "pct_started": 15.2,
+      "pct_owned": 26.3,
+      "pct_started": 15.7,
       "bye_weeks": [
         11
       ],
@@ -31374,7 +31374,7 @@
       "position": "QB",
       "nfl_team": "NE",
       "injury_status": null,
-      "projected": 75.11514823,
+      "projected": 75.11325217,
       "adp": 170.0,
       "week_projected": 14.42,
       "opponent": "MIN",
@@ -31492,9 +31492,9 @@
       "position": "QB",
       "nfl_team": "NYJ",
       "injury_status": null,
-      "projected": 75.11346477,
+      "projected": 75.11053848,
       "adp": 170.0,
-      "week_projected": 14.05,
+      "week_projected": 14.04,
       "opponent": "DEN",
       "on_bye": false,
       "week_pts": 0.0,
@@ -31506,7 +31506,7 @@
       "proj_avg": 15.0,
       "pos_rank": 17,
       "pct_owned": 14.1,
-      "pct_started": 2.8,
+      "pct_started": 2.9,
       "bye_weeks": [
         13
       ],
@@ -31632,7 +31632,7 @@
       "position": "QB",
       "nfl_team": "TB",
       "injury_status": null,
-      "projected": 71.21642048,
+      "projected": 71.20808681,
       "adp": 170.0,
       "week_projected": 14.76,
       "opponent": "BAL",
@@ -31645,8 +31645,8 @@
       "avg_pts": 11.6,
       "proj_avg": 14.2,
       "pos_rank": 27,
-      "pct_owned": 29.0,
-      "pct_started": 10.4,
+      "pct_owned": 28.9,
+      "pct_started": 10.3,
       "bye_weeks": [
         10
       ],
@@ -31762,7 +31762,7 @@
       "position": "QB",
       "nfl_team": "LA",
       "injury_status": null,
-      "projected": 64.83086991,
+      "projected": 64.83086846,
       "adp": 170.0,
       "week_projected": 12.67,
       "opponent": "SF",
@@ -31775,8 +31775,8 @@
       "avg_pts": 14.7,
       "proj_avg": 13.0,
       "pos_rank": 15,
-      "pct_owned": 73.8,
-      "pct_started": 14.9,
+      "pct_owned": 73.7,
+      "pct_started": 14.8,
       "bye_weeks": [
         11
       ],
@@ -31900,7 +31900,7 @@
       "position": "QB",
       "nfl_team": "SEA",
       "injury_status": null,
-      "projected": 60.51600031,
+      "projected": 60.51592615,
       "adp": 170.0,
       "week_projected": 12.9,
       "opponent": "NYG",
@@ -31913,8 +31913,8 @@
       "avg_pts": 12.6,
       "proj_avg": 12.1,
       "pos_rank": 25,
-      "pct_owned": 40.6,
-      "pct_started": 13.3,
+      "pct_owned": 40.2,
+      "pct_started": 12.8,
       "bye_weeks": [
         11
       ],
@@ -32028,7 +32028,7 @@
       "position": "QB",
       "nfl_team": "LAC",
       "injury_status": null,
-      "projected": 59.60649778,
+      "projected": 59.6051864,
       "adp": 170.0,
       "week_projected": 14.62,
       "opponent": "LV",
@@ -32042,7 +32042,7 @@
       "proj_avg": 11.9,
       "pos_rank": 23,
       "pct_owned": 31.0,
-      "pct_started": 9.8,
+      "pct_started": 9.9,
       "bye_weeks": [
         7
       ],
@@ -32183,8 +32183,8 @@
       "avg_pts": 9.2,
       "proj_avg": 11.4,
       "pos_rank": 35,
-      "pct_owned": 79.0,
-      "pct_started": 31.3,
+      "pct_owned": 79.2,
+      "pct_started": 32.1,
       "bye_weeks": [
         5
       ],
@@ -32306,7 +32306,7 @@
       "position": "WR",
       "nfl_team": "CLE",
       "injury_status": null,
-      "projected": 57.04489554,
+      "projected": 57.04587011,
       "adp": 170.0,
       "week_projected": 12.02,
       "opponent": "ATL",
@@ -32319,8 +32319,8 @@
       "avg_pts": 10.7,
       "proj_avg": 11.4,
       "pos_rank": 26,
-      "pct_owned": 76.7,
-      "pct_started": 37.7,
+      "pct_owned": 77.0,
+      "pct_started": 39.2,
       "bye_weeks": [
         11
       ],
@@ -32447,7 +32447,7 @@
       "position": "WR",
       "nfl_team": "PIT",
       "injury_status": null,
-      "projected": 55.91601019,
+      "projected": 55.91578361,
       "adp": 170.0,
       "week_projected": 9.9,
       "opponent": "JAX",
@@ -32460,8 +32460,8 @@
       "avg_pts": 9.8,
       "proj_avg": 11.2,
       "pos_rank": 36,
-      "pct_owned": 84.5,
-      "pct_started": 30.5,
+      "pct_owned": 84.4,
+      "pct_started": 30.4,
       "bye_weeks": [
         9
       ],
@@ -32576,7 +32576,7 @@
       "position": "QB",
       "nfl_team": "MIA",
       "injury_status": "IR",
-      "projected": 55.8513997,
+      "projected": 55.85055985,
       "adp": 170.0,
       "week_projected": 0.0,
       "opponent": "CHI",
@@ -32589,7 +32589,7 @@
       "avg_pts": 13.1,
       "proj_avg": 14.0,
       "pos_rank": 26,
-      "pct_owned": 5.2,
+      "pct_owned": 5.1,
       "pct_started": 0.4,
       "bye_weeks": [
         6
@@ -32697,6 +32697,135 @@
       ]
     },
     {
+      "player_id": "p_5947",
+      "espn_id": "3916433",
+      "name": "Jakobi Meyers",
+      "position": "WR",
+      "nfl_team": "JAC",
+      "injury_status": null,
+      "projected": 55.47647521,
+      "adp": 170.0,
+      "week_projected": 12.67,
+      "opponent": "PIT",
+      "on_bye": false,
+      "week_pts": 0.0,
+      "played": 0,
+      "opp_rank": 11,
+      "kickoff": null,
+      "season_pts": 123.8,
+      "avg_pts": 10.3,
+      "proj_avg": 11.1,
+      "pos_rank": 31,
+      "pct_owned": 81.1,
+      "pct_started": 28.6,
+      "bye_weeks": [
+        7
+      ],
+      "history": [
+        {
+          "w": 1,
+          "pts": 12.2,
+          "played": true,
+          "tgt": 2.0,
+          "rec": 2.0,
+          "rey": 40.0,
+          "retd": 1.0,
+          "car": 1.0,
+          "ruy": 2.0
+        },
+        {
+          "w": 2,
+          "pts": 3.8,
+          "played": true,
+          "tgt": 1.0,
+          "rec": 1.0,
+          "rey": 28.0
+        },
+        {
+          "w": 3,
+          "pts": 19.4,
+          "played": true,
+          "tgt": 8.0,
+          "rec": 7.0,
+          "rey": 64.0,
+          "retd": 1.0
+        },
+        {
+          "w": 4,
+          "pts": 6.3,
+          "played": true,
+          "tgt": 4.0,
+          "rec": 3.0,
+          "rey": 33.0
+        },
+        {
+          "w": 5,
+          "pts": 5.7,
+          "played": true,
+          "tgt": 3.0,
+          "rec": 2.0,
+          "rey": 37.0
+        },
+        {
+          "w": 6,
+          "pts": 13.3,
+          "played": true,
+          "tgt": 10.0,
+          "rec": 5.0,
+          "rey": 83.0
+        },
+        {
+          "w": 8,
+          "pts": 4.4,
+          "played": true,
+          "tgt": 3.0,
+          "rec": 2.0,
+          "rey": 24.0
+        },
+        {
+          "w": 9,
+          "pts": 10.5,
+          "played": true,
+          "tgt": 6.0,
+          "rec": 4.0,
+          "rey": 65.0
+        },
+        {
+          "w": 10,
+          "pts": 6.4,
+          "played": true,
+          "tgt": 6.0,
+          "rec": 3.0,
+          "rey": 34.0,
+          "car": 1.0
+        },
+        {
+          "w": 11,
+          "pts": 12.5,
+          "played": true,
+          "tgt": 10.0,
+          "rec": 4.0,
+          "rey": 85.0
+        },
+        {
+          "w": 12,
+          "pts": 12.0,
+          "played": true,
+          "tgt": 8.0,
+          "rec": 6.0,
+          "rey": 60.0
+        },
+        {
+          "w": 13,
+          "pts": 17.3,
+          "played": true,
+          "tgt": 15.0,
+          "rec": 9.0,
+          "rey": 83.0
+        }
+      ]
+    },
+    {
       "player_id": "p_12489",
       "espn_id": "4568490",
       "name": "RJ Harvey",
@@ -32716,8 +32845,8 @@
       "avg_pts": 12.1,
       "proj_avg": 11.0,
       "pos_rank": 36,
-      "pct_owned": 68.1,
-      "pct_started": 23.4,
+      "pct_owned": 68.3,
+      "pct_started": 24.1,
       "bye_weeks": [
         10
       ],
@@ -32827,7 +32956,7 @@
       "position": "WR",
       "nfl_team": "MIA",
       "injury_status": null,
-      "projected": 54.91925911,
+      "projected": 54.91737053,
       "adp": 170.0,
       "week_projected": 10.26,
       "opponent": "CHI",
@@ -32840,8 +32969,8 @@
       "avg_pts": 10.5,
       "proj_avg": 11.0,
       "pos_rank": 51,
-      "pct_owned": 40.6,
-      "pct_started": 15.2,
+      "pct_owned": 40.8,
+      "pct_started": 15.5,
       "bye_weeks": [
         6
       ],
@@ -32943,7 +33072,7 @@
       "position": "QB",
       "nfl_team": "BAL",
       "injury_status": null,
-      "projected": 54.53859736,
+      "projected": 54.53852769,
       "adp": 170.0,
       "week_projected": 11.8,
       "opponent": "TB",
@@ -33082,7 +33211,7 @@
       "position": "WR",
       "nfl_team": "CAR",
       "injury_status": null,
-      "projected": 53.73682737,
+      "projected": 53.7378824,
       "adp": 170.0,
       "week_projected": 11.08,
       "opponent": "NO",
@@ -33096,7 +33225,7 @@
       "proj_avg": 10.8,
       "pos_rank": 29,
       "pct_owned": 81.9,
-      "pct_started": 34.5,
+      "pct_started": 34.7,
       "bye_weeks": [
         5
       ],
@@ -33202,142 +33331,13 @@
       ]
     },
     {
-      "player_id": "p_5947",
-      "espn_id": "3916433",
-      "name": "Jakobi Meyers",
-      "position": "WR",
-      "nfl_team": "JAC",
-      "injury_status": "Questionable",
-      "projected": 52.42892349,
-      "adp": 170.0,
-      "week_projected": 9.62,
-      "opponent": "PIT",
-      "on_bye": false,
-      "week_pts": 0.0,
-      "played": 0,
-      "opp_rank": 11,
-      "kickoff": null,
-      "season_pts": 123.8,
-      "avg_pts": 10.3,
-      "proj_avg": 13.1,
-      "pos_rank": 31,
-      "pct_owned": 81.1,
-      "pct_started": 27.6,
-      "bye_weeks": [
-        7
-      ],
-      "history": [
-        {
-          "w": 1,
-          "pts": 12.2,
-          "played": true,
-          "tgt": 2.0,
-          "rec": 2.0,
-          "rey": 40.0,
-          "retd": 1.0,
-          "car": 1.0,
-          "ruy": 2.0
-        },
-        {
-          "w": 2,
-          "pts": 3.8,
-          "played": true,
-          "tgt": 1.0,
-          "rec": 1.0,
-          "rey": 28.0
-        },
-        {
-          "w": 3,
-          "pts": 19.4,
-          "played": true,
-          "tgt": 8.0,
-          "rec": 7.0,
-          "rey": 64.0,
-          "retd": 1.0
-        },
-        {
-          "w": 4,
-          "pts": 6.3,
-          "played": true,
-          "tgt": 4.0,
-          "rec": 3.0,
-          "rey": 33.0
-        },
-        {
-          "w": 5,
-          "pts": 5.7,
-          "played": true,
-          "tgt": 3.0,
-          "rec": 2.0,
-          "rey": 37.0
-        },
-        {
-          "w": 6,
-          "pts": 13.3,
-          "played": true,
-          "tgt": 10.0,
-          "rec": 5.0,
-          "rey": 83.0
-        },
-        {
-          "w": 8,
-          "pts": 4.4,
-          "played": true,
-          "tgt": 3.0,
-          "rec": 2.0,
-          "rey": 24.0
-        },
-        {
-          "w": 9,
-          "pts": 10.5,
-          "played": true,
-          "tgt": 6.0,
-          "rec": 4.0,
-          "rey": 65.0
-        },
-        {
-          "w": 10,
-          "pts": 6.4,
-          "played": true,
-          "tgt": 6.0,
-          "rec": 3.0,
-          "rey": 34.0,
-          "car": 1.0
-        },
-        {
-          "w": 11,
-          "pts": 12.5,
-          "played": true,
-          "tgt": 10.0,
-          "rec": 4.0,
-          "rey": 85.0
-        },
-        {
-          "w": 12,
-          "pts": 12.0,
-          "played": true,
-          "tgt": 8.0,
-          "rec": 6.0,
-          "rey": 60.0
-        },
-        {
-          "w": 13,
-          "pts": 17.3,
-          "played": true,
-          "tgt": 15.0,
-          "rec": 9.0,
-          "rey": 83.0
-        }
-      ]
-    },
-    {
       "player_id": "p_13285",
       "espn_id": "4682648",
       "name": "Malachi Fields",
       "position": "WR",
       "nfl_team": "NYG",
       "injury_status": null,
-      "projected": 52.32086133,
+      "projected": 52.32144522,
       "adp": 170.0,
       "week_projected": 9.49,
       "opponent": "SEA",
@@ -33350,8 +33350,8 @@
       "avg_pts": 8.0,
       "proj_avg": 10.5,
       "pos_rank": 49,
-      "pct_owned": 42.6,
-      "pct_started": 12.0,
+      "pct_owned": 42.2,
+      "pct_started": 11.7,
       "bye_weeks": [
         8
       ],
@@ -33463,7 +33463,7 @@
       "position": "WR",
       "nfl_team": "BUF",
       "injury_status": null,
-      "projected": 52.25325672,
+      "projected": 52.24564145,
       "adp": 170.0,
       "week_projected": 10.24,
       "opponent": "GB",
@@ -33476,8 +33476,8 @@
       "avg_pts": 10.4,
       "proj_avg": 10.4,
       "pos_rank": 28,
-      "pct_owned": 70.6,
-      "pct_started": 29.0,
+      "pct_owned": 70.7,
+      "pct_started": 29.1,
       "bye_weeks": [
         7
       ],
@@ -33593,7 +33593,7 @@
       "position": "WR",
       "nfl_team": "NYJ",
       "injury_status": null,
-      "projected": 50.36767302,
+      "projected": 50.36311024,
       "adp": 170.0,
       "week_projected": 9.78,
       "opponent": "DEN",
@@ -33607,7 +33607,7 @@
       "proj_avg": 10.1,
       "pos_rank": 62,
       "pct_owned": 39.1,
-      "pct_started": 8.2,
+      "pct_started": 8.4,
       "bye_weeks": [
         13
       ],
@@ -33716,8 +33716,8 @@
       "avg_pts": 10.6,
       "proj_avg": 10.0,
       "pos_rank": 3,
-      "pct_owned": 64.9,
-      "pct_started": 51.5,
+      "pct_owned": 65.4,
+      "pct_started": 52.5,
       "bye_weeks": [
         13
       ],
@@ -33791,7 +33791,7 @@
       "position": "RB",
       "nfl_team": "MIN",
       "injury_status": null,
-      "projected": 49.55720747,
+      "projected": 49.55258272,
       "adp": 170.0,
       "week_projected": 10.16,
       "opponent": "NE",
@@ -33921,9 +33921,9 @@
       "position": "RB",
       "nfl_team": "BAL",
       "injury_status": null,
-      "projected": 49.27618627,
+      "projected": 49.27067501,
       "adp": 170.0,
-      "week_projected": 10.26,
+      "week_projected": 10.25,
       "opponent": "TB",
       "on_bye": false,
       "week_pts": 0.0,
@@ -33932,10 +33932,10 @@
       "kickoff": null,
       "season_pts": 102.0,
       "avg_pts": 8.5,
-      "proj_avg": 9.9,
+      "proj_avg": 9.8,
       "pos_rank": 29,
-      "pct_owned": 42.8,
-      "pct_started": 15.0,
+      "pct_owned": 43.0,
+      "pct_started": 15.5,
       "bye_weeks": [
         13
       ],
@@ -34080,8 +34080,8 @@
       "avg_pts": 11.7,
       "proj_avg": 9.7,
       "pos_rank": 52,
-      "pct_owned": 41.6,
-      "pct_started": 13.8,
+      "pct_owned": 42.2,
+      "pct_started": 14.7,
       "bye_weeks": [
         10
       ],
@@ -34182,7 +34182,7 @@
       "position": "WR",
       "nfl_team": "MIN",
       "injury_status": null,
-      "projected": 48.2048869,
+      "projected": 48.18406986,
       "adp": 170.0,
       "week_projected": 9.72,
       "opponent": "NE",
@@ -34306,9 +34306,9 @@
       "position": "RB",
       "nfl_team": "NYJ",
       "injury_status": null,
-      "projected": 48.03665069,
+      "projected": 48.03607684,
       "adp": 170.0,
-      "week_projected": 9.14,
+      "week_projected": 9.13,
       "opponent": "DEN",
       "on_bye": false,
       "week_pts": 0.0,
@@ -34319,8 +34319,8 @@
       "avg_pts": 10.7,
       "proj_avg": 9.6,
       "pos_rank": 24,
-      "pct_owned": 59.7,
-      "pct_started": 11.2,
+      "pct_owned": 59.6,
+      "pct_started": 11.6,
       "bye_weeks": [
         13
       ],
@@ -34454,7 +34454,7 @@
       "position": "RB",
       "nfl_team": "ARI",
       "injury_status": "IR",
-      "projected": 47.96517658,
+      "projected": 47.96508888,
       "adp": 170.0,
       "week_projected": 0.0,
       "opponent": "BYE",
@@ -34467,8 +34467,8 @@
       "avg_pts": 8.9,
       "proj_avg": 12.0,
       "pos_rank": 56,
-      "pct_owned": 78.3,
-      "pct_started": 13.0,
+      "pct_owned": 78.2,
+      "pct_started": 12.9,
       "bye_weeks": [
         14
       ],
@@ -34574,7 +34574,7 @@
       "position": "RB",
       "nfl_team": "CLE",
       "injury_status": null,
-      "projected": 47.54013494,
+      "projected": 47.54074911,
       "adp": 170.0,
       "week_projected": 13.36,
       "opponent": "ATL",
@@ -34587,8 +34587,8 @@
       "avg_pts": 7.9,
       "proj_avg": 9.5,
       "pos_rank": 53,
-      "pct_owned": 40.6,
-      "pct_started": 18.2,
+      "pct_owned": 46.1,
+      "pct_started": 24.2,
       "bye_weeks": [
         11
       ],
@@ -34693,7 +34693,7 @@
       "position": "WR",
       "nfl_team": "NE",
       "injury_status": null,
-      "projected": 47.08464417,
+      "projected": 47.08067759,
       "adp": 170.0,
       "week_projected": 9.27,
       "opponent": "MIN",
@@ -34810,7 +34810,7 @@
       "position": "K",
       "nfl_team": "NYG",
       "injury_status": null,
-      "projected": 46.96835642,
+      "projected": 46.96633039,
       "adp": 170.0,
       "week_projected": 8.52,
       "opponent": "SEA",
@@ -34823,8 +34823,8 @@
       "avg_pts": 8.8,
       "proj_avg": 9.4,
       "pos_rank": 15,
-      "pct_owned": 41.1,
-      "pct_started": 32.5,
+      "pct_owned": 40.8,
+      "pct_started": 32.1,
       "bye_weeks": [
         8
       ],
@@ -34911,8 +34911,8 @@
       "avg_pts": 8.2,
       "proj_avg": 9.4,
       "pos_rank": 20,
-      "pct_owned": 58.9,
-      "pct_started": 50.9,
+      "pct_owned": 59.1,
+      "pct_started": 51.3,
       "bye_weeks": [
         7
       ],
@@ -34986,7 +34986,7 @@
       "position": "RB",
       "nfl_team": "CHI",
       "injury_status": null,
-      "projected": 46.76583825,
+      "projected": 46.76547569,
       "adp": 170.0,
       "week_projected": 9.95,
       "opponent": "MIA",
@@ -34999,8 +34999,8 @@
       "avg_pts": 12.1,
       "proj_avg": 9.3,
       "pos_rank": 38,
-      "pct_owned": 76.0,
-      "pct_started": 25.4,
+      "pct_owned": 76.1,
+      "pct_started": 26.3,
       "bye_weeks": [
         10
       ],
@@ -35120,8 +35120,8 @@
       "avg_pts": 8.8,
       "proj_avg": 9.3,
       "pos_rank": 15,
-      "pct_owned": 10.6,
-      "pct_started": 9.2,
+      "pct_owned": 10.8,
+      "pct_started": 9.4,
       "bye_weeks": [
         11
       ],
@@ -35208,8 +35208,8 @@
       "avg_pts": 8.7,
       "proj_avg": 9.3,
       "pos_rank": 17,
-      "pct_owned": 34.7,
-      "pct_started": 29.6,
+      "pct_owned": 35.0,
+      "pct_started": 29.9,
       "bye_weeks": [
         10
       ],
@@ -35297,7 +35297,7 @@
       "proj_avg": 9.1,
       "pos_rank": 19,
       "pct_owned": 6.7,
-      "pct_started": 4.5,
+      "pct_started": 4.6,
       "bye_weeks": [
         11
       ],
@@ -35371,7 +35371,7 @@
       "position": "RB",
       "nfl_team": "CIN",
       "injury_status": null,
-      "projected": 45.31551552,
+      "projected": 45.31546108,
       "adp": 170.0,
       "week_projected": 7.86,
       "opponent": "KC",
@@ -35384,8 +35384,8 @@
       "avg_pts": 7.0,
       "proj_avg": 9.1,
       "pos_rank": 39,
-      "pct_owned": 29.2,
-      "pct_started": 7.8,
+      "pct_owned": 29.0,
+      "pct_started": 7.7,
       "bye_weeks": [
         6
       ],
@@ -35597,7 +35597,7 @@
       "position": "WR",
       "nfl_team": "HOU",
       "injury_status": null,
-      "projected": 45.08773998,
+      "projected": 45.08654864,
       "adp": 170.0,
       "week_projected": 9.47,
       "opponent": "WSH",
@@ -35610,8 +35610,8 @@
       "avg_pts": 7.0,
       "proj_avg": 9.0,
       "pos_rank": 76,
-      "pct_owned": 52.7,
-      "pct_started": 9.9,
+      "pct_owned": 53.2,
+      "pct_started": 10.5,
       "bye_weeks": [
         8
       ],
@@ -35713,7 +35713,7 @@
       "position": "WR",
       "nfl_team": "NE",
       "injury_status": null,
-      "projected": 44.92018293,
+      "projected": 44.91569015,
       "adp": 170.0,
       "week_projected": 8.84,
       "opponent": "MIN",
@@ -35848,8 +35848,8 @@
       "avg_pts": 10.4,
       "proj_avg": 8.8,
       "pos_rank": 29,
-      "pct_owned": 50.6,
-      "pct_started": 15.4,
+      "pct_owned": 50.7,
+      "pct_started": 15.5,
       "bye_weeks": [
         8
       ],
@@ -35980,7 +35980,7 @@
       "proj_avg": 8.8,
       "pos_rank": 21,
       "pct_owned": 13.3,
-      "pct_started": 10.5,
+      "pct_started": 10.4,
       "bye_weeks": [
         10
       ],
@@ -36054,7 +36054,7 @@
       "position": "WR",
       "nfl_team": "HOU",
       "injury_status": null,
-      "projected": 43.58142786,
+      "projected": 43.58026046,
       "adp": 170.0,
       "week_projected": 9.13,
       "opponent": "WSH",
@@ -36067,8 +36067,8 @@
       "avg_pts": 8.3,
       "proj_avg": 8.7,
       "pos_rank": 46,
-      "pct_owned": 24.8,
-      "pct_started": 6.2,
+      "pct_owned": 25.0,
+      "pct_started": 6.4,
       "bye_weeks": [
         8
       ],
@@ -36198,8 +36198,8 @@
       "avg_pts": 9.6,
       "proj_avg": 8.5,
       "pos_rank": 8,
-      "pct_owned": 20.7,
-      "pct_started": 11.6,
+      "pct_owned": 20.8,
+      "pct_started": 11.8,
       "bye_weeks": [
         13
       ],
@@ -36361,7 +36361,7 @@
       "position": "WR",
       "nfl_team": "NE",
       "injury_status": null,
-      "projected": 42.29487375,
+      "projected": 42.2907344,
       "adp": 170.0,
       "week_projected": 8.32,
       "opponent": "MIN",
@@ -36498,7 +36498,7 @@
       "position": "K",
       "nfl_team": "TB",
       "injury_status": null,
-      "projected": 41.79208058,
+      "projected": 41.79208209,
       "adp": 170.0,
       "week_projected": 8.41,
       "opponent": "BAL",
@@ -36511,8 +36511,8 @@
       "avg_pts": 9.3,
       "proj_avg": 8.4,
       "pos_rank": 11,
-      "pct_owned": 32.6,
-      "pct_started": 24.7,
+      "pct_owned": 32.5,
+      "pct_started": 24.6,
       "bye_weeks": [
         10
       ],
@@ -36586,7 +36586,7 @@
       "position": "WR",
       "nfl_team": "NO",
       "injury_status": null,
-      "projected": 41.61276731,
+      "projected": 41.61370496,
       "adp": 170.0,
       "week_projected": 8.55,
       "opponent": "CAR",
@@ -36600,7 +36600,7 @@
       "proj_avg": 8.3,
       "pos_rank": 25,
       "pct_owned": 38.3,
-      "pct_started": 10.4,
+      "pct_started": 10.5,
       "bye_weeks": [
         8
       ],
@@ -36715,7 +36715,7 @@
       "position": "WR",
       "nfl_team": "HOU",
       "injury_status": "Questionable",
-      "projected": 41.51527327,
+      "projected": 41.51405966,
       "adp": 170.0,
       "week_projected": 8.71,
       "opponent": "WSH",
@@ -36728,8 +36728,8 @@
       "avg_pts": 8.9,
       "proj_avg": 10.4,
       "pos_rank": 83,
-      "pct_owned": 44.5,
-      "pct_started": 6.4,
+      "pct_owned": 44.2,
+      "pct_started": 6.3,
       "bye_weeks": [
         8
       ],
@@ -36826,7 +36826,7 @@
       "position": "WR",
       "nfl_team": "NYJ",
       "injury_status": null,
-      "projected": 41.16180622,
+      "projected": 41.15756841,
       "adp": 170.0,
       "week_projected": 8.02,
       "opponent": "DEN",
@@ -36839,8 +36839,8 @@
       "avg_pts": 10.4,
       "proj_avg": 8.2,
       "pos_rank": 76,
-      "pct_owned": 25.6,
-      "pct_started": 1.7,
+      "pct_owned": 25.5,
+      "pct_started": 1.9,
       "bye_weeks": [
         13
       ],
@@ -36928,7 +36928,7 @@
       "position": "RB",
       "nfl_team": "PIT",
       "injury_status": "Questionable",
-      "projected": 40.78112455,
+      "projected": 40.78071487,
       "adp": 170.0,
       "week_projected": 7.08,
       "opponent": "JAX",
@@ -36941,8 +36941,8 @@
       "avg_pts": 7.1,
       "proj_avg": 10.2,
       "pos_rank": 45,
-      "pct_owned": 58.9,
-      "pct_started": 10.2,
+      "pct_owned": 58.6,
+      "pct_started": 10.1,
       "bye_weeks": [
         9
       ],
@@ -37072,7 +37072,7 @@
       "proj_avg": 8.1,
       "pos_rank": 15,
       "pct_owned": 86.0,
-      "pct_started": 47.6,
+      "pct_started": 47.4,
       "bye_weeks": [
         11
       ],
@@ -37185,6 +37185,129 @@
       ]
     },
     {
+      "player_id": "p_9480",
+      "espn_id": "4430539",
+      "name": "Brenton Strange",
+      "position": "TE",
+      "nfl_team": "JAC",
+      "injury_status": null,
+      "projected": 39.47551095,
+      "adp": 170.0,
+      "week_projected": 7.8,
+      "opponent": "PIT",
+      "on_bye": false,
+      "week_pts": 0.0,
+      "played": 0,
+      "opp_rank": 10,
+      "kickoff": null,
+      "season_pts": 95.9,
+      "avg_pts": 8.7,
+      "proj_avg": 7.9,
+      "pos_rank": 17,
+      "pct_owned": 44.0,
+      "pct_started": 12.0,
+      "bye_weeks": [
+        7
+      ],
+      "history": [
+        {
+          "w": 1,
+          "pts": 10.3,
+          "played": true,
+          "tgt": 3.0,
+          "rec": 2.0,
+          "rey": 23.0,
+          "retd": 1.0
+        },
+        {
+          "w": 2,
+          "pts": 3.7,
+          "played": true,
+          "tgt": 2.0,
+          "rec": 2.0,
+          "rey": 17.0
+        },
+        {
+          "w": 3,
+          "pts": 6.2,
+          "played": true,
+          "tgt": 5.0,
+          "rec": 3.0,
+          "rey": 32.0
+        },
+        {
+          "w": 4,
+          "pts": 16.5,
+          "played": true,
+          "tgt": 8.0,
+          "rec": 7.0,
+          "rey": 95.0
+        },
+        {
+          "w": 5,
+          "pts": 13.8,
+          "played": true,
+          "tgt": 8.0,
+          "rec": 7.0,
+          "rey": 68.0
+        },
+        {
+          "w": 6,
+          "pts": 9.4,
+          "played": true,
+          "tgt": 7.0,
+          "rec": 5.0,
+          "rey": 44.0
+        },
+        {
+          "w": 8,
+          "pts": 7.5,
+          "played": true,
+          "tgt": 2.0,
+          "rec": 2.0,
+          "rey": 55.0
+        },
+        {
+          "w": 9,
+          "pts": 4.2,
+          "played": true,
+          "tgt": 2.0,
+          "rec": 2.0,
+          "rey": 22.0
+        },
+        {
+          "w": 10,
+          "pts": 8.9,
+          "played": true,
+          "tgt": 3.0,
+          "rec": 2.0,
+          "rey": 9.0,
+          "retd": 1.0
+        },
+        {
+          "w": 11,
+          "pts": 4.6,
+          "played": true,
+          "tgt": 3.0,
+          "rec": 3.0,
+          "rey": 16.0
+        },
+        {
+          "w": 12,
+          "pts": 10.8,
+          "played": true,
+          "tgt": 5.0,
+          "rec": 5.0,
+          "rey": 58.0
+        },
+        {
+          "w": 13,
+          "pts": 0.0,
+          "played": false
+        }
+      ]
+    },
+    {
       "player_id": "p_7839",
       "espn_id": "4360234",
       "name": "Evan McPherson",
@@ -37204,8 +37327,8 @@
       "avg_pts": 8.9,
       "proj_avg": 7.9,
       "pos_rank": 14,
-      "pct_owned": 23.9,
-      "pct_started": 19.4,
+      "pct_owned": 23.8,
+      "pct_started": 19.3,
       "bye_weeks": [
         6
       ],
@@ -37279,7 +37402,7 @@
       "position": "WR",
       "nfl_team": "LV",
       "injury_status": null,
-      "projected": 39.09335001,
+      "projected": 39.08977939,
       "adp": 170.0,
       "week_projected": 8.28,
       "opponent": "LAC",
@@ -37292,8 +37415,8 @@
       "avg_pts": 10.1,
       "proj_avg": 7.8,
       "pos_rank": 33,
-      "pct_owned": 38.7,
-      "pct_started": 5.5,
+      "pct_owned": 38.6,
+      "pct_started": 5.6,
       "bye_weeks": [
         13
       ],
@@ -37400,224 +37523,13 @@
       ]
     },
     {
-      "player_id": "p_9480",
-      "espn_id": "4430539",
-      "name": "Brenton Strange",
-      "position": "TE",
-      "nfl_team": "JAC",
-      "injury_status": null,
-      "projected": 38.85505838,
-      "adp": 170.0,
-      "week_projected": 7.18,
-      "opponent": "PIT",
-      "on_bye": false,
-      "week_pts": 0.0,
-      "played": 0,
-      "opp_rank": 10,
-      "kickoff": null,
-      "season_pts": 95.9,
-      "avg_pts": 8.7,
-      "proj_avg": 7.8,
-      "pos_rank": 17,
-      "pct_owned": 43.6,
-      "pct_started": 11.1,
-      "bye_weeks": [
-        7
-      ],
-      "history": [
-        {
-          "w": 1,
-          "pts": 10.3,
-          "played": true,
-          "tgt": 3.0,
-          "rec": 2.0,
-          "rey": 23.0,
-          "retd": 1.0
-        },
-        {
-          "w": 2,
-          "pts": 3.7,
-          "played": true,
-          "tgt": 2.0,
-          "rec": 2.0,
-          "rey": 17.0
-        },
-        {
-          "w": 3,
-          "pts": 6.2,
-          "played": true,
-          "tgt": 5.0,
-          "rec": 3.0,
-          "rey": 32.0
-        },
-        {
-          "w": 4,
-          "pts": 16.5,
-          "played": true,
-          "tgt": 8.0,
-          "rec": 7.0,
-          "rey": 95.0
-        },
-        {
-          "w": 5,
-          "pts": 13.8,
-          "played": true,
-          "tgt": 8.0,
-          "rec": 7.0,
-          "rey": 68.0
-        },
-        {
-          "w": 6,
-          "pts": 9.4,
-          "played": true,
-          "tgt": 7.0,
-          "rec": 5.0,
-          "rey": 44.0
-        },
-        {
-          "w": 8,
-          "pts": 7.5,
-          "played": true,
-          "tgt": 2.0,
-          "rec": 2.0,
-          "rey": 55.0
-        },
-        {
-          "w": 9,
-          "pts": 4.2,
-          "played": true,
-          "tgt": 2.0,
-          "rec": 2.0,
-          "rey": 22.0
-        },
-        {
-          "w": 10,
-          "pts": 8.9,
-          "played": true,
-          "tgt": 3.0,
-          "rec": 2.0,
-          "rey": 9.0,
-          "retd": 1.0
-        },
-        {
-          "w": 11,
-          "pts": 4.6,
-          "played": true,
-          "tgt": 3.0,
-          "rec": 3.0,
-          "rey": 16.0
-        },
-        {
-          "w": 12,
-          "pts": 10.8,
-          "played": true,
-          "tgt": 5.0,
-          "rec": 5.0,
-          "rey": 58.0
-        },
-        {
-          "w": 13,
-          "pts": 0.0,
-          "played": false
-        }
-      ]
-    },
-    {
-      "player_id": "p_12711",
-      "espn_id": "4697745",
-      "name": "Tyler Loop",
-      "position": "K",
-      "nfl_team": "BAL",
-      "injury_status": "IR",
-      "projected": 38.85131226,
-      "adp": 170.0,
-      "week_projected": 8.11,
-      "opponent": "TB",
-      "on_bye": false,
-      "week_pts": 0.0,
-      "played": 0,
-      "opp_rank": 24,
-      "kickoff": null,
-      "season_pts": 66.0,
-      "avg_pts": 8.2,
-      "proj_avg": 7.8,
-      "pos_rank": 29,
-      "pct_owned": 14.6,
-      "pct_started": 9.1,
-      "bye_weeks": [
-        13
-      ],
-      "history": [
-        {
-          "w": 1,
-          "pts": 14.0,
-          "played": true
-        },
-        {
-          "w": 2,
-          "pts": 5.0,
-          "played": true
-        },
-        {
-          "w": 3,
-          "pts": 12.0,
-          "played": true
-        },
-        {
-          "w": 4,
-          "pts": 8.0,
-          "played": true
-        },
-        {
-          "w": 5,
-          "pts": 14.0,
-          "played": true
-        },
-        {
-          "w": 6,
-          "pts": 3.0,
-          "played": true
-        },
-        {
-          "w": 7,
-          "pts": 7.0,
-          "played": true
-        },
-        {
-          "w": 8,
-          "pts": 3.0,
-          "played": true
-        },
-        {
-          "w": 9,
-          "pts": 0.0,
-          "played": false
-        },
-        {
-          "w": 10,
-          "pts": 0.0,
-          "played": false
-        },
-        {
-          "w": 11,
-          "pts": 0.0,
-          "played": false
-        },
-        {
-          "w": 12,
-          "pts": 0.0,
-          "played": false
-        }
-      ]
-    },
-    {
       "player_id": "p_10236",
       "espn_id": "4385690",
       "name": "Dalton Kincaid",
       "position": "TE",
       "nfl_team": "BUF",
       "injury_status": null,
-      "projected": 38.49267278,
+      "projected": 38.48707976,
       "adp": 170.0,
       "week_projected": 7.55,
       "opponent": "GB",
@@ -37630,8 +37542,8 @@
       "avg_pts": 10.0,
       "proj_avg": 7.7,
       "pos_rank": 11,
-      "pct_owned": 77.8,
-      "pct_started": 36.1,
+      "pct_owned": 77.9,
+      "pct_started": 36.3,
       "bye_weeks": [
         7
       ],
@@ -37741,7 +37653,7 @@
       "position": "WR",
       "nfl_team": "TB",
       "injury_status": "Questionable",
-      "projected": 38.0416691,
+      "projected": 38.04101299,
       "adp": 170.0,
       "week_projected": 7.85,
       "opponent": "BAL",
@@ -37871,7 +37783,7 @@
       "position": "WR",
       "nfl_team": "NO",
       "injury_status": null,
-      "projected": 37.99095842,
+      "projected": 37.99189539,
       "adp": 170.0,
       "week_projected": 7.82,
       "opponent": "CAR",
@@ -37884,7 +37796,7 @@
       "avg_pts": 7.7,
       "proj_avg": 7.6,
       "pos_rank": 104,
-      "pct_owned": 50.7,
+      "pct_owned": 50.3,
       "pct_started": 7.2,
       "bye_weeks": [
         8
@@ -38097,9 +38009,9 @@
       "position": "TE",
       "nfl_team": "TB",
       "injury_status": null,
-      "projected": 37.24607366,
+      "projected": 37.24547983,
       "adp": 170.0,
-      "week_projected": 7.68,
+      "week_projected": 7.67,
       "opponent": "BAL",
       "on_bye": false,
       "week_pts": 0.0,
@@ -38110,8 +38022,8 @@
       "avg_pts": 5.6,
       "proj_avg": 7.5,
       "pos_rank": 31,
-      "pct_owned": 25.8,
-      "pct_started": 18.4,
+      "pct_owned": 26.4,
+      "pct_started": 18.9,
       "bye_weeks": [
         10
       ],
@@ -38216,7 +38128,7 @@
       "position": "WR",
       "nfl_team": "PHI",
       "injury_status": null,
-      "projected": 37.17337256,
+      "projected": 37.17329352,
       "adp": 170.0,
       "week_projected": 7.85,
       "opponent": "IND",
@@ -38229,7 +38141,7 @@
       "avg_pts": 8.0,
       "proj_avg": 7.4,
       "pos_rank": 48,
-      "pct_owned": 44.3,
+      "pct_owned": 44.2,
       "pct_started": 7.3,
       "bye_weeks": [
         10
@@ -38357,7 +38269,7 @@
       "avg_pts": 6.5,
       "proj_avg": 7.4,
       "pos_rank": 27,
-      "pct_owned": 30.5,
+      "pct_owned": 30.4,
       "pct_started": 23.8,
       "bye_weeks": [
         8
@@ -38432,7 +38344,7 @@
       "position": "TE",
       "nfl_team": "PIT",
       "injury_status": null,
-      "projected": 36.92287126,
+      "projected": 36.92271362,
       "adp": 170.0,
       "week_projected": 6.63,
       "opponent": "JAX",
@@ -38572,7 +38484,7 @@
       "position": "RB",
       "nfl_team": "SEA",
       "injury_status": null,
-      "projected": 36.75066698,
+      "projected": 36.75072936,
       "adp": 170.0,
       "week_projected": 8.03,
       "opponent": "NYG",
@@ -38585,8 +38497,8 @@
       "avg_pts": 9.6,
       "proj_avg": 7.3,
       "pos_rank": 35,
-      "pct_owned": 29.7,
-      "pct_started": 7.3,
+      "pct_owned": 29.8,
+      "pct_started": 7.5,
       "bye_weeks": [
         11
       ],
@@ -38694,7 +38606,7 @@
       "position": "TE",
       "nfl_team": "MIA",
       "injury_status": null,
-      "projected": 36.73149264,
+      "projected": 36.73015806,
       "adp": 170.0,
       "week_projected": 7.05,
       "opponent": "CHI",
@@ -38707,8 +38619,8 @@
       "avg_pts": 6.5,
       "proj_avg": 7.3,
       "pos_rank": 25,
-      "pct_owned": 6.9,
-      "pct_started": 3.4,
+      "pct_owned": 6.8,
+      "pct_started": 3.3,
       "bye_weeks": [
         6
       ],
@@ -38828,7 +38740,7 @@
       "proj_avg": 2.1,
       "pos_rank": 4,
       "pct_owned": 69.2,
-      "pct_started": 47.4,
+      "pct_started": 47.1,
       "bye_weeks": [
         8
       ],
@@ -38902,7 +38814,7 @@
       "position": "WR",
       "nfl_team": "CHI",
       "injury_status": null,
-      "projected": 36.49895052,
+      "projected": 36.49763564,
       "adp": 170.0,
       "week_projected": 7.69,
       "opponent": "MIA",
@@ -39117,7 +39029,7 @@
       "position": "TE",
       "nfl_team": "NE",
       "injury_status": null,
-      "projected": 35.83696429,
+      "projected": 35.8333251,
       "adp": 170.0,
       "week_projected": 7.08,
       "opponent": "MIN",
@@ -39358,8 +39270,8 @@
       "avg_pts": 6.8,
       "proj_avg": 7.0,
       "pos_rank": 25,
-      "pct_owned": 6.0,
-      "pct_started": 4.1,
+      "pct_owned": 5.9,
+      "pct_started": 4.0,
       "bye_weeks": [
         10
       ],
@@ -39433,7 +39345,7 @@
       "position": "TE",
       "nfl_team": "CAR",
       "injury_status": "Questionable",
-      "projected": 35.13125185,
+      "projected": 35.13195549,
       "adp": 170.0,
       "week_projected": 7.21,
       "opponent": "NO",
@@ -39446,8 +39358,8 @@
       "avg_pts": 8.6,
       "proj_avg": 8.8,
       "pos_rank": 13,
-      "pct_owned": 26.6,
-      "pct_started": 13.8,
+      "pct_owned": 26.4,
+      "pct_started": 13.7,
       "bye_weeks": [
         5
       ],
@@ -39559,7 +39471,7 @@
       "position": "TE",
       "nfl_team": "CIN",
       "injury_status": null,
-      "projected": 34.710566,
+      "projected": 34.71044779,
       "adp": 170.0,
       "week_projected": 6.57,
       "opponent": "KC",
@@ -39572,8 +39484,8 @@
       "avg_pts": 8.3,
       "proj_avg": 6.9,
       "pos_rank": 16,
-      "pct_owned": 35.4,
-      "pct_started": 16.0,
+      "pct_owned": 35.2,
+      "pct_started": 15.8,
       "bye_weeks": [
         6
       ],
@@ -39686,7 +39598,7 @@
       "position": "TE",
       "nfl_team": "NE",
       "injury_status": null,
-      "projected": 34.56030166,
+      "projected": 34.55741513,
       "adp": 170.0,
       "week_projected": 6.82,
       "opponent": "MIN",
@@ -39815,7 +39727,7 @@
       "position": "WR",
       "nfl_team": "PIT",
       "injury_status": null,
-      "projected": 34.01752403,
+      "projected": 34.01737796,
       "adp": 170.0,
       "week_projected": 6.05,
       "opponent": "JAX",
@@ -39828,8 +39740,8 @@
       "avg_pts": 7.2,
       "proj_avg": 6.8,
       "pos_rank": 54,
-      "pct_owned": 27.9,
-      "pct_started": 3.7,
+      "pct_owned": 27.7,
+      "pct_started": 3.6,
       "bye_weeks": [
         9
       ],
@@ -39941,7 +39853,7 @@
       "position": "RB",
       "nfl_team": "LV",
       "injury_status": null,
-      "projected": 33.90241202,
+      "projected": 33.90196605,
       "adp": 170.0,
       "week_projected": 7.32,
       "opponent": "LAC",
@@ -40069,7 +39981,7 @@
       "position": "WR",
       "nfl_team": "WAS",
       "injury_status": null,
-      "projected": 33.79132292,
+      "projected": 33.79207346,
       "adp": 170.0,
       "week_projected": 7.22,
       "opponent": "HOU",
@@ -40187,7 +40099,7 @@
       "position": "RB",
       "nfl_team": "KC",
       "injury_status": null,
-      "projected": 33.620862,
+      "projected": 33.62077628,
       "adp": 170.0,
       "week_projected": 6.56,
       "opponent": "CIN",
@@ -40200,8 +40112,8 @@
       "avg_pts": 12.2,
       "proj_avg": 6.7,
       "pos_rank": 21,
-      "pct_owned": 81.3,
-      "pct_started": 12.0,
+      "pct_owned": 80.8,
+      "pct_started": 11.5,
       "bye_weeks": [
         5
       ],
@@ -40343,8 +40255,8 @@
       "avg_pts": 4.8,
       "proj_avg": 6.7,
       "pos_rank": 40,
-      "pct_owned": 5.4,
-      "pct_started": 3.1,
+      "pct_owned": 5.6,
+      "pct_started": 3.3,
       "bye_weeks": [
         11
       ],
@@ -40447,7 +40359,7 @@
       "position": "WR",
       "nfl_team": "TB",
       "injury_status": null,
-      "projected": 33.24029652,
+      "projected": 33.23983609,
       "adp": 170.0,
       "week_projected": 6.85,
       "opponent": "BAL",
@@ -40564,7 +40476,7 @@
       "position": "D/ST",
       "nfl_team": "JAC",
       "injury_status": null,
-      "projected": 33.03731419,
+      "projected": 33.03734993,
       "adp": 170.0,
       "week_projected": 6.81,
       "opponent": "PIT",
@@ -40577,8 +40489,8 @@
       "avg_pts": 6.5,
       "proj_avg": 1.9,
       "pos_rank": 11,
-      "pct_owned": 70.3,
-      "pct_started": 54.5,
+      "pct_owned": 70.6,
+      "pct_started": 55.1,
       "bye_weeks": [
         7
       ],
@@ -40665,8 +40577,8 @@
       "avg_pts": 5.4,
       "proj_avg": 6.6,
       "pos_rank": 75,
-      "pct_owned": 54.1,
-      "pct_started": 10.2,
+      "pct_owned": 53.9,
+      "pct_started": 10.1,
       "bye_weeks": [
         10
       ],
@@ -40767,13 +40679,106 @@
       ]
     },
     {
+      "player_id": "p_10955",
+      "espn_id": "4363538",
+      "name": "Chad Ryland",
+      "position": "K",
+      "nfl_team": "ARI",
+      "injury_status": null,
+      "projected": 32.41765803,
+      "adp": 170.0,
+      "week_projected": 0.0,
+      "opponent": "BYE",
+      "on_bye": true,
+      "week_pts": 0.0,
+      "played": 100,
+      "opp_rank": null,
+      "kickoff": null,
+      "season_pts": 114.0,
+      "avg_pts": 8.8,
+      "proj_avg": 8.1,
+      "pos_rank": 10,
+      "pct_owned": 9.0,
+      "pct_started": 4.5,
+      "bye_weeks": [
+        14
+      ],
+      "history": [
+        {
+          "w": 1,
+          "pts": 15.0,
+          "played": true
+        },
+        {
+          "w": 2,
+          "pts": 1.0,
+          "played": true
+        },
+        {
+          "w": 3,
+          "pts": 14.0,
+          "played": true
+        },
+        {
+          "w": 4,
+          "pts": 9.0,
+          "played": true
+        },
+        {
+          "w": 5,
+          "pts": 2.0,
+          "played": true
+        },
+        {
+          "w": 6,
+          "pts": 19.0,
+          "played": true
+        },
+        {
+          "w": 7,
+          "pts": 11.0,
+          "played": true
+        },
+        {
+          "w": 8,
+          "pts": 10.0,
+          "played": true
+        },
+        {
+          "w": 9,
+          "pts": 3.0,
+          "played": true
+        },
+        {
+          "w": 10,
+          "pts": 8.0,
+          "played": true
+        },
+        {
+          "w": 11,
+          "pts": 1.0,
+          "played": true
+        },
+        {
+          "w": 12,
+          "pts": 5.0,
+          "played": true
+        },
+        {
+          "w": 13,
+          "pts": 16.0,
+          "played": true
+        }
+      ]
+    },
+    {
       "player_id": "p_12498",
       "espn_id": "4808766",
       "name": "Mason Taylor",
       "position": "TE",
       "nfl_team": "NYJ",
       "injury_status": null,
-      "projected": 32.41937011,
+      "projected": 32.41621042,
       "adp": 170.0,
       "week_projected": 6.33,
       "opponent": "DEN",
@@ -40883,106 +40888,13 @@
       ]
     },
     {
-      "player_id": "p_10955",
-      "espn_id": "4363538",
-      "name": "Chad Ryland",
-      "position": "K",
-      "nfl_team": "ARI",
-      "injury_status": null,
-      "projected": 32.41765803,
-      "adp": 170.0,
-      "week_projected": 0.0,
-      "opponent": "BYE",
-      "on_bye": true,
-      "week_pts": 0.0,
-      "played": 100,
-      "opp_rank": null,
-      "kickoff": null,
-      "season_pts": 114.0,
-      "avg_pts": 8.8,
-      "proj_avg": 8.1,
-      "pos_rank": 10,
-      "pct_owned": 9.2,
-      "pct_started": 4.8,
-      "bye_weeks": [
-        14
-      ],
-      "history": [
-        {
-          "w": 1,
-          "pts": 15.0,
-          "played": true
-        },
-        {
-          "w": 2,
-          "pts": 1.0,
-          "played": true
-        },
-        {
-          "w": 3,
-          "pts": 14.0,
-          "played": true
-        },
-        {
-          "w": 4,
-          "pts": 9.0,
-          "played": true
-        },
-        {
-          "w": 5,
-          "pts": 2.0,
-          "played": true
-        },
-        {
-          "w": 6,
-          "pts": 19.0,
-          "played": true
-        },
-        {
-          "w": 7,
-          "pts": 11.0,
-          "played": true
-        },
-        {
-          "w": 8,
-          "pts": 10.0,
-          "played": true
-        },
-        {
-          "w": 9,
-          "pts": 3.0,
-          "played": true
-        },
-        {
-          "w": 10,
-          "pts": 8.0,
-          "played": true
-        },
-        {
-          "w": 11,
-          "pts": 1.0,
-          "played": true
-        },
-        {
-          "w": 12,
-          "pts": 5.0,
-          "played": true
-        },
-        {
-          "w": 13,
-          "pts": 16.0,
-          "played": true
-        }
-      ]
-    },
-    {
       "player_id": "p_13311",
       "espn_id": "4869961",
       "name": "Chris Bell",
       "position": "WR",
       "nfl_team": "MIA",
       "injury_status": null,
-      "projected": 32.33756145,
+      "projected": 32.3364064,
       "adp": 170.0,
       "week_projected": 6.04,
       "opponent": "CHI",
@@ -41102,7 +41014,7 @@
       "position": "WR",
       "nfl_team": "TEN",
       "injury_status": null,
-      "projected": 32.00956319,
+      "projected": 32.00955938,
       "adp": 170.0,
       "week_projected": 6.4,
       "opponent": "DET",
@@ -41211,7 +41123,7 @@
       "position": "WR",
       "nfl_team": "DAL",
       "injury_status": null,
-      "projected": 31.65442248,
+      "projected": 31.65430976,
       "adp": 170.0,
       "week_projected": 0.0,
       "opponent": "BYE",
@@ -41224,8 +41136,8 @@
       "avg_pts": 8.6,
       "proj_avg": 7.9,
       "pos_rank": 39,
-      "pct_owned": 22.3,
-      "pct_started": 1.9,
+      "pct_owned": 22.1,
+      "pct_started": 1.8,
       "bye_weeks": [
         14
       ],
@@ -41345,7 +41257,7 @@
       "position": "WR",
       "nfl_team": "NYG",
       "injury_status": null,
-      "projected": 31.13158915,
+      "projected": 31.13187995,
       "adp": 170.0,
       "week_projected": 5.51,
       "opponent": "SEA",
@@ -41486,8 +41398,8 @@
       "avg_pts": 7.3,
       "proj_avg": 6.2,
       "pos_rank": 53,
-      "pct_owned": 50.6,
-      "pct_started": 7.5,
+      "pct_owned": 50.5,
+      "pct_started": 7.4,
       "bye_weeks": [
         5
       ],
@@ -41718,7 +41630,7 @@
       "position": "WR",
       "nfl_team": "SEA",
       "injury_status": null,
-      "projected": 30.93785084,
+      "projected": 30.93777868,
       "adp": 170.0,
       "week_projected": 6.32,
       "opponent": "NYG",
@@ -41731,7 +41643,7 @@
       "avg_pts": 4.8,
       "proj_avg": 6.2,
       "pos_rank": 94,
-      "pct_owned": 15.9,
+      "pct_owned": 15.8,
       "pct_started": 3.2,
       "bye_weeks": [
         11
@@ -41835,13 +41747,101 @@
       ]
     },
     {
+      "player_id": "p_12711",
+      "espn_id": "4697745",
+      "name": "Tyler Loop",
+      "position": "K",
+      "nfl_team": "BAL",
+      "injury_status": "IR",
+      "projected": 30.73907884,
+      "adp": 170.0,
+      "week_projected": 0.0,
+      "opponent": "TB",
+      "on_bye": false,
+      "week_pts": 0.0,
+      "played": 0,
+      "opp_rank": 24,
+      "kickoff": null,
+      "season_pts": 66.0,
+      "avg_pts": 8.2,
+      "proj_avg": 7.7,
+      "pos_rank": 29,
+      "pct_owned": 14.6,
+      "pct_started": 9.1,
+      "bye_weeks": [
+        13
+      ],
+      "history": [
+        {
+          "w": 1,
+          "pts": 14.0,
+          "played": true
+        },
+        {
+          "w": 2,
+          "pts": 5.0,
+          "played": true
+        },
+        {
+          "w": 3,
+          "pts": 12.0,
+          "played": true
+        },
+        {
+          "w": 4,
+          "pts": 8.0,
+          "played": true
+        },
+        {
+          "w": 5,
+          "pts": 14.0,
+          "played": true
+        },
+        {
+          "w": 6,
+          "pts": 3.0,
+          "played": true
+        },
+        {
+          "w": 7,
+          "pts": 7.0,
+          "played": true
+        },
+        {
+          "w": 8,
+          "pts": 3.0,
+          "played": true
+        },
+        {
+          "w": 9,
+          "pts": 0.0,
+          "played": false
+        },
+        {
+          "w": 10,
+          "pts": 0.0,
+          "played": false
+        },
+        {
+          "w": 11,
+          "pts": 0.0,
+          "played": false
+        },
+        {
+          "w": 12,
+          "pts": 0.0,
+          "played": false
+        }
+      ]
+    },
+    {
       "player_id": "p_6039",
       "espn_id": "3915411",
       "name": "Ty Johnson",
       "position": "RB",
       "nfl_team": "BUF",
       "injury_status": null,
-      "projected": 30.29273615,
+      "projected": 30.28853611,
       "adp": 170.0,
       "week_projected": 5.95,
       "opponent": "GB",
@@ -41971,7 +41971,7 @@
       "position": "WR",
       "nfl_team": "LAC",
       "injury_status": "Questionable",
-      "projected": 30.2762162,
+      "projected": 30.27260045,
       "adp": 170.0,
       "week_projected": 6.85,
       "opponent": "LV",
@@ -42093,7 +42093,7 @@
       "position": "RB",
       "nfl_team": "SF",
       "injury_status": null,
-      "projected": 30.16723702,
+      "projected": 30.16726031,
       "adp": 170.0,
       "week_projected": 5.27,
       "opponent": "LAR",
@@ -42106,7 +42106,7 @@
       "avg_pts": 5.0,
       "proj_avg": 6.0,
       "pos_rank": 50,
-      "pct_owned": 31.1,
+      "pct_owned": 31.0,
       "pct_started": 2.9,
       "bye_weeks": [
         8
@@ -42226,7 +42226,7 @@
       "position": "TE",
       "nfl_team": "CAR",
       "injury_status": null,
-      "projected": 30.01758009,
+      "projected": 30.01821087,
       "adp": 170.0,
       "week_projected": 6.2,
       "opponent": "NO",
@@ -42352,7 +42352,7 @@
       "position": "RB",
       "nfl_team": "MIA",
       "injury_status": null,
-      "projected": 29.81573171,
+      "projected": 29.8153384,
       "adp": 170.0,
       "week_projected": 11.86,
       "opponent": "CHI",
@@ -42365,8 +42365,8 @@
       "avg_pts": 1.2,
       "proj_avg": 6.0,
       "pos_rank": 96,
-      "pct_owned": 21.0,
-      "pct_started": 11.7,
+      "pct_owned": 23.6,
+      "pct_started": 13.4,
       "bye_weeks": [
         6
       ],
@@ -42470,7 +42470,7 @@
       "position": "D/ST",
       "nfl_team": "DET",
       "injury_status": null,
-      "projected": 29.50089178,
+      "projected": 29.50093118,
       "adp": 170.0,
       "week_projected": 5.48,
       "opponent": "TEN",
@@ -42484,7 +42484,7 @@
       "proj_avg": 1.7,
       "pos_rank": 16,
       "pct_owned": 44.9,
-      "pct_started": 33.7,
+      "pct_started": 33.6,
       "bye_weeks": [
         6
       ],
@@ -42558,7 +42558,7 @@
       "position": "TE",
       "nfl_team": "PHI",
       "injury_status": "Out",
-      "projected": 29.36877316,
+      "projected": 29.36869924,
       "adp": 170.0,
       "week_projected": 0.0,
       "opponent": "IND",
@@ -42571,8 +42571,8 @@
       "avg_pts": 9.0,
       "proj_avg": 7.3,
       "pos_rank": 24,
-      "pct_owned": 60.2,
-      "pct_started": 12.0,
+      "pct_owned": 59.8,
+      "pct_started": 11.1,
       "bye_weeks": [
         10
       ],
@@ -42676,7 +42676,7 @@
       "position": "TE",
       "nfl_team": "LV",
       "injury_status": null,
-      "projected": 29.33506841,
+      "projected": 29.33203702,
       "adp": 170.0,
       "week_projected": 6.15,
       "opponent": "LAC",
@@ -42689,7 +42689,7 @@
       "avg_pts": 8.8,
       "proj_avg": 5.9,
       "pos_rank": 12,
-      "pct_owned": 21.6,
+      "pct_owned": 21.7,
       "pct_started": 4.0,
       "bye_weeks": [
         13
@@ -42804,7 +42804,7 @@
       "position": "TE",
       "nfl_team": "CHI",
       "injury_status": "Out",
-      "projected": 29.09259426,
+      "projected": 29.09099493,
       "adp": 170.0,
       "week_projected": 0.0,
       "opponent": "MIA",
@@ -42817,8 +42817,8 @@
       "avg_pts": 8.6,
       "proj_avg": 9.7,
       "pos_rank": 18,
-      "pct_owned": 85.6,
-      "pct_started": 19.1,
+      "pct_owned": 85.4,
+      "pct_started": 18.8,
       "bye_weeks": [
         10
       ],
@@ -42939,8 +42939,8 @@
       "avg_pts": 5.5,
       "proj_avg": 1.7,
       "pos_rank": 18,
-      "pct_owned": 76.0,
-      "pct_started": 55.0,
+      "pct_owned": 75.7,
+      "pct_started": 54.7,
       "bye_weeks": [
         8
       ],
@@ -43027,8 +43027,8 @@
       "avg_pts": 9.2,
       "proj_avg": 9.6,
       "pos_rank": 45,
-      "pct_owned": 24.7,
-      "pct_started": 1.1,
+      "pct_owned": 24.4,
+      "pct_started": 1.0,
       "bye_weeks": [
         7
       ],
@@ -43138,7 +43138,7 @@
       "position": "WR",
       "nfl_team": "LAC",
       "injury_status": null,
-      "projected": 28.58690593,
+      "projected": 28.58420957,
       "adp": 170.0,
       "week_projected": 6.54,
       "opponent": "LV",
@@ -43268,7 +43268,7 @@
       "position": "WR",
       "nfl_team": "CIN",
       "injury_status": null,
-      "projected": 28.33446662,
+      "projected": 28.33436094,
       "adp": 170.0,
       "week_projected": 5.25,
       "opponent": "KC",
@@ -43281,8 +43281,8 @@
       "avg_pts": 4.9,
       "proj_avg": 5.7,
       "pos_rank": 140,
-      "pct_owned": 3.0,
-      "pct_started": 0.6,
+      "pct_owned": 2.9,
+      "pct_started": 0.5,
       "bye_weeks": [
         6
       ],
@@ -43368,7 +43368,7 @@
       "position": "RB",
       "nfl_team": "LAC",
       "injury_status": null,
-      "projected": 28.00827132,
+      "projected": 28.00655136,
       "adp": 170.0,
       "week_projected": 9.24,
       "opponent": "LV",
@@ -43381,8 +43381,8 @@
       "avg_pts": 4.9,
       "proj_avg": 5.6,
       "pos_rank": 55,
-      "pct_owned": 12.1,
-      "pct_started": 4.2,
+      "pct_owned": 12.2,
+      "pct_started": 4.3,
       "bye_weeks": [
         7
       ],
@@ -43503,9 +43503,9 @@
       "position": "RB",
       "nfl_team": "JAC",
       "injury_status": null,
-      "projected": 27.85934472,
+      "projected": 27.76308234,
       "adp": 170.0,
-      "week_projected": 6.55,
+      "week_projected": 6.46,
       "opponent": "PIT",
       "on_bye": false,
       "week_pts": 0.0,
@@ -43514,10 +43514,10 @@
       "kickoff": null,
       "season_pts": 85.0,
       "avg_pts": 7.1,
-      "proj_avg": 5.6,
+      "proj_avg": 5.5,
       "pos_rank": 36,
-      "pct_owned": 47.9,
-      "pct_started": 11.1,
+      "pct_owned": 47.0,
+      "pct_started": 10.5,
       "bye_weeks": [
         7
       ],
@@ -43650,8 +43650,8 @@
       "avg_pts": 5.7,
       "proj_avg": 1.6,
       "pos_rank": 15,
-      "pct_owned": 34.2,
-      "pct_started": 20.4,
+      "pct_owned": 33.6,
+      "pct_started": 19.6,
       "bye_weeks": [
         6
       ],
@@ -43725,7 +43725,7 @@
       "position": "WR",
       "nfl_team": "CLE",
       "injury_status": null,
-      "projected": 27.52825788,
+      "projected": 27.5287403,
       "adp": 170.0,
       "week_projected": 6.1,
       "opponent": "ATL",
@@ -43738,7 +43738,7 @@
       "avg_pts": 6.3,
       "proj_avg": 5.5,
       "pos_rank": 66,
-      "pct_owned": 12.5,
+      "pct_owned": 12.4,
       "pct_started": 1.8,
       "bye_weeks": [
         11
@@ -43932,7 +43932,7 @@
       "position": "TE",
       "nfl_team": "BAL",
       "injury_status": null,
-      "projected": 26.98430207,
+      "projected": 26.97929748,
       "adp": 170.0,
       "week_projected": 5.53,
       "opponent": "TB",
@@ -43945,8 +43945,8 @@
       "avg_pts": 6.9,
       "proj_avg": 5.4,
       "pos_rank": 23,
-      "pct_owned": 46.9,
-      "pct_started": 9.2,
+      "pct_owned": 46.8,
+      "pct_started": 9.3,
       "bye_weeks": [
         13
       ],
@@ -44071,7 +44071,7 @@
       "avg_pts": 5.4,
       "proj_avg": 1.6,
       "pos_rank": 20,
-      "pct_owned": 13.2,
+      "pct_owned": 13.1,
       "pct_started": 5.0,
       "bye_weeks": [
         13
@@ -44146,7 +44146,7 @@
       "position": "TE",
       "nfl_team": "HOU",
       "injury_status": null,
-      "projected": 26.79566998,
+      "projected": 26.79485665,
       "adp": 170.0,
       "week_projected": 5.33,
       "opponent": "WSH",
@@ -44159,8 +44159,8 @@
       "avg_pts": 7.9,
       "proj_avg": 5.4,
       "pos_rank": 18,
-      "pct_owned": 28.9,
-      "pct_started": 10.6,
+      "pct_owned": 28.8,
+      "pct_started": 10.5,
       "bye_weeks": [
         8
       ],
@@ -44272,7 +44272,7 @@
       "position": "TE",
       "nfl_team": "TEN",
       "injury_status": null,
-      "projected": 26.46170997,
+      "projected": 26.4617062,
       "adp": 170.0,
       "week_projected": 5.29,
       "opponent": "DET",
@@ -44402,7 +44402,7 @@
       "avg_pts": 5.0,
       "proj_avg": 5.3,
       "pos_rank": 34,
-      "pct_owned": 2.5,
+      "pct_owned": 2.4,
       "pct_started": 0.8,
       "bye_weeks": [
         10
@@ -44508,7 +44508,7 @@
       "position": "WR",
       "nfl_team": "LV",
       "injury_status": null,
-      "projected": 25.68743867,
+      "projected": 25.68530674,
       "adp": 170.0,
       "week_projected": 5.5,
       "opponent": "LAC",
@@ -44624,7 +44624,7 @@
       "away": 4,
       "home_score": 0.0,
       "away_score": 0.0,
-      "home_proj": 126.3,
+      "home_proj": 125.4,
       "away_proj": 121.3,
       "playoff": false
     },
@@ -44633,7 +44633,7 @@
       "away": 10,
       "home_score": 0.0,
       "away_score": 9.8,
-      "home_proj": 118.0,
+      "home_proj": 117.9,
       "away_proj": 104.2,
       "playoff": false
     },
@@ -44651,8 +44651,8 @@
       "away": 12,
       "home_score": 7.5,
       "away_score": 0.0,
-      "home_proj": 114.8,
-      "away_proj": 133.5,
+      "home_proj": 115.3,
+      "away_proj": 133.4,
       "playoff": false
     }
   ],
@@ -45306,5 +45306,5 @@
     }
   ],
   "extras_ok": true,
-  "pulled_at": "2026-12-12T12:22:27+00:00"
+  "pulled_at": "2026-12-13T04:37:14+00:00"
 }
