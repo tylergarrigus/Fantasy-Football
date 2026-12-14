@@ -34,7 +34,7 @@
       "points_against": 1523.6,
       "standing": 4,
       "streak": "W1",
-      "playoff_pct": 95.7,
+      "playoff_pct": 96.2,
       "outcomes": [
         "L",
         "L",
@@ -99,14 +99,14 @@
           "week_projected": 3.94,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 6.0,
-          "played": 0,
+          "week_pts": 0.0,
+          "played": 100,
           "opp_rank": 6,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 89.0,
-          "avg_pts": 6.8,
+          "season_pts": 83.0,
+          "avg_pts": 6.4,
           "proj_avg": 1.2,
-          "pos_rank": 9,
+          "pos_rank": 10,
           "pct_owned": 34.8,
           "pct_started": 13.5,
           "bye_weeks": [
@@ -175,7 +175,7 @@
             },
             {
               "w": 14,
-              "pts": 6.0,
+              "pts": 0.0,
               "played": true
             }
           ],
@@ -200,7 +200,7 @@
           "season_pts": 122.0,
           "avg_pts": 9.4,
           "proj_avg": 1.8,
-          "pos_rank": 3,
+          "pos_rank": 2,
           "pct_owned": 93.0,
           "pct_started": 76.2,
           "bye_weeks": [
@@ -294,7 +294,7 @@
           "season_pts": 188.0,
           "avg_pts": 18.8,
           "proj_avg": 16.8,
-          "pos_rank": 16,
+          "pos_rank": 13,
           "pct_owned": 92.8,
           "pct_started": 63.6,
           "bye_weeks": [
@@ -438,7 +438,7 @@
           "season_pts": 26.8,
           "avg_pts": 2.4,
           "proj_avg": 4.1,
-          "pos_rank": 96,
+          "pos_rank": 80,
           "pct_owned": 28.1,
           "pct_started": 17.3,
           "bye_weeks": [
@@ -568,7 +568,7 @@
           "season_pts": 50.3,
           "avg_pts": 3.9,
           "proj_avg": 2.7,
-          "pos_rank": 62,
+          "pos_rank": 60,
           "pct_owned": 54.9,
           "pct_started": 44.1,
           "bye_weeks": [
@@ -719,7 +719,7 @@
           "season_pts": 137.3,
           "avg_pts": 10.6,
           "proj_avg": 8.1,
-          "pos_rank": 25,
+          "pos_rank": 28,
           "pct_owned": 38.1,
           "pct_started": 10.6,
           "bye_weeks": [
@@ -857,7 +857,7 @@
           "season_pts": 127.7,
           "avg_pts": 10.6,
           "proj_avg": 17.8,
-          "pos_rank": 25,
+          "pos_rank": 26,
           "pct_owned": 84.5,
           "pct_started": 12.5,
           "bye_weeks": [
@@ -1000,7 +1000,7 @@
           "season_pts": 167.1,
           "avg_pts": 15.2,
           "proj_avg": 16.8,
-          "pos_rank": 22,
+          "pos_rank": 18,
           "pct_owned": 92.5,
           "pct_started": 72.2,
           "bye_weeks": [
@@ -1131,7 +1131,7 @@
           "season_pts": 50.2,
           "avg_pts": 8.4,
           "proj_avg": 8.6,
-          "pos_rank": 104,
+          "pos_rank": 96,
           "pct_owned": 49.0,
           "pct_started": 6.9,
           "bye_weeks": [
@@ -1247,7 +1247,7 @@
           "season_pts": 107.0,
           "avg_pts": 10.7,
           "proj_avg": 10.8,
-          "pos_rank": 51,
+          "pos_rank": 47,
           "pct_owned": 40.9,
           "pct_started": 15.8,
           "bye_weeks": [
@@ -1373,7 +1373,7 @@
           "season_pts": 101.0,
           "avg_pts": 9.2,
           "proj_avg": 9.0,
-          "pos_rank": 45,
+          "pos_rank": 50,
           "pct_owned": 23.5,
           "pct_started": 0.9,
           "bye_weeks": [
@@ -1503,7 +1503,7 @@
           "season_pts": 106.0,
           "avg_pts": 8.2,
           "proj_avg": 9.1,
-          "pos_rank": 21,
+          "pos_rank": 18,
           "pct_owned": 13.1,
           "pct_started": 10.3,
           "bye_weeks": [
@@ -1738,7 +1738,7 @@
           "season_pts": 248.6,
           "avg_pts": 19.1,
           "proj_avg": 20.6,
-          "pos_rank": 3,
+          "pos_rank": 4,
           "pct_owned": 99.9,
           "pct_started": 98.5,
           "bye_weeks": [
@@ -1877,7 +1877,7 @@
           "season_pts": 180.3,
           "avg_pts": 13.9,
           "proj_avg": 15.7,
-          "pos_rank": 14,
+          "pos_rank": 15,
           "pct_owned": 92.1,
           "pct_started": 70.3,
           "bye_weeks": [
@@ -2039,7 +2039,7 @@
           "season_pts": 98.9,
           "avg_pts": 12.4,
           "proj_avg": 12.8,
-          "pos_rank": 33,
+          "pos_rank": 36,
           "pct_owned": 93.8,
           "pct_started": 53.7,
           "bye_weeks": [
@@ -2173,7 +2173,7 @@
           "season_pts": 274.0,
           "avg_pts": 22.8,
           "proj_avg": 22.6,
-          "pos_rank": 4,
+          "pos_rank": 3,
           "pct_owned": 98.9,
           "pct_started": 79.0,
           "bye_weeks": [
@@ -2329,7 +2329,7 @@
           "season_pts": 274.0,
           "avg_pts": 22.8,
           "proj_avg": 22.6,
-          "pos_rank": 4,
+          "pos_rank": 3,
           "pct_owned": 98.9,
           "pct_started": 79.0,
           "bye_weeks": [
@@ -2484,7 +2484,7 @@
           "season_pts": 180.3,
           "avg_pts": 13.9,
           "proj_avg": 15.7,
-          "pos_rank": 14,
+          "pos_rank": 15,
           "pct_owned": 92.1,
           "pct_started": 70.3,
           "bye_weeks": [
@@ -2647,7 +2647,7 @@
           "season_pts": 127.7,
           "avg_pts": 10.6,
           "proj_avg": 17.8,
-          "pos_rank": 25,
+          "pos_rank": 26,
           "pct_owned": 84.5,
           "pct_started": 12.5,
           "bye_weeks": [
@@ -2791,7 +2791,7 @@
           "season_pts": 248.6,
           "avg_pts": 19.1,
           "proj_avg": 20.6,
-          "pos_rank": 3,
+          "pos_rank": 4,
           "pct_owned": 99.9,
           "pct_started": 98.5,
           "bye_weeks": [
@@ -2931,7 +2931,7 @@
           "season_pts": 167.1,
           "avg_pts": 15.2,
           "proj_avg": 16.8,
-          "pos_rank": 22,
+          "pos_rank": 18,
           "pct_owned": 92.5,
           "pct_started": 72.2,
           "bye_weeks": [
@@ -3205,7 +3205,7 @@
           "season_pts": 106.0,
           "avg_pts": 8.2,
           "proj_avg": 9.1,
-          "pos_rank": 21,
+          "pos_rank": 18,
           "pct_owned": 13.1,
           "pct_started": 10.3,
           "bye_weeks": [
@@ -3300,7 +3300,7 @@
           "season_pts": 122.0,
           "avg_pts": 9.4,
           "proj_avg": 1.8,
-          "pos_rank": 3,
+          "pos_rank": 2,
           "pct_owned": 93.0,
           "pct_started": 76.2,
           "bye_weeks": [
@@ -3395,7 +3395,7 @@
           "season_pts": 98.9,
           "avg_pts": 12.4,
           "proj_avg": 12.8,
-          "pos_rank": 33,
+          "pos_rank": 36,
           "pct_owned": 93.8,
           "pct_started": 53.7,
           "bye_weeks": [
@@ -3532,7 +3532,7 @@
           "season_pts": 188.0,
           "avg_pts": 18.8,
           "proj_avg": 16.8,
-          "pos_rank": 16,
+          "pos_rank": 13,
           "pct_owned": 92.8,
           "pct_started": 63.6,
           "bye_weeks": [
@@ -3676,7 +3676,7 @@
           "season_pts": 107.0,
           "avg_pts": 10.7,
           "proj_avg": 10.8,
-          "pos_rank": 51,
+          "pos_rank": 47,
           "pct_owned": 40.9,
           "pct_started": 15.8,
           "bye_weeks": [
@@ -3802,7 +3802,7 @@
           "season_pts": 50.2,
           "avg_pts": 8.4,
           "proj_avg": 8.6,
-          "pos_rank": 104,
+          "pos_rank": 96,
           "pct_owned": 49.0,
           "pct_started": 6.9,
           "bye_weeks": [
@@ -3918,7 +3918,7 @@
           "season_pts": 137.3,
           "avg_pts": 10.6,
           "proj_avg": 8.1,
-          "pos_rank": 25,
+          "pos_rank": 28,
           "pct_owned": 38.1,
           "pct_started": 10.6,
           "bye_weeks": [
@@ -4056,7 +4056,7 @@
           "season_pts": 101.0,
           "avg_pts": 9.2,
           "proj_avg": 9.0,
-          "pos_rank": 45,
+          "pos_rank": 50,
           "pct_owned": 23.5,
           "pct_started": 0.9,
           "bye_weeks": [
@@ -4179,14 +4179,14 @@
           "week_projected": 3.94,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 6.0,
-          "played": 0,
+          "week_pts": 0.0,
+          "played": 100,
           "opp_rank": 6,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 89.0,
-          "avg_pts": 6.8,
+          "season_pts": 83.0,
+          "avg_pts": 6.4,
           "proj_avg": 1.2,
-          "pos_rank": 9,
+          "pos_rank": 10,
           "pct_owned": 34.8,
           "pct_started": 13.5,
           "bye_weeks": [
@@ -4255,7 +4255,7 @@
             },
             {
               "w": 14,
-              "pts": 6.0,
+              "pts": 0.0,
               "played": true
             }
           ],
@@ -4280,7 +4280,7 @@
           "season_pts": 26.8,
           "avg_pts": 2.4,
           "proj_avg": 4.1,
-          "pos_rank": 96,
+          "pos_rank": 80,
           "pct_owned": 28.1,
           "pct_started": 17.3,
           "bye_weeks": [
@@ -4410,7 +4410,7 @@
           "season_pts": 50.3,
           "avg_pts": 3.9,
           "proj_avg": 2.7,
-          "pos_rank": 62,
+          "pos_rank": 60,
           "pct_owned": 54.9,
           "pct_started": 44.1,
           "bye_weeks": [
@@ -4558,7 +4558,7 @@
       "points_against": 1470.2,
       "standing": 3,
       "streak": "L1",
-      "playoff_pct": 99.1,
+      "playoff_pct": 99.2,
       "outcomes": [
         "L",
         "L",
@@ -4630,7 +4630,7 @@
           "season_pts": 71.0,
           "avg_pts": 5.5,
           "proj_avg": 1.4,
-          "pos_rank": 18,
+          "pos_rank": 15,
           "pct_owned": 75.0,
           "pct_started": 53.8,
           "bye_weeks": [
@@ -4886,7 +4886,7 @@
           "season_pts": 158.3,
           "avg_pts": 17.6,
           "proj_avg": 14.3,
-          "pos_rank": 4,
+          "pos_rank": 5,
           "pct_owned": 99.8,
           "pct_started": 80.7,
           "bye_weeks": [
@@ -5014,7 +5014,7 @@
           "season_pts": 85.0,
           "avg_pts": 9.4,
           "proj_avg": 9.4,
-          "pos_rank": 62,
+          "pos_rank": 59,
           "pct_owned": 38.7,
           "pct_started": 8.8,
           "bye_weeks": [
@@ -5134,7 +5134,7 @@
           "season_pts": 121.8,
           "avg_pts": 11.1,
           "proj_avg": 11.4,
-          "pos_rank": 38,
+          "pos_rank": 37,
           "pct_owned": 91.2,
           "pct_started": 52.4,
           "bye_weeks": [
@@ -5272,7 +5272,7 @@
           "season_pts": 53.4,
           "avg_pts": 8.9,
           "proj_avg": 15.6,
-          "pos_rank": 56,
+          "pos_rank": 57,
           "pct_owned": 77.8,
           "pct_started": 12.9,
           "bye_weeks": [
@@ -5393,7 +5393,7 @@
           "season_pts": 111.4,
           "avg_pts": 9.3,
           "proj_avg": 10.9,
-          "pos_rank": 42,
+          "pos_rank": 44,
           "pct_owned": 69.0,
           "pct_started": 20.7,
           "bye_weeks": [
@@ -5526,8 +5526,8 @@
           "season_pts": 112.0,
           "avg_pts": 9.3,
           "proj_avg": 9.8,
-          "pos_rank": 11,
-          "pct_owned": 60.1,
+          "pos_rank": 16,
+          "pct_owned": 60.2,
           "pct_started": 48.0,
           "bye_weeks": [
             9
@@ -5615,7 +5615,7 @@
           "season_pts": 130.0,
           "avg_pts": 13.0,
           "proj_avg": 14.2,
-          "pos_rank": 27,
+          "pos_rank": 32,
           "pct_owned": 93.5,
           "pct_started": 62.9,
           "bye_weeks": [
@@ -5743,7 +5743,7 @@
           "season_pts": 102.6,
           "avg_pts": 8.6,
           "proj_avg": 1.9,
-          "pos_rank": 30,
+          "pos_rank": 33,
           "pct_owned": 40.1,
           "pct_started": 5.6,
           "bye_weeks": [
@@ -5898,7 +5898,7 @@
           "season_pts": 143.0,
           "avg_pts": 14.3,
           "proj_avg": 13.5,
-          "pos_rank": 25,
+          "pos_rank": 24,
           "pct_owned": 38.8,
           "pct_started": 11.6,
           "bye_weeks": [
@@ -6035,7 +6035,7 @@
           "season_pts": 105.0,
           "avg_pts": 8.1,
           "proj_avg": 6.6,
-          "pos_rank": 16,
+          "pos_rank": 15,
           "pct_owned": 34.4,
           "pct_started": 15.3,
           "bye_weeks": [
@@ -6301,7 +6301,7 @@
           "season_pts": 140.0,
           "avg_pts": 10.8,
           "proj_avg": 12.7,
-          "pos_rank": 6,
+          "pos_rank": 1,
           "pct_owned": 42.7,
           "pct_started": 38.0,
           "bye_weeks": [
@@ -6720,7 +6720,7 @@
           "season_pts": 122.5,
           "avg_pts": 9.4,
           "proj_avg": 8.2,
-          "pos_rank": 32,
+          "pos_rank": 36,
           "pct_owned": 38.3,
           "pct_started": 6.2,
           "bye_weeks": [
@@ -7350,7 +7350,7 @@
           "season_pts": 130.0,
           "avg_pts": 13.0,
           "proj_avg": 14.2,
-          "pos_rank": 27,
+          "pos_rank": 32,
           "pct_owned": 93.5,
           "pct_started": 62.9,
           "bye_weeks": [
@@ -7479,7 +7479,7 @@
           "season_pts": 121.8,
           "avg_pts": 11.1,
           "proj_avg": 11.4,
-          "pos_rank": 38,
+          "pos_rank": 37,
           "pct_owned": 91.2,
           "pct_started": 52.4,
           "bye_weeks": [
@@ -7618,7 +7618,7 @@
           "season_pts": 158.3,
           "avg_pts": 17.6,
           "proj_avg": 14.3,
-          "pos_rank": 4,
+          "pos_rank": 5,
           "pct_owned": 99.8,
           "pct_started": 80.7,
           "bye_weeks": [
@@ -7747,8 +7747,8 @@
           "season_pts": 112.0,
           "avg_pts": 9.3,
           "proj_avg": 9.8,
-          "pos_rank": 11,
-          "pct_owned": 60.1,
+          "pos_rank": 16,
+          "pct_owned": 60.2,
           "pct_started": 48.0,
           "bye_weeks": [
             9
@@ -7837,7 +7837,7 @@
           "season_pts": 71.0,
           "avg_pts": 5.5,
           "proj_avg": 1.4,
-          "pos_rank": 18,
+          "pos_rank": 15,
           "pct_owned": 75.0,
           "pct_started": 53.8,
           "bye_weeks": [
@@ -7932,7 +7932,7 @@
           "season_pts": 53.4,
           "avg_pts": 8.9,
           "proj_avg": 15.6,
-          "pos_rank": 56,
+          "pos_rank": 57,
           "pct_owned": 77.8,
           "pct_started": 12.9,
           "bye_weeks": [
@@ -8056,7 +8056,7 @@
           "season_pts": 143.0,
           "avg_pts": 14.3,
           "proj_avg": 13.5,
-          "pos_rank": 25,
+          "pos_rank": 24,
           "pct_owned": 38.8,
           "pct_started": 11.6,
           "bye_weeks": [
@@ -8193,7 +8193,7 @@
           "season_pts": 111.4,
           "avg_pts": 9.3,
           "proj_avg": 10.9,
-          "pos_rank": 42,
+          "pos_rank": 44,
           "pct_owned": 69.0,
           "pct_started": 20.7,
           "bye_weeks": [
@@ -8326,7 +8326,7 @@
           "season_pts": 85.0,
           "avg_pts": 9.4,
           "proj_avg": 9.4,
-          "pos_rank": 62,
+          "pos_rank": 59,
           "pct_owned": 38.7,
           "pct_started": 8.8,
           "bye_weeks": [
@@ -8446,7 +8446,7 @@
           "season_pts": 122.5,
           "avg_pts": 9.4,
           "proj_avg": 8.2,
-          "pos_rank": 32,
+          "pos_rank": 36,
           "pct_owned": 38.3,
           "pct_started": 6.2,
           "bye_weeks": [
@@ -8714,7 +8714,7 @@
           "season_pts": 105.0,
           "avg_pts": 8.1,
           "proj_avg": 6.6,
-          "pos_rank": 16,
+          "pos_rank": 15,
           "pct_owned": 34.4,
           "pct_started": 15.3,
           "bye_weeks": [
@@ -8850,7 +8850,7 @@
           "season_pts": 102.6,
           "avg_pts": 8.6,
           "proj_avg": 1.9,
-          "pos_rank": 30,
+          "pos_rank": 33,
           "pct_owned": 40.1,
           "pct_started": 5.6,
           "bye_weeks": [
@@ -9002,7 +9002,7 @@
       "points_against": 1494.4,
       "standing": 5,
       "streak": "W1",
-      "playoff_pct": 90.2,
+      "playoff_pct": 85.0,
       "outcomes": [
         "L",
         "W",
@@ -9074,7 +9074,7 @@
           "season_pts": 115.0,
           "avg_pts": 8.8,
           "proj_avg": 1.9,
-          "pos_rank": 4,
+          "pos_rank": 3,
           "pct_owned": 68.8,
           "pct_started": 46.2,
           "bye_weeks": [
@@ -9168,7 +9168,7 @@
           "season_pts": 116.5,
           "avg_pts": 9.0,
           "proj_avg": 8.9,
-          "pos_rank": 46,
+          "pos_rank": 41,
           "pct_owned": 25.0,
           "pct_started": 6.9,
           "bye_weeks": [
@@ -9401,7 +9401,7 @@
           "season_pts": 183.3,
           "avg_pts": 14.1,
           "proj_avg": 16.8,
-          "pos_rank": 18,
+          "pos_rank": 14,
           "pct_owned": 66.4,
           "pct_started": 29.9,
           "bye_weeks": [
@@ -9560,7 +9560,7 @@
           "season_pts": 71.4,
           "avg_pts": 7.1,
           "proj_avg": 9.8,
-          "pos_rank": 76,
+          "pos_rank": 71,
           "pct_owned": 53.9,
           "pct_started": 11.8,
           "bye_weeks": [
@@ -9685,7 +9685,7 @@
           "season_pts": 103.6,
           "avg_pts": 8.6,
           "proj_avg": 10.5,
-          "pos_rank": 32,
+          "pos_rank": 30,
           "pct_owned": 66.2,
           "pct_started": 23.3,
           "bye_weeks": [
@@ -9839,9 +9839,9 @@
           "season_pts": 155.8,
           "avg_pts": 15.6,
           "proj_avg": 22.3,
-          "pos_rank": 18,
+          "pos_rank": 19,
           "pct_owned": 93.7,
-          "pct_started": 19.3,
+          "pct_started": 19.5,
           "bye_weeks": [
             7
           ],
@@ -9975,12 +9975,12 @@
           "week_projected": 16.66,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 15.4,
-          "played": 0,
+          "week_pts": 25.4,
+          "played": 100,
           "opp_rank": 10,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 221.8,
-          "avg_pts": 17.1,
+          "season_pts": 231.8,
+          "avg_pts": 17.8,
           "proj_avg": 17.4,
           "pos_rank": 6,
           "pct_owned": 97.7,
@@ -10095,12 +10095,12 @@
             },
             {
               "w": 14,
-              "pts": 15.4,
+              "pts": 25.4,
               "played": true,
-              "tgt": 4.0,
-              "rec": 3.0,
-              "rey": 64.0,
-              "retd": 1.0
+              "tgt": 6.0,
+              "rec": 4.0,
+              "rey": 94.0,
+              "retd": 2.0
             }
           ],
           "current_slot": "WR"
@@ -10126,7 +10126,7 @@
           "proj_avg": 0.0,
           "pos_rank": null,
           "pct_owned": 2.9,
-          "pct_started": 0.0,
+          "pct_started": 0.1,
           "bye_weeks": [],
           "history": [],
           "current_slot": "BE"
@@ -10289,14 +10289,14 @@
           "week_projected": 15.57,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 15.2,
-          "played": 0,
+          "week_pts": 18.1,
+          "played": 100,
           "opp_rank": 19,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 69.7,
-          "avg_pts": 13.9,
+          "season_pts": 72.6,
+          "avg_pts": 14.5,
           "proj_avg": 16.2,
-          "pos_rank": 54,
+          "pos_rank": 46,
           "pct_owned": 92.0,
           "pct_started": 58.7,
           "bye_weeks": [
@@ -10385,13 +10385,13 @@
             },
             {
               "w": 14,
-              "pts": 15.2,
+              "pts": 18.1,
               "played": true,
-              "tgt": 2.0,
-              "rec": 2.0,
-              "rey": 10.0,
-              "car": 14.0,
-              "ruy": 62.0,
+              "tgt": 3.0,
+              "rec": 3.0,
+              "rey": 15.0,
+              "car": 19.0,
+              "ruy": 76.0,
               "rutd": 1.0
             }
           ],
@@ -10575,7 +10575,7 @@
           "proj_avg": 28.4,
           "pos_rank": 2,
           "pct_owned": 99.9,
-          "pct_started": 24.7,
+          "pct_started": 24.6,
           "bye_weeks": [
             14
           ],
@@ -10710,14 +10710,14 @@
           "week_projected": 10.07,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 3.0,
-          "played": 0,
+          "week_pts": 4.0,
+          "played": 100,
           "opp_rank": 5,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 136.0,
+          "season_pts": 137.0,
           "avg_pts": 10.5,
           "proj_avg": 10.3,
-          "pos_rank": 1,
+          "pos_rank": 3,
           "pct_owned": 90.8,
           "pct_started": 85.7,
           "bye_weeks": [
@@ -10786,7 +10786,7 @@
             },
             {
               "w": 14,
-              "pts": 3.0,
+              "pts": 4.0,
               "played": true
             }
           ],
@@ -10811,7 +10811,7 @@
           "season_pts": 137.1,
           "avg_pts": 17.1,
           "proj_avg": 15.0,
-          "pos_rank": 24,
+          "pos_rank": 29,
           "pct_owned": 98.2,
           "pct_started": 86.7,
           "bye_weeks": [
@@ -10925,13 +10925,13 @@
           "opponent": "BUF",
           "on_bye": false,
           "week_pts": 8.7,
-          "played": 0,
+          "played": 100,
           "opp_rank": 18,
           "kickoff": "2026-12-14T01:20",
           "season_pts": 109.1,
           "avg_pts": 8.4,
           "proj_avg": 8.2,
-          "pos_rank": 15,
+          "pos_rank": 13,
           "pct_owned": 85.5,
           "pct_started": 47.1,
           "bye_weeks": [
@@ -11075,7 +11075,7 @@
           "season_pts": 183.3,
           "avg_pts": 14.1,
           "proj_avg": 16.8,
-          "pos_rank": 18,
+          "pos_rank": 14,
           "pct_owned": 66.4,
           "pct_started": 29.9,
           "bye_weeks": [
@@ -11235,9 +11235,9 @@
           "season_pts": 155.8,
           "avg_pts": 15.6,
           "proj_avg": 22.3,
-          "pos_rank": 18,
+          "pos_rank": 19,
           "pct_owned": 93.7,
-          "pct_started": 19.3,
+          "pct_started": 19.5,
           "bye_weeks": [
             7
           ],
@@ -11372,14 +11372,14 @@
           "week_projected": 15.57,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 15.2,
-          "played": 0,
+          "week_pts": 18.1,
+          "played": 100,
           "opp_rank": 19,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 69.7,
-          "avg_pts": 13.9,
+          "season_pts": 72.6,
+          "avg_pts": 14.5,
           "proj_avg": 16.2,
-          "pos_rank": 54,
+          "pos_rank": 46,
           "pct_owned": 92.0,
           "pct_started": 58.7,
           "bye_weeks": [
@@ -11468,13 +11468,13 @@
             },
             {
               "w": 14,
-              "pts": 15.2,
+              "pts": 18.1,
               "played": true,
-              "tgt": 2.0,
-              "rec": 2.0,
-              "rey": 10.0,
-              "car": 14.0,
-              "ruy": 62.0,
+              "tgt": 3.0,
+              "rec": 3.0,
+              "rey": 15.0,
+              "car": 19.0,
+              "ruy": 76.0,
               "rutd": 1.0
             }
           ],
@@ -11502,7 +11502,7 @@
           "proj_avg": 28.4,
           "pos_rank": 2,
           "pct_owned": 99.9,
-          "pct_started": 24.7,
+          "pct_started": 24.6,
           "bye_weeks": [
             14
           ],
@@ -11638,12 +11638,12 @@
           "week_projected": 16.66,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 15.4,
-          "played": 0,
+          "week_pts": 25.4,
+          "played": 100,
           "opp_rank": 10,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 221.8,
-          "avg_pts": 17.1,
+          "season_pts": 231.8,
+          "avg_pts": 17.8,
           "proj_avg": 17.4,
           "pos_rank": 6,
           "pct_owned": 97.7,
@@ -11758,12 +11758,12 @@
             },
             {
               "w": 14,
-              "pts": 15.4,
+              "pts": 25.4,
               "played": true,
-              "tgt": 4.0,
-              "rec": 3.0,
-              "rey": 64.0,
-              "retd": 1.0
+              "tgt": 6.0,
+              "rec": 4.0,
+              "rey": 94.0,
+              "retd": 2.0
             }
           ],
           "current_slot": "WR",
@@ -11782,13 +11782,13 @@
           "opponent": "BUF",
           "on_bye": false,
           "week_pts": 8.7,
-          "played": 0,
+          "played": 100,
           "opp_rank": 18,
           "kickoff": "2026-12-14T01:20",
           "season_pts": 109.1,
           "avg_pts": 8.4,
           "proj_avg": 8.2,
-          "pos_rank": 15,
+          "pos_rank": 13,
           "pct_owned": 85.5,
           "pct_started": 47.1,
           "bye_weeks": [
@@ -11924,14 +11924,14 @@
           "week_projected": 10.07,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 3.0,
-          "played": 0,
+          "week_pts": 4.0,
+          "played": 100,
           "opp_rank": 5,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 136.0,
+          "season_pts": 137.0,
           "avg_pts": 10.5,
           "proj_avg": 10.3,
-          "pos_rank": 1,
+          "pos_rank": 3,
           "pct_owned": 90.8,
           "pct_started": 85.7,
           "bye_weeks": [
@@ -12000,7 +12000,7 @@
             },
             {
               "w": 14,
-              "pts": 3.0,
+              "pts": 4.0,
               "played": true
             }
           ],
@@ -12026,7 +12026,7 @@
           "season_pts": 115.0,
           "avg_pts": 8.8,
           "proj_avg": 1.9,
-          "pos_rank": 4,
+          "pos_rank": 3,
           "pct_owned": 68.8,
           "pct_started": 46.2,
           "bye_weeks": [
@@ -12121,7 +12121,7 @@
           "season_pts": 137.1,
           "avg_pts": 17.1,
           "proj_avg": 15.0,
-          "pos_rank": 24,
+          "pos_rank": 29,
           "pct_owned": 98.2,
           "pct_started": 86.7,
           "bye_weeks": [
@@ -12244,7 +12244,7 @@
           "season_pts": 103.6,
           "avg_pts": 8.6,
           "proj_avg": 10.5,
-          "pos_rank": 32,
+          "pos_rank": 30,
           "pct_owned": 66.2,
           "pct_started": 23.3,
           "bye_weeks": [
@@ -12544,7 +12544,7 @@
           "season_pts": 71.4,
           "avg_pts": 7.1,
           "proj_avg": 9.8,
-          "pos_rank": 76,
+          "pos_rank": 71,
           "pct_owned": 53.9,
           "pct_started": 11.8,
           "bye_weeks": [
@@ -12826,7 +12826,7 @@
           "season_pts": 116.5,
           "avg_pts": 9.0,
           "proj_avg": 8.9,
-          "pos_rank": 46,
+          "pos_rank": 41,
           "pct_owned": 25.0,
           "pct_started": 6.9,
           "bye_weeks": [
@@ -13036,9 +13036,9 @@
           "season_pts": 107.0,
           "avg_pts": 8.9,
           "proj_avg": 1.9,
-          "pos_rank": 2,
+          "pos_rank": 5,
           "pct_owned": 85.4,
-          "pct_started": 61.8,
+          "pct_started": 61.6,
           "bye_weeks": [
             9
           ],
@@ -13125,7 +13125,7 @@
           "season_pts": 127.0,
           "avg_pts": 9.8,
           "proj_avg": 10.1,
-          "pos_rank": 3,
+          "pos_rank": 7,
           "pct_owned": 88.7,
           "pct_started": 82.6,
           "bye_weeks": [
@@ -13219,7 +13219,7 @@
           "season_pts": 133.7,
           "avg_pts": 10.3,
           "proj_avg": 11.3,
-          "pos_rank": 27,
+          "pos_rank": 24,
           "pct_owned": 93.3,
           "pct_started": 76.7,
           "bye_weeks": [
@@ -13372,7 +13372,7 @@
           "season_pts": 71.2,
           "avg_pts": 5.5,
           "proj_avg": 7.3,
-          "pos_rank": 78,
+          "pos_rank": 73,
           "pct_owned": 22.2,
           "pct_started": 7.8,
           "bye_weeks": [
@@ -13499,7 +13499,7 @@
           "season_pts": 61.3,
           "avg_pts": 8.8,
           "proj_avg": 16.5,
-          "pos_rank": 38,
+          "pos_rank": 36,
           "pct_owned": 47.7,
           "pct_started": 28.5,
           "bye_weeks": [
@@ -13616,7 +13616,7 @@
           "season_pts": 38.9,
           "avg_pts": 7.8,
           "proj_avg": 8.6,
-          "pos_rank": 103,
+          "pos_rank": 106,
           "pct_owned": 6.2,
           "pct_started": 0.0,
           "bye_weeks": [
@@ -13682,9 +13682,9 @@
           "season_pts": 271.1,
           "avg_pts": 20.9,
           "proj_avg": 18.9,
-          "pos_rank": 2,
+          "pos_rank": 4,
           "pct_owned": 94.3,
-          "pct_started": 18.4,
+          "pct_started": 18.3,
           "bye_weeks": [
             14
           ],
@@ -13958,7 +13958,7 @@
           "season_pts": 84.2,
           "avg_pts": 6.5,
           "proj_avg": 4.6,
-          "pos_rank": 23,
+          "pos_rank": 26,
           "pct_owned": 46.4,
           "pct_started": 9.7,
           "bye_weeks": [
@@ -14093,9 +14093,9 @@
           "season_pts": 123.8,
           "avg_pts": 10.3,
           "proj_avg": 10.7,
-          "pos_rank": 31,
+          "pos_rank": 34,
           "pct_owned": 81.7,
-          "pct_started": 34.2,
+          "pct_started": 34.3,
           "bye_weeks": [
             7
           ],
@@ -14223,7 +14223,7 @@
           "season_pts": 191.3,
           "avg_pts": 17.4,
           "proj_avg": 14.4,
-          "pos_rank": 11,
+          "pos_rank": 12,
           "pct_owned": 98.5,
           "pct_started": 69.6,
           "bye_weeks": [
@@ -14355,7 +14355,7 @@
           "season_pts": 85.1,
           "avg_pts": 10.6,
           "proj_avg": 13.9,
-          "pos_rank": 44,
+          "pos_rank": 39,
           "pct_owned": 88.0,
           "pct_started": 55.3,
           "bye_weeks": [
@@ -14622,8 +14622,8 @@
           "season_pts": 188.6,
           "avg_pts": 15.7,
           "proj_avg": 14.7,
-          "pos_rank": 8,
-          "pct_owned": 98.5,
+          "pos_rank": 13,
+          "pct_owned": 98.4,
           "pct_started": 21.9,
           "bye_weeks": [
             14
@@ -14758,7 +14758,7 @@
           "season_pts": 44.8,
           "avg_pts": 9.0,
           "proj_avg": 15.9,
-          "pos_rank": 50,
+          "pos_rank": 42,
           "pct_owned": 11.7,
           "pct_started": 6.6,
           "bye_weeks": [
@@ -15036,7 +15036,7 @@
           "season_pts": 78.3,
           "avg_pts": 13.1,
           "proj_avg": 17.9,
-          "pos_rank": 48,
+          "pos_rank": 43,
           "pct_owned": 91.5,
           "pct_started": 78.7,
           "bye_weeks": [
@@ -15161,9 +15161,9 @@
           "season_pts": 271.1,
           "avg_pts": 20.9,
           "proj_avg": 18.9,
-          "pos_rank": 2,
+          "pos_rank": 4,
           "pct_owned": 94.3,
-          "pct_started": 18.4,
+          "pct_started": 18.3,
           "bye_weeks": [
             14
           ],
@@ -15487,7 +15487,7 @@
           "season_pts": 78.3,
           "avg_pts": 13.1,
           "proj_avg": 17.9,
-          "pos_rank": 48,
+          "pos_rank": 43,
           "pct_owned": 91.5,
           "pct_started": 78.7,
           "bye_weeks": [
@@ -15611,8 +15611,8 @@
           "season_pts": 188.6,
           "avg_pts": 15.7,
           "proj_avg": 14.7,
-          "pos_rank": 8,
-          "pct_owned": 98.5,
+          "pos_rank": 13,
+          "pct_owned": 98.4,
           "pct_started": 21.9,
           "bye_weeks": [
             14
@@ -15748,7 +15748,7 @@
           "season_pts": 191.3,
           "avg_pts": 17.4,
           "proj_avg": 14.4,
-          "pos_rank": 11,
+          "pos_rank": 12,
           "pct_owned": 98.5,
           "pct_started": 69.6,
           "bye_weeks": [
@@ -16016,7 +16016,7 @@
           "season_pts": 127.0,
           "avg_pts": 9.8,
           "proj_avg": 10.1,
-          "pos_rank": 3,
+          "pos_rank": 7,
           "pct_owned": 88.7,
           "pct_started": 82.6,
           "bye_weeks": [
@@ -16111,9 +16111,9 @@
           "season_pts": 107.0,
           "avg_pts": 8.9,
           "proj_avg": 1.9,
-          "pos_rank": 2,
+          "pos_rank": 5,
           "pct_owned": 85.4,
-          "pct_started": 61.8,
+          "pct_started": 61.6,
           "bye_weeks": [
             9
           ],
@@ -16201,7 +16201,7 @@
           "season_pts": 85.1,
           "avg_pts": 10.6,
           "proj_avg": 13.9,
-          "pos_rank": 44,
+          "pos_rank": 39,
           "pct_owned": 88.0,
           "pct_started": 55.3,
           "bye_weeks": [
@@ -16337,7 +16337,7 @@
           "season_pts": 61.3,
           "avg_pts": 8.8,
           "proj_avg": 16.5,
-          "pos_rank": 38,
+          "pos_rank": 36,
           "pct_owned": 47.7,
           "pct_started": 28.5,
           "bye_weeks": [
@@ -16454,7 +16454,7 @@
           "season_pts": 44.8,
           "avg_pts": 9.0,
           "proj_avg": 15.9,
-          "pos_rank": 50,
+          "pos_rank": 42,
           "pct_owned": 11.7,
           "pct_started": 6.6,
           "bye_weeks": [
@@ -16568,7 +16568,7 @@
           "season_pts": 133.7,
           "avg_pts": 10.3,
           "proj_avg": 11.3,
-          "pos_rank": 27,
+          "pos_rank": 24,
           "pct_owned": 93.3,
           "pct_started": 76.7,
           "bye_weeks": [
@@ -16721,9 +16721,9 @@
           "season_pts": 123.8,
           "avg_pts": 10.3,
           "proj_avg": 10.7,
-          "pos_rank": 31,
+          "pos_rank": 34,
           "pct_owned": 81.7,
-          "pct_started": 34.2,
+          "pct_started": 34.3,
           "bye_weeks": [
             7
           ],
@@ -16851,7 +16851,7 @@
           "season_pts": 84.2,
           "avg_pts": 6.5,
           "proj_avg": 4.6,
-          "pos_rank": 23,
+          "pos_rank": 26,
           "pct_owned": 46.4,
           "pct_started": 9.7,
           "bye_weeks": [
@@ -17164,14 +17164,14 @@
           "week_projected": 5.65,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": -1.0,
-          "played": 0,
+          "week_pts": -6.0,
+          "played": 100,
           "opp_rank": 13,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 71.0,
-          "avg_pts": 5.5,
+          "season_pts": 66.0,
+          "avg_pts": 5.1,
           "proj_avg": 1.7,
-          "pos_rank": 13,
+          "pos_rank": 19,
           "pct_owned": 59.4,
           "pct_started": 40.5,
           "bye_weeks": [
@@ -17240,7 +17240,7 @@
             },
             {
               "w": 14,
-              "pts": -1.0,
+              "pts": -6.0,
               "played": true
             }
           ],
@@ -17352,14 +17352,14 @@
           "week_projected": 7.55,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 5.4,
-          "played": 0,
+          "week_pts": 7.8,
+          "played": 100,
           "opp_rank": 3,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 115.5,
-          "avg_pts": 9.6,
+          "season_pts": 117.9,
+          "avg_pts": 9.8,
           "proj_avg": 7.7,
-          "pos_rank": 11,
+          "pos_rank": 9,
           "pct_owned": 78.0,
           "pct_started": 36.8,
           "bye_weeks": [
@@ -17464,11 +17464,11 @@
             },
             {
               "w": 14,
-              "pts": 5.4,
+              "pts": 7.8,
               "played": true,
-              "tgt": 4.0,
-              "rec": 3.0,
-              "rey": 24.0
+              "tgt": 5.0,
+              "rec": 4.0,
+              "rey": 38.0
             }
           ],
           "current_slot": "BE"
@@ -17631,7 +17631,7 @@
           "season_pts": 104.1,
           "avg_pts": 11.6,
           "proj_avg": 16.2,
-          "pos_rank": 29,
+          "pos_rank": 28,
           "pct_owned": 27.4,
           "pct_started": 8.2,
           "bye_weeks": [
@@ -17765,7 +17765,7 @@
           "season_pts": 113.3,
           "avg_pts": 11.3,
           "proj_avg": 12.8,
-          "pos_rank": 50,
+          "pos_rank": 42,
           "pct_owned": 87.3,
           "pct_started": 54.5,
           "bye_weeks": [
@@ -17890,7 +17890,7 @@
           "season_pts": 140.0,
           "avg_pts": 10.8,
           "proj_avg": 10.9,
-          "pos_rank": 5,
+          "pos_rank": 1,
           "pct_owned": 89.9,
           "pct_started": 80.9,
           "bye_weeks": [
@@ -17984,7 +17984,7 @@
           "season_pts": 23.8,
           "avg_pts": 6.0,
           "proj_avg": 0.0,
-          "pos_rank": 124,
+          "pos_rank": 130,
           "pct_owned": 66.5,
           "pct_started": 9.3,
           "bye_weeks": [
@@ -18083,14 +18083,14 @@
           "week_projected": 15.75,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 21.5,
-          "played": 0,
+          "week_pts": 29.3,
+          "played": 100,
           "opp_rank": 9,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 249.7,
-          "avg_pts": 19.2,
+          "season_pts": 257.5,
+          "avg_pts": 19.8,
           "proj_avg": 17.0,
-          "pos_rank": 7,
+          "pos_rank": 5,
           "pct_owned": 87.6,
           "pct_started": 36.7,
           "bye_weeks": [
@@ -18210,13 +18210,13 @@
             },
             {
               "w": 14,
-              "pts": 21.5,
+              "pts": 29.3,
               "played": true,
               "car": 2.0,
               "rutd": 1.0,
-              "att": 24.0,
-              "pay": 187.0,
-              "patd": 2.0
+              "att": 35.0,
+              "pay": 282.0,
+              "patd": 3.0
             }
           ],
           "current_slot": "QB"
@@ -18240,7 +18240,7 @@
           "season_pts": 229.0,
           "avg_pts": 17.6,
           "proj_avg": 16.7,
-          "pos_rank": 9,
+          "pos_rank": 8,
           "pct_owned": 99.5,
           "pct_started": 87.9,
           "bye_weeks": [
@@ -18406,7 +18406,7 @@
           "season_pts": 303.5,
           "avg_pts": 23.4,
           "proj_avg": 20.6,
-          "pos_rank": 3,
+          "pos_rank": 2,
           "pct_owned": 98.9,
           "pct_started": 91.6,
           "bye_weeks": [
@@ -18572,7 +18572,7 @@
           "season_pts": 30.0,
           "avg_pts": 10.0,
           "proj_avg": 0.0,
-          "pos_rank": 74,
+          "pos_rank": 75,
           "pct_owned": 4.8,
           "pct_started": 0.5,
           "bye_weeks": [
@@ -18656,14 +18656,14 @@
           "week_projected": 10.24,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 19.7,
-          "played": 0,
+          "week_pts": 21.3,
+          "played": 100,
           "opp_rank": 18,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 145.0,
-          "avg_pts": 11.2,
+          "season_pts": 146.6,
+          "avg_pts": 11.3,
           "proj_avg": 10.5,
-          "pos_rank": 28,
+          "pos_rank": 24,
           "pct_owned": 71.0,
           "pct_started": 29.4,
           "bye_weeks": [
@@ -18774,11 +18774,11 @@
             },
             {
               "w": 14,
-              "pts": 19.7,
+              "pts": 21.3,
               "played": true,
-              "tgt": 8.0,
-              "rec": 8.0,
-              "rey": 62.0,
+              "tgt": 9.0,
+              "rec": 9.0,
+              "rey": 68.0,
               "retd": 1.0,
               "car": 1.0,
               "ruy": -5.0
@@ -18805,7 +18805,7 @@
           "season_pts": 182.9,
           "avg_pts": 14.1,
           "proj_avg": 12.8,
-          "pos_rank": 20,
+          "pos_rank": 15,
           "pct_owned": 93.5,
           "pct_started": 72.6,
           "bye_weeks": [
@@ -18945,12 +18945,12 @@
           "week_projected": 14.35,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 11.2,
-          "played": 0,
+          "week_pts": 16.8,
+          "played": 100,
           "opp_rank": 10,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 231.6,
-          "avg_pts": 17.8,
+          "season_pts": 237.2,
+          "avg_pts": 18.2,
           "proj_avg": 15.0,
           "pos_rank": 5,
           "pct_owned": 97.6,
@@ -19064,11 +19064,11 @@
             },
             {
               "w": 14,
-              "pts": 11.2,
+              "pts": 16.8,
               "played": true,
-              "tgt": 7.0,
-              "rec": 3.0,
-              "rey": 22.0,
+              "tgt": 11.0,
+              "rec": 6.0,
+              "rey": 48.0,
               "retd": 1.0
             }
           ],
@@ -19093,7 +19093,7 @@
           "season_pts": 173.6,
           "avg_pts": 13.3,
           "proj_avg": 14.8,
-          "pos_rank": 19,
+          "pos_rank": 16,
           "pct_owned": 96.7,
           "pct_started": 64.8,
           "bye_weeks": [
@@ -19255,7 +19255,7 @@
           "season_pts": 239.2,
           "avg_pts": 18.4,
           "proj_avg": 16.1,
-          "pos_rank": 11,
+          "pos_rank": 8,
           "pct_owned": 75.1,
           "pct_started": 40.2,
           "bye_weeks": [
@@ -19401,14 +19401,14 @@
           "week_projected": 15.75,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 21.5,
-          "played": 0,
+          "week_pts": 29.3,
+          "played": 100,
           "opp_rank": 9,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 249.7,
-          "avg_pts": 19.2,
+          "season_pts": 257.5,
+          "avg_pts": 19.8,
           "proj_avg": 17.0,
-          "pos_rank": 7,
+          "pos_rank": 5,
           "pct_owned": 87.6,
           "pct_started": 36.7,
           "bye_weeks": [
@@ -19528,13 +19528,13 @@
             },
             {
               "w": 14,
-              "pts": 21.5,
+              "pts": 29.3,
               "played": true,
               "car": 2.0,
               "rutd": 1.0,
-              "att": 24.0,
-              "pay": 187.0,
-              "patd": 2.0
+              "att": 35.0,
+              "pay": 282.0,
+              "patd": 3.0
             }
           ],
           "current_slot": "QB",
@@ -19559,7 +19559,7 @@
           "season_pts": 303.5,
           "avg_pts": 23.4,
           "proj_avg": 20.6,
-          "pos_rank": 3,
+          "pos_rank": 2,
           "pct_owned": 98.9,
           "pct_started": 91.6,
           "bye_weeks": [
@@ -19726,7 +19726,7 @@
           "season_pts": 229.0,
           "avg_pts": 17.6,
           "proj_avg": 16.7,
-          "pos_rank": 9,
+          "pos_rank": 8,
           "pct_owned": 99.5,
           "pct_started": 87.9,
           "bye_weeks": [
@@ -19886,12 +19886,12 @@
           "week_projected": 14.35,
           "opponent": "BUF",
           "on_bye": false,
-          "week_pts": 11.2,
-          "played": 0,
+          "week_pts": 16.8,
+          "played": 100,
           "opp_rank": 10,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 231.6,
-          "avg_pts": 17.8,
+          "season_pts": 237.2,
+          "avg_pts": 18.2,
           "proj_avg": 15.0,
           "pos_rank": 5,
           "pct_owned": 97.6,
@@ -20005,11 +20005,11 @@
             },
             {
               "w": 14,
-              "pts": 11.2,
+              "pts": 16.8,
               "played": true,
-              "tgt": 7.0,
-              "rec": 3.0,
-              "rey": 22.0,
+              "tgt": 11.0,
+              "rec": 6.0,
+              "rey": 48.0,
               "retd": 1.0
             }
           ],
@@ -20035,7 +20035,7 @@
           "season_pts": 182.9,
           "avg_pts": 14.1,
           "proj_avg": 12.8,
-          "pos_rank": 20,
+          "pos_rank": 15,
           "pct_owned": 93.5,
           "pct_started": 72.6,
           "bye_weeks": [
@@ -20323,7 +20323,7 @@
           "season_pts": 140.0,
           "avg_pts": 10.8,
           "proj_avg": 10.9,
-          "pos_rank": 5,
+          "pos_rank": 1,
           "pct_owned": 89.9,
           "pct_started": 80.9,
           "bye_weeks": [
@@ -20411,14 +20411,14 @@
           "week_projected": 5.65,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": -1.0,
-          "played": 0,
+          "week_pts": -6.0,
+          "played": 100,
           "opp_rank": 13,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 71.0,
-          "avg_pts": 5.5,
+          "season_pts": 66.0,
+          "avg_pts": 5.1,
           "proj_avg": 1.7,
-          "pos_rank": 13,
+          "pos_rank": 19,
           "pct_owned": 59.4,
           "pct_started": 40.5,
           "bye_weeks": [
@@ -20487,7 +20487,7 @@
             },
             {
               "w": 14,
-              "pts": -1.0,
+              "pts": -6.0,
               "played": true
             }
           ],
@@ -20513,7 +20513,7 @@
           "season_pts": 173.6,
           "avg_pts": 13.3,
           "proj_avg": 14.8,
-          "pos_rank": 19,
+          "pos_rank": 16,
           "pct_owned": 96.7,
           "pct_started": 64.8,
           "bye_weeks": [
@@ -20678,7 +20678,7 @@
           "season_pts": 104.1,
           "avg_pts": 11.6,
           "proj_avg": 16.2,
-          "pos_rank": 29,
+          "pos_rank": 28,
           "pct_owned": 27.4,
           "pct_started": 8.2,
           "bye_weeks": [
@@ -20812,7 +20812,7 @@
           "season_pts": 239.2,
           "avg_pts": 18.4,
           "proj_avg": 16.1,
-          "pos_rank": 11,
+          "pos_rank": 8,
           "pct_owned": 75.1,
           "pct_started": 40.2,
           "bye_weeks": [
@@ -20963,7 +20963,7 @@
           "season_pts": 113.3,
           "avg_pts": 11.3,
           "proj_avg": 12.8,
-          "pos_rank": 50,
+          "pos_rank": 42,
           "pct_owned": 87.3,
           "pct_started": 54.5,
           "bye_weeks": [
@@ -21081,14 +21081,14 @@
           "week_projected": 10.24,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 19.7,
-          "played": 0,
+          "week_pts": 21.3,
+          "played": 100,
           "opp_rank": 18,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 145.0,
-          "avg_pts": 11.2,
+          "season_pts": 146.6,
+          "avg_pts": 11.3,
           "proj_avg": 10.5,
-          "pos_rank": 28,
+          "pos_rank": 24,
           "pct_owned": 71.0,
           "pct_started": 29.4,
           "bye_weeks": [
@@ -21199,11 +21199,11 @@
             },
             {
               "w": 14,
-              "pts": 19.7,
+              "pts": 21.3,
               "played": true,
-              "tgt": 8.0,
-              "rec": 8.0,
-              "rey": 62.0,
+              "tgt": 9.0,
+              "rec": 9.0,
+              "rey": 68.0,
               "retd": 1.0,
               "car": 1.0,
               "ruy": -5.0
@@ -21223,14 +21223,14 @@
           "week_projected": 7.55,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 5.4,
-          "played": 0,
+          "week_pts": 7.8,
+          "played": 100,
           "opp_rank": 3,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 115.5,
-          "avg_pts": 9.6,
+          "season_pts": 117.9,
+          "avg_pts": 9.8,
           "proj_avg": 7.7,
-          "pos_rank": 11,
+          "pos_rank": 9,
           "pct_owned": 78.0,
           "pct_started": 36.8,
           "bye_weeks": [
@@ -21335,11 +21335,11 @@
             },
             {
               "w": 14,
-              "pts": 5.4,
+              "pts": 7.8,
               "played": true,
-              "tgt": 4.0,
-              "rec": 3.0,
-              "rey": 24.0
+              "tgt": 5.0,
+              "rec": 4.0,
+              "rey": 38.0
             }
           ],
           "current_slot": "BE"
@@ -21457,7 +21457,7 @@
           "season_pts": 23.8,
           "avg_pts": 6.0,
           "proj_avg": 0.0,
-          "pos_rank": 124,
+          "pos_rank": 130,
           "pct_owned": 66.5,
           "pct_started": 9.3,
           "bye_weeks": [
@@ -21560,7 +21560,7 @@
       "points_against": 1458.4,
       "standing": 9,
       "streak": "L1",
-      "playoff_pct": 33.8,
+      "playoff_pct": 39.9,
       "outcomes": [
         "W",
         "L",
@@ -21726,7 +21726,7 @@
           "season_pts": 67.0,
           "avg_pts": 5.2,
           "proj_avg": 1.1,
-          "pos_rank": 16,
+          "pos_rank": 18,
           "pct_owned": 27.0,
           "pct_started": 16.8,
           "bye_weeks": [
@@ -21820,7 +21820,7 @@
           "season_pts": 108.0,
           "avg_pts": 8.3,
           "proj_avg": 1.4,
-          "pos_rank": 5,
+          "pos_rank": 4,
           "pct_owned": 59.3,
           "pct_started": 44.4,
           "bye_weeks": [
@@ -21914,7 +21914,7 @@
           "season_pts": 117.0,
           "avg_pts": 9.0,
           "proj_avg": 9.3,
-          "pos_rank": 15,
+          "pos_rank": 12,
           "pct_owned": 11.4,
           "pct_started": 10.0,
           "bye_weeks": [
@@ -22008,7 +22008,7 @@
           "season_pts": 169.1,
           "avg_pts": 13.0,
           "proj_avg": 15.1,
-          "pos_rank": 17,
+          "pos_rank": 18,
           "pct_owned": 91.6,
           "pct_started": 72.9,
           "bye_weeks": [
@@ -22166,7 +22166,7 @@
           "season_pts": 71.4,
           "avg_pts": 8.9,
           "proj_avg": 8.7,
-          "pos_rank": 53,
+          "pos_rank": 48,
           "pct_owned": 52.5,
           "pct_started": 33.8,
           "bye_weeks": [
@@ -22296,7 +22296,7 @@
           "season_pts": 127.2,
           "avg_pts": 11.6,
           "proj_avg": 18.0,
-          "pos_rank": 26,
+          "pos_rank": 27,
           "pct_owned": 91.0,
           "pct_started": 29.1,
           "bye_weeks": [
@@ -22448,7 +22448,7 @@
           "season_pts": 131.1,
           "avg_pts": 10.1,
           "proj_avg": 7.4,
-          "pos_rank": 29,
+          "pos_rank": 31,
           "pct_owned": 50.7,
           "pct_started": 15.6,
           "bye_weeks": [
@@ -22588,7 +22588,7 @@
           "season_pts": 75.7,
           "avg_pts": 9.5,
           "proj_avg": 0.0,
-          "pos_rank": 42,
+          "pos_rank": 44,
           "pct_owned": 57.6,
           "pct_started": 10.0,
           "bye_weeks": [
@@ -22719,7 +22719,7 @@
           "season_pts": 213.7,
           "avg_pts": 17.8,
           "proj_avg": 19.0,
-          "pos_rank": 10,
+          "pos_rank": 12,
           "pct_owned": 93.6,
           "pct_started": 46.3,
           "bye_weeks": [
@@ -23002,7 +23002,7 @@
           "season_pts": 113.4,
           "avg_pts": 9.4,
           "proj_avg": 7.6,
-          "pos_rank": 9,
+          "pos_rank": 10,
           "pct_owned": 38.1,
           "pct_started": 12.5,
           "bye_weeks": [
@@ -23554,7 +23554,7 @@
           "season_pts": 254.6,
           "avg_pts": 19.6,
           "proj_avg": 18.6,
-          "pos_rank": 5,
+          "pos_rank": 6,
           "pct_owned": 90.4,
           "pct_started": 66.4,
           "bye_weeks": [
@@ -23715,7 +23715,7 @@
           "season_pts": 213.7,
           "avg_pts": 17.8,
           "proj_avg": 19.0,
-          "pos_rank": 10,
+          "pos_rank": 12,
           "pct_owned": 93.6,
           "pct_started": 46.3,
           "bye_weeks": [
@@ -23863,7 +23863,7 @@
           "season_pts": 169.1,
           "avg_pts": 13.0,
           "proj_avg": 15.1,
-          "pos_rank": 17,
+          "pos_rank": 18,
           "pct_owned": 91.6,
           "pct_started": 72.9,
           "bye_weeks": [
@@ -24022,7 +24022,7 @@
           "season_pts": 127.2,
           "avg_pts": 11.6,
           "proj_avg": 18.0,
-          "pos_rank": 26,
+          "pos_rank": 27,
           "pct_owned": 91.0,
           "pct_started": 29.1,
           "bye_weeks": [
@@ -24605,7 +24605,7 @@
           "season_pts": 117.0,
           "avg_pts": 9.0,
           "proj_avg": 9.3,
-          "pos_rank": 15,
+          "pos_rank": 12,
           "pct_owned": 11.4,
           "pct_started": 10.0,
           "bye_weeks": [
@@ -24795,7 +24795,7 @@
           "season_pts": 71.4,
           "avg_pts": 8.9,
           "proj_avg": 8.7,
-          "pos_rank": 53,
+          "pos_rank": 48,
           "pct_owned": 52.5,
           "pct_started": 33.8,
           "bye_weeks": [
@@ -24928,7 +24928,7 @@
           "season_pts": 254.6,
           "avg_pts": 19.6,
           "proj_avg": 18.6,
-          "pos_rank": 5,
+          "pos_rank": 6,
           "pct_owned": 90.4,
           "pct_started": 66.4,
           "bye_weeks": [
@@ -25087,7 +25087,7 @@
           "season_pts": 113.4,
           "avg_pts": 9.4,
           "proj_avg": 7.6,
-          "pos_rank": 9,
+          "pos_rank": 10,
           "pct_owned": 38.1,
           "pct_started": 12.5,
           "bye_weeks": [
@@ -25228,7 +25228,7 @@
           "season_pts": 131.1,
           "avg_pts": 10.1,
           "proj_avg": 7.4,
-          "pos_rank": 29,
+          "pos_rank": 31,
           "pct_owned": 50.7,
           "pct_started": 15.6,
           "bye_weeks": [
@@ -25488,7 +25488,7 @@
           "season_pts": 108.0,
           "avg_pts": 8.3,
           "proj_avg": 1.4,
-          "pos_rank": 5,
+          "pos_rank": 4,
           "pct_owned": 59.3,
           "pct_started": 44.4,
           "bye_weeks": [
@@ -25582,7 +25582,7 @@
           "season_pts": 67.0,
           "avg_pts": 5.2,
           "proj_avg": 1.1,
-          "pos_rank": 16,
+          "pos_rank": 18,
           "pct_owned": 27.0,
           "pct_started": 16.8,
           "bye_weeks": [
@@ -25676,7 +25676,7 @@
           "season_pts": 75.7,
           "avg_pts": 9.5,
           "proj_avg": 0.0,
-          "pos_rank": 42,
+          "pos_rank": 44,
           "pct_owned": 57.6,
           "pct_started": 10.0,
           "bye_weeks": [
@@ -25804,7 +25804,7 @@
       "points_against": 1538.2,
       "standing": 8,
       "streak": "W1",
-      "playoff_pct": 55.9,
+      "playoff_pct": 44.5,
       "outcomes": [
         "L",
         "W",
@@ -26115,7 +26115,7 @@
           "season_pts": 60.3,
           "avg_pts": 8.6,
           "proj_avg": 16.0,
-          "pos_rank": 40,
+          "pos_rank": 37,
           "pct_owned": 27.4,
           "pct_started": 16.9,
           "bye_weeks": [
@@ -26228,7 +26228,7 @@
           "season_pts": 204.3,
           "avg_pts": 15.7,
           "proj_avg": 14.3,
-          "pos_rank": 10,
+          "pos_rank": 9,
           "pct_owned": 98.1,
           "pct_started": 87.8,
           "bye_weeks": [
@@ -26366,7 +26366,7 @@
           "season_pts": 102.6,
           "avg_pts": 11.4,
           "proj_avg": 11.8,
-          "pos_rank": 34,
+          "pos_rank": 32,
           "pct_owned": 73.7,
           "pct_started": 30.1,
           "bye_weeks": [
@@ -26507,7 +26507,7 @@
           "season_pts": 145.7,
           "avg_pts": 11.2,
           "proj_avg": 11.9,
-          "pos_rank": 26,
+          "pos_rank": 25,
           "pct_owned": 77.3,
           "pct_started": 41.6,
           "bye_weeks": [
@@ -26808,7 +26808,7 @@
           "season_pts": 140.2,
           "avg_pts": 15.6,
           "proj_avg": 16.2,
-          "pos_rank": 23,
+          "pos_rank": 22,
           "pct_owned": 94.1,
           "pct_started": 86.2,
           "bye_weeks": [
@@ -26947,7 +26947,7 @@
           "season_pts": 126.0,
           "avg_pts": 9.7,
           "proj_avg": 10.2,
-          "pos_rank": 7,
+          "pos_rank": 8,
           "pct_owned": 43.1,
           "pct_started": 34.9,
           "bye_weeks": [
@@ -27041,7 +27041,7 @@
           "season_pts": 103.0,
           "avg_pts": 8.6,
           "proj_avg": 9.2,
-          "pos_rank": 13,
+          "pos_rank": 17,
           "pct_owned": 22.7,
           "pct_started": 7.8,
           "bye_weeks": [
@@ -27173,7 +27173,7 @@
           "season_pts": 198.4,
           "avg_pts": 16.5,
           "proj_avg": 19.0,
-          "pos_rank": 10,
+          "pos_rank": 13,
           "pct_owned": 97.2,
           "pct_started": 39.6,
           "bye_weeks": [
@@ -27407,7 +27407,7 @@
           "season_pts": 121.7,
           "avg_pts": 9.4,
           "proj_avg": 8.7,
-          "pos_rank": 40,
+          "pos_rank": 38,
           "pct_owned": 81.1,
           "pct_started": 28.1,
           "bye_weeks": [
@@ -27548,7 +27548,7 @@
           "season_pts": 69.4,
           "avg_pts": 6.3,
           "proj_avg": 3.2,
-          "pos_rank": 73,
+          "pos_rank": 77,
           "pct_owned": 6.8,
           "pct_started": 1.4,
           "bye_weeks": [
@@ -27673,7 +27673,7 @@
           "season_pts": 225.9,
           "avg_pts": 22.6,
           "proj_avg": 22.9,
-          "pos_rank": 8,
+          "pos_rank": 9,
           "pct_owned": 99.9,
           "pct_started": 93.2,
           "bye_weeks": [
@@ -27826,7 +27826,7 @@
           "season_pts": 76.1,
           "avg_pts": 6.9,
           "proj_avg": 8.9,
-          "pos_rank": 30,
+          "pos_rank": 29,
           "pct_owned": 62.7,
           "pct_started": 35.9,
           "bye_weeks": [
@@ -28101,7 +28101,7 @@
           "season_pts": 225.9,
           "avg_pts": 22.6,
           "proj_avg": 22.9,
-          "pos_rank": 8,
+          "pos_rank": 9,
           "pct_owned": 99.9,
           "pct_started": 93.2,
           "bye_weeks": [
@@ -28255,7 +28255,7 @@
           "season_pts": 140.2,
           "avg_pts": 15.6,
           "proj_avg": 16.2,
-          "pos_rank": 23,
+          "pos_rank": 22,
           "pct_owned": 94.1,
           "pct_started": 86.2,
           "bye_weeks": [
@@ -28395,7 +28395,7 @@
           "season_pts": 204.3,
           "avg_pts": 15.7,
           "proj_avg": 14.3,
-          "pos_rank": 10,
+          "pos_rank": 9,
           "pct_owned": 98.1,
           "pct_started": 87.8,
           "bye_weeks": [
@@ -28534,7 +28534,7 @@
           "season_pts": 145.7,
           "avg_pts": 11.2,
           "proj_avg": 11.9,
-          "pos_rank": 26,
+          "pos_rank": 25,
           "pct_owned": 77.3,
           "pct_started": 41.6,
           "bye_weeks": [
@@ -28685,7 +28685,7 @@
           "season_pts": 76.1,
           "avg_pts": 6.9,
           "proj_avg": 8.9,
-          "pos_rank": 30,
+          "pos_rank": 29,
           "pct_owned": 62.7,
           "pct_started": 35.9,
           "bye_weeks": [
@@ -28813,7 +28813,7 @@
           "season_pts": 126.0,
           "avg_pts": 9.7,
           "proj_avg": 10.2,
-          "pos_rank": 7,
+          "pos_rank": 8,
           "pct_owned": 43.1,
           "pct_started": 34.9,
           "bye_weeks": [
@@ -29003,7 +29003,7 @@
           "season_pts": 198.4,
           "avg_pts": 16.5,
           "proj_avg": 19.0,
-          "pos_rank": 10,
+          "pos_rank": 13,
           "pct_owned": 97.2,
           "pct_started": 39.6,
           "bye_weeks": [
@@ -29163,7 +29163,7 @@
           "season_pts": 60.3,
           "avg_pts": 8.6,
           "proj_avg": 16.0,
-          "pos_rank": 40,
+          "pos_rank": 37,
           "pct_owned": 27.4,
           "pct_started": 16.9,
           "bye_weeks": [
@@ -29276,7 +29276,7 @@
           "season_pts": 102.6,
           "avg_pts": 11.4,
           "proj_avg": 11.8,
-          "pos_rank": 34,
+          "pos_rank": 32,
           "pct_owned": 73.7,
           "pct_started": 30.1,
           "bye_weeks": [
@@ -29417,7 +29417,7 @@
           "season_pts": 121.7,
           "avg_pts": 9.4,
           "proj_avg": 8.7,
-          "pos_rank": 40,
+          "pos_rank": 38,
           "pct_owned": 81.1,
           "pct_started": 28.1,
           "bye_weeks": [
@@ -29558,7 +29558,7 @@
           "season_pts": 103.0,
           "avg_pts": 8.6,
           "proj_avg": 9.2,
-          "pos_rank": 13,
+          "pos_rank": 17,
           "pct_owned": 22.7,
           "pct_started": 7.8,
           "bye_weeks": [
@@ -29841,7 +29841,7 @@
           "season_pts": 69.4,
           "avg_pts": 6.3,
           "proj_avg": 3.2,
-          "pos_rank": 73,
+          "pos_rank": 77,
           "pct_owned": 6.8,
           "pct_started": 1.4,
           "bye_weeks": [
@@ -29963,7 +29963,7 @@
       "points_against": 1391.5,
       "standing": 10,
       "streak": "W1",
-      "playoff_pct": 17.8,
+      "playoff_pct": 32.6,
       "outcomes": [
         "L",
         "L",
@@ -30035,7 +30035,7 @@
           "season_pts": 85.0,
           "avg_pts": 6.5,
           "proj_avg": 1.6,
-          "pos_rank": 12,
+          "pos_rank": 9,
           "pct_owned": 66.5,
           "pct_started": 59.8,
           "bye_weeks": [
@@ -30129,7 +30129,7 @@
           "season_pts": 93.2,
           "avg_pts": 9.3,
           "proj_avg": 7.0,
-          "pos_rank": 35,
+          "pos_rank": 37,
           "pct_owned": 30.1,
           "pct_started": 8.3,
           "bye_weeks": [
@@ -30260,7 +30260,7 @@
           "season_pts": 185.7,
           "avg_pts": 14.3,
           "proj_avg": 14.9,
-          "pos_rank": 15,
+          "pos_rank": 14,
           "pct_owned": 98.9,
           "pct_started": 75.6,
           "bye_weeks": [
@@ -30396,9 +30396,9 @@
           "season_pts": 129.0,
           "avg_pts": 10.8,
           "proj_avg": 11.1,
-          "pos_rank": 2,
+          "pos_rank": 5,
           "pct_owned": 94.8,
-          "pct_started": 91.0,
+          "pct_started": 90.9,
           "bye_weeks": [
             7
           ],
@@ -30624,7 +30624,7 @@
           "season_pts": 101.0,
           "avg_pts": 12.6,
           "proj_avg": 9.7,
-          "pos_rank": 38,
+          "pos_rank": 34,
           "pct_owned": 82.2,
           "pct_started": 47.5,
           "bye_weeks": [
@@ -30757,7 +30757,7 @@
           "season_pts": 67.5,
           "avg_pts": 9.6,
           "proj_avg": 8.3,
-          "pos_rank": 76,
+          "pos_rank": 78,
           "pct_owned": 25.1,
           "pct_started": 2.1,
           "bye_weeks": [
@@ -30868,7 +30868,7 @@
           "season_pts": 33.8,
           "avg_pts": 3.8,
           "proj_avg": 8.7,
-          "pos_rank": 113,
+          "pos_rank": 114,
           "pct_owned": 0.5,
           "pct_started": 0.0,
           "bye_weeks": [
@@ -30973,7 +30973,7 @@
           "season_pts": 284.7,
           "avg_pts": 21.9,
           "proj_avg": 21.2,
-          "pos_rank": 2,
+          "pos_rank": 3,
           "pct_owned": 99.9,
           "pct_started": 98.3,
           "bye_weeks": [
@@ -31145,7 +31145,7 @@
           "season_pts": 132.5,
           "avg_pts": 13.2,
           "proj_avg": 15.2,
-          "pos_rank": 27,
+          "pos_rank": 25,
           "pct_owned": 28.7,
           "pct_started": 10.1,
           "bye_weeks": [
@@ -31277,14 +31277,14 @@
           "week_projected": 12.09,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 15.6,
-          "played": 0,
+          "week_pts": 20.0,
+          "played": 100,
           "opp_rank": 18,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 128.6,
-          "avg_pts": 11.7,
+          "season_pts": 133.0,
+          "avg_pts": 12.1,
           "proj_avg": 12.4,
-          "pos_rank": 37,
+          "pos_rank": 30,
           "pct_owned": 93.2,
           "pct_started": 62.3,
           "bye_weeks": [
@@ -31394,11 +31394,11 @@
             },
             {
               "w": 14,
-              "pts": 15.6,
+              "pts": 20.0,
               "played": true,
-              "tgt": 6.0,
-              "rec": 5.0,
-              "rey": 74.0,
+              "tgt": 8.0,
+              "rec": 7.0,
+              "rey": 98.0,
               "retd": 1.0,
               "car": 1.0,
               "ruy": -8.0
@@ -31425,7 +31425,7 @@
           "season_pts": 49.1,
           "avg_pts": 3.8,
           "proj_avg": 6.3,
-          "pos_rank": 93,
+          "pos_rank": 98,
           "pct_owned": 1.1,
           "pct_started": 0.2,
           "bye_weeks": [
@@ -31700,7 +31700,7 @@
           "season_pts": 216.0,
           "avg_pts": 16.6,
           "proj_avg": 15.3,
-          "pos_rank": 9,
+          "pos_rank": 7,
           "pct_owned": 98.9,
           "pct_started": 86.0,
           "bye_weeks": [
@@ -31981,7 +31981,7 @@
           "season_pts": 70.0,
           "avg_pts": 7.8,
           "proj_avg": 9.1,
-          "pos_rank": 71,
+          "pos_rank": 76,
           "pct_owned": 65.3,
           "pct_started": 14.6,
           "bye_weeks": [
@@ -32108,7 +32108,7 @@
           "season_pts": 132.5,
           "avg_pts": 13.2,
           "proj_avg": 15.2,
-          "pos_rank": 27,
+          "pos_rank": 25,
           "pct_owned": 28.7,
           "pct_started": 10.1,
           "bye_weeks": [
@@ -32248,7 +32248,7 @@
           "season_pts": 284.7,
           "avg_pts": 21.9,
           "proj_avg": 21.2,
-          "pos_rank": 2,
+          "pos_rank": 3,
           "pct_owned": 99.9,
           "pct_started": 98.3,
           "bye_weeks": [
@@ -32421,7 +32421,7 @@
           "season_pts": 101.0,
           "avg_pts": 12.6,
           "proj_avg": 9.7,
-          "pos_rank": 38,
+          "pos_rank": 34,
           "pct_owned": 82.2,
           "pct_started": 47.5,
           "bye_weeks": [
@@ -32555,7 +32555,7 @@
           "season_pts": 216.0,
           "avg_pts": 16.6,
           "proj_avg": 15.3,
-          "pos_rank": 9,
+          "pos_rank": 7,
           "pct_owned": 98.9,
           "pct_started": 86.0,
           "bye_weeks": [
@@ -32692,7 +32692,7 @@
           "season_pts": 185.7,
           "avg_pts": 14.3,
           "proj_avg": 14.9,
-          "pos_rank": 15,
+          "pos_rank": 14,
           "pct_owned": 98.9,
           "pct_started": 75.6,
           "bye_weeks": [
@@ -32970,9 +32970,9 @@
           "season_pts": 129.0,
           "avg_pts": 10.8,
           "proj_avg": 11.1,
-          "pos_rank": 2,
+          "pos_rank": 5,
           "pct_owned": 94.8,
-          "pct_started": 91.0,
+          "pct_started": 90.9,
           "bye_weeks": [
             7
           ],
@@ -33060,7 +33060,7 @@
           "season_pts": 85.0,
           "avg_pts": 6.5,
           "proj_avg": 1.6,
-          "pos_rank": 12,
+          "pos_rank": 9,
           "pct_owned": 66.5,
           "pct_started": 59.8,
           "bye_weeks": [
@@ -33148,14 +33148,14 @@
           "week_projected": 12.09,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 15.6,
-          "played": 0,
+          "week_pts": 20.0,
+          "played": 100,
           "opp_rank": 18,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 128.6,
-          "avg_pts": 11.7,
+          "season_pts": 133.0,
+          "avg_pts": 12.1,
           "proj_avg": 12.4,
-          "pos_rank": 37,
+          "pos_rank": 30,
           "pct_owned": 93.2,
           "pct_started": 62.3,
           "bye_weeks": [
@@ -33265,11 +33265,11 @@
             },
             {
               "w": 14,
-              "pts": 15.6,
+              "pts": 20.0,
               "played": true,
-              "tgt": 6.0,
-              "rec": 5.0,
-              "rey": 74.0,
+              "tgt": 8.0,
+              "rec": 7.0,
+              "rey": 98.0,
               "retd": 1.0,
               "car": 1.0,
               "ruy": -8.0
@@ -33583,7 +33583,7 @@
           "season_pts": 70.0,
           "avg_pts": 7.8,
           "proj_avg": 9.1,
-          "pos_rank": 71,
+          "pos_rank": 76,
           "pct_owned": 65.3,
           "pct_started": 14.6,
           "bye_weeks": [
@@ -33708,7 +33708,7 @@
           "season_pts": 67.5,
           "avg_pts": 9.6,
           "proj_avg": 8.3,
-          "pos_rank": 76,
+          "pos_rank": 78,
           "pct_owned": 25.1,
           "pct_started": 2.1,
           "bye_weeks": [
@@ -33819,7 +33819,7 @@
           "season_pts": 93.2,
           "avg_pts": 9.3,
           "proj_avg": 7.0,
-          "pos_rank": 35,
+          "pos_rank": 37,
           "pct_owned": 30.1,
           "pct_started": 8.3,
           "bye_weeks": [
@@ -33950,7 +33950,7 @@
           "season_pts": 49.1,
           "avg_pts": 3.8,
           "proj_avg": 6.3,
-          "pos_rank": 93,
+          "pos_rank": 98,
           "pct_owned": 1.1,
           "pct_started": 0.2,
           "bye_weeks": [
@@ -34154,7 +34154,7 @@
           "season_pts": 80.0,
           "avg_pts": 6.2,
           "proj_avg": 1.8,
-          "pos_rank": 10,
+          "pos_rank": 12,
           "pct_owned": 64.5,
           "pct_started": 26.9,
           "bye_weeks": [
@@ -34248,9 +34248,9 @@
           "season_pts": 85.0,
           "avg_pts": 7.1,
           "proj_avg": 0.0,
-          "pos_rank": 36,
-          "pct_owned": 43.6,
-          "pct_started": 7.9,
+          "pos_rank": 40,
+          "pct_owned": 43.5,
+          "pct_started": 7.7,
           "bye_weeks": [
             7
           ],
@@ -34383,7 +34383,7 @@
           "season_pts": 109.3,
           "avg_pts": 9.9,
           "proj_avg": 9.8,
-          "pos_rank": 43,
+          "pos_rank": 46,
           "pct_owned": 93.4,
           "pct_started": 52.5,
           "bye_weeks": [
@@ -34791,7 +34791,7 @@
           "season_pts": 95.9,
           "avg_pts": 7.4,
           "proj_avg": 9.1,
-          "pos_rank": 49,
+          "pos_rank": 53,
           "pct_owned": 41.0,
           "pct_started": 10.8,
           "bye_weeks": [
@@ -34924,9 +34924,9 @@
           "season_pts": 70.7,
           "avg_pts": 5.9,
           "proj_avg": 6.0,
-          "pos_rank": 70,
-          "pct_owned": 28.8,
-          "pct_started": 7.0,
+          "pos_rank": 74,
+          "pct_owned": 28.9,
+          "pct_started": 7.1,
           "bye_weeks": [
             7
           ],
@@ -35044,7 +35044,7 @@
           "season_pts": 236.6,
           "avg_pts": 18.2,
           "proj_avg": 18.8,
-          "pos_rank": 8,
+          "pos_rank": 9,
           "pct_owned": 94.6,
           "pct_started": 57.4,
           "bye_weeks": [
@@ -35197,7 +35197,7 @@
           "season_pts": 87.7,
           "avg_pts": 6.8,
           "proj_avg": 8.4,
-          "pos_rank": 39,
+          "pos_rank": 38,
           "pct_owned": 28.4,
           "pct_started": 7.6,
           "bye_weeks": [
@@ -35346,7 +35346,7 @@
           "season_pts": 117.0,
           "avg_pts": 9.8,
           "proj_avg": 11.5,
-          "pos_rank": 36,
+          "pos_rank": 40,
           "pct_owned": 84.1,
           "pct_started": 30.2,
           "bye_weeks": [
@@ -35476,7 +35476,7 @@
           "season_pts": 196.9,
           "avg_pts": 16.4,
           "proj_avg": 20.2,
-          "pos_rank": 7,
+          "pos_rank": 10,
           "pct_owned": 99.8,
           "pct_started": 97.7,
           "bye_weeks": [
@@ -35614,7 +35614,7 @@
           "season_pts": 79.8,
           "avg_pts": 7.2,
           "proj_avg": 0.0,
-          "pos_rank": 40,
+          "pos_rank": 42,
           "pct_owned": 40.7,
           "pct_started": 3.5,
           "bye_weeks": [
@@ -35757,7 +35757,7 @@
           "season_pts": 232.3,
           "avg_pts": 17.9,
           "proj_avg": 23.0,
-          "pos_rank": 5,
+          "pos_rank": 7,
           "pct_owned": 98.8,
           "pct_started": 20.7,
           "bye_weeks": [
@@ -35925,7 +35925,7 @@
           "season_pts": 132.8,
           "avg_pts": 10.2,
           "proj_avg": 8.2,
-          "pos_rank": 22,
+          "pos_rank": 25,
           "pct_owned": 65.8,
           "pct_started": 5.5,
           "bye_weeks": [
@@ -36083,7 +36083,7 @@
           "season_pts": 103.0,
           "avg_pts": 7.9,
           "proj_avg": 8.5,
-          "pos_rank": 20,
+          "pos_rank": 23,
           "pct_owned": 60.4,
           "pct_started": 53.0,
           "bye_weeks": [
@@ -36177,9 +36177,9 @@
           "season_pts": 156.1,
           "avg_pts": 15.6,
           "proj_avg": 21.4,
-          "pos_rank": 16,
+          "pos_rank": 22,
           "pct_owned": 95.6,
-          "pct_started": 13.8,
+          "pct_started": 13.6,
           "bye_weeks": [
             7
           ],
@@ -36307,7 +36307,7 @@
           "season_pts": 236.6,
           "avg_pts": 18.2,
           "proj_avg": 18.8,
-          "pos_rank": 8,
+          "pos_rank": 9,
           "pct_owned": 94.6,
           "pct_started": 57.4,
           "bye_weeks": [
@@ -36461,7 +36461,7 @@
           "season_pts": 232.3,
           "avg_pts": 17.9,
           "proj_avg": 23.0,
-          "pos_rank": 5,
+          "pos_rank": 7,
           "pct_owned": 98.8,
           "pct_started": 20.7,
           "bye_weeks": [
@@ -36775,7 +36775,7 @@
           "season_pts": 196.9,
           "avg_pts": 16.4,
           "proj_avg": 20.2,
-          "pos_rank": 7,
+          "pos_rank": 10,
           "pct_owned": 99.8,
           "pct_started": 97.7,
           "bye_weeks": [
@@ -36914,9 +36914,9 @@
           "season_pts": 156.1,
           "avg_pts": 15.6,
           "proj_avg": 21.4,
-          "pos_rank": 16,
+          "pos_rank": 22,
           "pct_owned": 95.6,
-          "pct_started": 13.8,
+          "pct_started": 13.6,
           "bye_weeks": [
             7
           ],
@@ -37182,7 +37182,7 @@
           "season_pts": 103.0,
           "avg_pts": 7.9,
           "proj_avg": 8.5,
-          "pos_rank": 20,
+          "pos_rank": 23,
           "pct_owned": 60.4,
           "pct_started": 53.0,
           "bye_weeks": [
@@ -37277,7 +37277,7 @@
           "season_pts": 80.0,
           "avg_pts": 6.2,
           "proj_avg": 1.8,
-          "pos_rank": 10,
+          "pos_rank": 12,
           "pct_owned": 64.5,
           "pct_started": 26.9,
           "bye_weeks": [
@@ -37372,7 +37372,7 @@
           "season_pts": 117.0,
           "avg_pts": 9.8,
           "proj_avg": 11.5,
-          "pos_rank": 36,
+          "pos_rank": 40,
           "pct_owned": 84.1,
           "pct_started": 30.2,
           "bye_weeks": [
@@ -37505,7 +37505,7 @@
           "season_pts": 109.3,
           "avg_pts": 9.9,
           "proj_avg": 9.8,
-          "pos_rank": 43,
+          "pos_rank": 46,
           "pct_owned": 93.4,
           "pct_started": 52.5,
           "bye_weeks": [
@@ -37631,7 +37631,7 @@
           "season_pts": 95.9,
           "avg_pts": 7.4,
           "proj_avg": 9.1,
-          "pos_rank": 49,
+          "pos_rank": 53,
           "pct_owned": 41.0,
           "pct_started": 10.8,
           "bye_weeks": [
@@ -37764,7 +37764,7 @@
           "season_pts": 87.7,
           "avg_pts": 6.8,
           "proj_avg": 8.4,
-          "pos_rank": 39,
+          "pos_rank": 38,
           "pct_owned": 28.4,
           "pct_started": 7.6,
           "bye_weeks": [
@@ -37913,7 +37913,7 @@
           "season_pts": 132.8,
           "avg_pts": 10.2,
           "proj_avg": 8.2,
-          "pos_rank": 22,
+          "pos_rank": 25,
           "pct_owned": 65.8,
           "pct_started": 5.5,
           "bye_weeks": [
@@ -38071,9 +38071,9 @@
           "season_pts": 85.0,
           "avg_pts": 7.1,
           "proj_avg": 0.0,
-          "pos_rank": 36,
-          "pct_owned": 43.6,
-          "pct_started": 7.9,
+          "pos_rank": 40,
+          "pct_owned": 43.5,
+          "pct_started": 7.7,
           "bye_weeks": [
             7
           ],
@@ -38206,7 +38206,7 @@
           "season_pts": 79.8,
           "avg_pts": 7.2,
           "proj_avg": 0.0,
-          "pos_rank": 40,
+          "pos_rank": 42,
           "pct_owned": 40.7,
           "pct_started": 3.5,
           "bye_weeks": [
@@ -38418,9 +38418,9 @@
           "season_pts": 78.0,
           "avg_pts": 6.5,
           "proj_avg": 1.7,
-          "pos_rank": 11,
+          "pos_rank": 13,
           "pct_owned": 71.6,
-          "pct_started": 56.7,
+          "pct_started": 56.6,
           "bye_weeks": [
             7
           ],
@@ -38507,7 +38507,7 @@
           "season_pts": 65.0,
           "avg_pts": 5.0,
           "proj_avg": 1.2,
-          "pos_rank": 21,
+          "pos_rank": 20,
           "pct_owned": 38.4,
           "pct_started": 25.4,
           "bye_weeks": [
@@ -38601,7 +38601,7 @@
           "season_pts": 100.1,
           "avg_pts": 12.5,
           "proj_avg": 11.4,
-          "pos_rank": 36,
+          "pos_rank": 35,
           "pct_owned": 68.4,
           "pct_started": 26.3,
           "bye_weeks": [
@@ -38736,7 +38736,7 @@
           "season_pts": 111.3,
           "avg_pts": 12.4,
           "proj_avg": 11.1,
-          "pos_rank": 52,
+          "pos_rank": 45,
           "pct_owned": 42.8,
           "pct_started": 15.8,
           "bye_weeks": [
@@ -38861,7 +38861,7 @@
           "season_pts": 94.7,
           "avg_pts": 8.6,
           "proj_avg": 9.4,
-          "pos_rank": 18,
+          "pos_rank": 22,
           "pct_owned": 84.9,
           "pct_started": 18.2,
           "bye_weeks": [
@@ -39141,7 +39141,7 @@
           "season_pts": 213.9,
           "avg_pts": 16.5,
           "proj_avg": 17.6,
-          "pos_rank": 12,
+          "pos_rank": 11,
           "pct_owned": 53.5,
           "pct_started": 36.6,
           "bye_weeks": [
@@ -39438,7 +39438,7 @@
           "season_pts": 245.1,
           "avg_pts": 18.9,
           "proj_avg": 16.8,
-          "pos_rank": 9,
+          "pos_rank": 7,
           "pct_owned": 94.3,
           "pct_started": 76.0,
           "bye_weeks": [
@@ -39596,7 +39596,7 @@
           "season_pts": 82.0,
           "avg_pts": 6.3,
           "proj_avg": 5.1,
-          "pos_rank": 25,
+          "pos_rank": 26,
           "pct_owned": 5.8,
           "pct_started": 3.9,
           "bye_weeks": [
@@ -39849,7 +39849,7 @@
           "season_pts": 202.1,
           "avg_pts": 15.6,
           "proj_avg": 18.8,
-          "pos_rank": 15,
+          "pos_rank": 11,
           "pct_owned": 94.8,
           "pct_started": 79.3,
           "bye_weeks": [
@@ -40008,7 +40008,7 @@
           "season_pts": 257.0,
           "avg_pts": 19.8,
           "proj_avg": 18.3,
-          "pos_rank": 4,
+          "pos_rank": 3,
           "pct_owned": 99.9,
           "pct_started": 98.5,
           "bye_weeks": [
@@ -40151,7 +40151,7 @@
           "season_pts": 88.2,
           "avg_pts": 6.8,
           "proj_avg": 8.6,
-          "pos_rank": 31,
+          "pos_rank": 24,
           "pct_owned": 27.9,
           "pct_started": 20.3,
           "bye_weeks": [
@@ -40273,14 +40273,14 @@
           "week_projected": 17.5,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 23.3,
-          "played": 0,
+          "week_pts": 26.7,
+          "played": 100,
           "opp_rank": 29,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 244.4,
-          "avg_pts": 18.8,
+          "season_pts": 247.8,
+          "avg_pts": 19.1,
           "proj_avg": 17.3,
-          "pos_rank": 7,
+          "pos_rank": 5,
           "pct_owned": 99.9,
           "pct_started": 97.6,
           "bye_weeks": [
@@ -40414,14 +40414,14 @@
             },
             {
               "w": 14,
-              "pts": 23.3,
+              "pts": 26.7,
               "played": true,
-              "tgt": 1.0,
-              "rec": 1.0,
-              "rey": 13.0,
+              "tgt": 3.0,
+              "rec": 3.0,
+              "rey": 21.0,
               "retd": 1.0,
-              "car": 12.0,
-              "ruy": 90.0,
+              "car": 14.0,
+              "ruy": 96.0,
               "rutd": 1.0
             }
           ],
@@ -40446,8 +40446,8 @@
           "season_pts": 95.9,
           "avg_pts": 8.7,
           "proj_avg": 7.9,
-          "pos_rank": 17,
-          "pct_owned": 46.1,
+          "pos_rank": 21,
+          "pct_owned": 46.2,
           "pct_started": 15.6,
           "bye_weeks": [
             7
@@ -40570,7 +40570,7 @@
           "season_pts": 196.1,
           "avg_pts": 16.3,
           "proj_avg": 14.3,
-          "pos_rank": 13,
+          "pos_rank": 11,
           "pct_owned": 98.4,
           "pct_started": 76.8,
           "bye_weeks": [
@@ -40718,7 +40718,7 @@
           "season_pts": 213.9,
           "avg_pts": 16.5,
           "proj_avg": 17.6,
-          "pos_rank": 12,
+          "pos_rank": 11,
           "pct_owned": 53.5,
           "pct_started": 36.6,
           "bye_weeks": [
@@ -40879,7 +40879,7 @@
           "season_pts": 202.1,
           "avg_pts": 15.6,
           "proj_avg": 18.8,
-          "pos_rank": 15,
+          "pos_rank": 11,
           "pct_owned": 94.8,
           "pct_started": 79.3,
           "bye_weeks": [
@@ -41032,14 +41032,14 @@
           "week_projected": 17.5,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 23.3,
-          "played": 0,
+          "week_pts": 26.7,
+          "played": 100,
           "opp_rank": 29,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 244.4,
-          "avg_pts": 18.8,
+          "season_pts": 247.8,
+          "avg_pts": 19.1,
           "proj_avg": 17.3,
-          "pos_rank": 7,
+          "pos_rank": 5,
           "pct_owned": 99.9,
           "pct_started": 97.6,
           "bye_weeks": [
@@ -41173,14 +41173,14 @@
             },
             {
               "w": 14,
-              "pts": 23.3,
+              "pts": 26.7,
               "played": true,
-              "tgt": 1.0,
-              "rec": 1.0,
-              "rey": 13.0,
+              "tgt": 3.0,
+              "rec": 3.0,
+              "rey": 21.0,
               "retd": 1.0,
-              "car": 12.0,
-              "ruy": 90.0,
+              "car": 14.0,
+              "ruy": 96.0,
               "rutd": 1.0
             }
           ],
@@ -41206,7 +41206,7 @@
           "season_pts": 257.0,
           "avg_pts": 19.8,
           "proj_avg": 18.3,
-          "pos_rank": 4,
+          "pos_rank": 3,
           "pct_owned": 99.9,
           "pct_started": 98.5,
           "bye_weeks": [
@@ -41350,7 +41350,7 @@
           "season_pts": 196.1,
           "avg_pts": 16.3,
           "proj_avg": 14.3,
-          "pos_rank": 13,
+          "pos_rank": 11,
           "pct_owned": 98.4,
           "pct_started": 76.8,
           "bye_weeks": [
@@ -41497,7 +41497,7 @@
           "season_pts": 88.2,
           "avg_pts": 6.8,
           "proj_avg": 8.6,
-          "pos_rank": 31,
+          "pos_rank": 24,
           "pct_owned": 27.9,
           "pct_started": 20.3,
           "bye_weeks": [
@@ -41627,7 +41627,7 @@
           "season_pts": 82.0,
           "avg_pts": 6.3,
           "proj_avg": 5.1,
-          "pos_rank": 25,
+          "pos_rank": 26,
           "pct_owned": 5.8,
           "pct_started": 3.9,
           "bye_weeks": [
@@ -41722,9 +41722,9 @@
           "season_pts": 78.0,
           "avg_pts": 6.5,
           "proj_avg": 1.7,
-          "pos_rank": 11,
+          "pos_rank": 13,
           "pct_owned": 71.6,
-          "pct_started": 56.7,
+          "pct_started": 56.6,
           "bye_weeks": [
             7
           ],
@@ -41967,7 +41967,7 @@
           "season_pts": 245.1,
           "avg_pts": 18.9,
           "proj_avg": 16.8,
-          "pos_rank": 9,
+          "pos_rank": 7,
           "pct_owned": 94.3,
           "pct_started": 76.0,
           "bye_weeks": [
@@ -42125,7 +42125,7 @@
           "season_pts": 100.1,
           "avg_pts": 12.5,
           "proj_avg": 11.4,
-          "pos_rank": 36,
+          "pos_rank": 35,
           "pct_owned": 68.4,
           "pct_started": 26.3,
           "bye_weeks": [
@@ -42260,7 +42260,7 @@
           "season_pts": 111.3,
           "avg_pts": 12.4,
           "proj_avg": 11.1,
-          "pos_rank": 52,
+          "pos_rank": 45,
           "pct_owned": 42.8,
           "pct_started": 15.8,
           "bye_weeks": [
@@ -42544,8 +42544,8 @@
           "season_pts": 95.9,
           "avg_pts": 8.7,
           "proj_avg": 7.9,
-          "pos_rank": 17,
-          "pct_owned": 46.1,
+          "pos_rank": 21,
+          "pct_owned": 46.2,
           "pct_started": 15.6,
           "bye_weeks": [
             7
@@ -42805,7 +42805,7 @@
           "season_pts": 94.7,
           "avg_pts": 8.6,
           "proj_avg": 9.4,
-          "pos_rank": 18,
+          "pos_rank": 22,
           "pct_owned": 84.9,
           "pct_started": 18.2,
           "bye_weeks": [
@@ -42933,7 +42933,7 @@
           "season_pts": 65.0,
           "avg_pts": 5.0,
           "proj_avg": 1.2,
-          "pos_rank": 21,
+          "pos_rank": 20,
           "pct_owned": 38.4,
           "pct_started": 25.4,
           "bye_weeks": [
@@ -43024,7 +43024,7 @@
       "points_against": 1469.2,
       "standing": 6,
       "streak": "W2",
-      "playoff_pct": 63.0,
+      "playoff_pct": 67.5,
       "outcomes": [
         "W",
         "W",
@@ -43096,7 +43096,7 @@
           "season_pts": 89.0,
           "avg_pts": 6.8,
           "proj_avg": 1.8,
-          "pos_rank": 7,
+          "pos_rank": 8,
           "pct_owned": 88.8,
           "pct_started": 71.5,
           "bye_weeks": [
@@ -43190,7 +43190,7 @@
           "season_pts": 141.3,
           "avg_pts": 10.9,
           "proj_avg": 8.0,
-          "pos_rank": 33,
+          "pos_rank": 27,
           "pct_owned": 38.1,
           "pct_started": 6.3,
           "bye_weeks": [
@@ -43327,7 +43327,7 @@
           "season_pts": 115.0,
           "avg_pts": 8.8,
           "proj_avg": 9.7,
-          "pos_rank": 8,
+          "pos_rank": 13,
           "pct_owned": 84.6,
           "pct_started": 34.2,
           "bye_weeks": [
@@ -43421,7 +43421,7 @@
           "season_pts": 136.7,
           "avg_pts": 10.5,
           "proj_avg": 10.0,
-          "pos_rank": 24,
+          "pos_rank": 23,
           "pct_owned": 59.1,
           "pct_started": 13.2,
           "bye_weeks": [
@@ -43580,7 +43580,7 @@
           "season_pts": 91.9,
           "avg_pts": 7.1,
           "proj_avg": 7.9,
-          "pos_rank": 21,
+          "pos_rank": 23,
           "pct_owned": 63.1,
           "pct_started": 45.0,
           "bye_weeks": [
@@ -43725,9 +43725,9 @@
           "season_pts": 164.2,
           "avg_pts": 12.6,
           "proj_avg": 12.5,
-          "pos_rank": 18,
+          "pos_rank": 20,
           "pct_owned": 91.6,
-          "pct_started": 65.8,
+          "pct_started": 65.7,
           "bye_weeks": [
             10
           ],
@@ -43861,7 +43861,7 @@
           "season_pts": 142.2,
           "avg_pts": 11.8,
           "proj_avg": 12.4,
-          "pos_rank": 29,
+          "pos_rank": 26,
           "pct_owned": 81.6,
           "pct_started": 34.9,
           "bye_weeks": [
@@ -43996,7 +43996,7 @@
           "season_pts": 134.0,
           "avg_pts": 10.3,
           "proj_avg": 10.8,
-          "pos_rank": 3,
+          "pos_rank": 4,
           "pct_owned": 66.7,
           "pct_started": 55.1,
           "bye_weeks": [
@@ -44090,7 +44090,7 @@
           "season_pts": 203.9,
           "avg_pts": 15.7,
           "proj_avg": 16.2,
-          "pos_rank": 11,
+          "pos_rank": 10,
           "pct_owned": 98.7,
           "pct_started": 83.3,
           "bye_weeks": [
@@ -44255,7 +44255,7 @@
           "season_pts": 102.0,
           "avg_pts": 17.0,
           "proj_avg": 12.0,
-          "pos_rank": 44,
+          "pos_rank": 49,
           "pct_owned": 89.2,
           "pct_started": 8.1,
           "bye_weeks": [
@@ -44369,7 +44369,7 @@
           "season_pts": 28.4,
           "avg_pts": 2.4,
           "proj_avg": 0.5,
-          "pos_rank": 75,
+          "pos_rank": 77,
           "pct_owned": 9.8,
           "pct_started": 2.9,
           "bye_weeks": [
@@ -44477,14 +44477,14 @@
           "week_projected": 19.26,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 19.0,
-          "played": 0,
+          "week_pts": 35.1,
+          "played": 100,
           "opp_rank": 6,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 279.4,
-          "avg_pts": 21.5,
+          "season_pts": 295.5,
+          "avg_pts": 22.7,
           "proj_avg": 19.8,
-          "pos_rank": 3,
+          "pos_rank": 2,
           "pct_owned": 99.9,
           "pct_started": 89.6,
           "bye_weeks": [
@@ -44619,13 +44619,14 @@
             },
             {
               "w": 14,
-              "pts": 19.0,
+              "pts": 35.1,
               "played": true,
-              "car": 3.0,
-              "ruy": 12.0,
-              "att": 26.0,
-              "pay": 194.0,
-              "patd": 3.0
+              "car": 10.0,
+              "ruy": 49.0,
+              "rutd": 1.0,
+              "att": 34.0,
+              "pay": 256.0,
+              "patd": 4.0
             }
           ],
           "current_slot": "QB"
@@ -44783,7 +44784,7 @@
           "season_pts": 64.1,
           "avg_pts": 7.1,
           "proj_avg": 11.1,
-          "pos_rank": 45,
+          "pos_rank": 49,
           "pct_owned": 57.4,
           "pct_started": 9.6,
           "bye_weeks": [
@@ -45047,7 +45048,7 @@
           "season_pts": 186.8,
           "avg_pts": 14.4,
           "proj_avg": 11.3,
-          "pos_rank": 13,
+          "pos_rank": 14,
           "pct_owned": 96.5,
           "pct_started": 51.3,
           "bye_weeks": [
@@ -45210,7 +45211,7 @@
           "season_pts": 53.9,
           "avg_pts": 4.5,
           "proj_avg": 2.7,
-          "pos_rank": 55,
+          "pos_rank": 56,
           "pct_owned": 13.2,
           "pct_started": 5.5,
           "bye_weeks": [
@@ -45347,14 +45348,14 @@
           "week_projected": 19.26,
           "opponent": "GB",
           "on_bye": false,
-          "week_pts": 19.0,
-          "played": 0,
+          "week_pts": 35.1,
+          "played": 100,
           "opp_rank": 6,
           "kickoff": "2026-12-14T01:20",
-          "season_pts": 279.4,
-          "avg_pts": 21.5,
+          "season_pts": 295.5,
+          "avg_pts": 22.7,
           "proj_avg": 19.8,
-          "pos_rank": 3,
+          "pos_rank": 2,
           "pct_owned": 99.9,
           "pct_started": 89.6,
           "bye_weeks": [
@@ -45489,13 +45490,14 @@
             },
             {
               "w": 14,
-              "pts": 19.0,
+              "pts": 35.1,
               "played": true,
-              "car": 3.0,
-              "ruy": 12.0,
-              "att": 26.0,
-              "pay": 194.0,
-              "patd": 3.0
+              "car": 10.0,
+              "ruy": 49.0,
+              "rutd": 1.0,
+              "att": 34.0,
+              "pay": 256.0,
+              "patd": 4.0
             }
           ],
           "current_slot": "QB",
@@ -45520,7 +45522,7 @@
           "season_pts": 203.9,
           "avg_pts": 15.7,
           "proj_avg": 16.2,
-          "pos_rank": 11,
+          "pos_rank": 10,
           "pct_owned": 98.7,
           "pct_started": 83.3,
           "bye_weeks": [
@@ -45686,7 +45688,7 @@
           "season_pts": 186.8,
           "avg_pts": 14.4,
           "proj_avg": 11.3,
-          "pos_rank": 13,
+          "pos_rank": 14,
           "pct_owned": 96.5,
           "pct_started": 51.3,
           "bye_weeks": [
@@ -45850,9 +45852,9 @@
           "season_pts": 164.2,
           "avg_pts": 12.6,
           "proj_avg": 12.5,
-          "pos_rank": 18,
+          "pos_rank": 20,
           "pct_owned": 91.6,
-          "pct_started": 65.8,
+          "pct_started": 65.7,
           "bye_weeks": [
             10
           ],
@@ -46256,7 +46258,7 @@
           "season_pts": 134.0,
           "avg_pts": 10.3,
           "proj_avg": 10.8,
-          "pos_rank": 3,
+          "pos_rank": 4,
           "pct_owned": 66.7,
           "pct_started": 55.1,
           "bye_weeks": [
@@ -46351,7 +46353,7 @@
           "season_pts": 89.0,
           "avg_pts": 6.8,
           "proj_avg": 1.8,
-          "pos_rank": 7,
+          "pos_rank": 8,
           "pct_owned": 88.8,
           "pct_started": 71.5,
           "bye_weeks": [
@@ -46446,7 +46448,7 @@
           "season_pts": 142.2,
           "avg_pts": 11.8,
           "proj_avg": 12.4,
-          "pos_rank": 29,
+          "pos_rank": 26,
           "pct_owned": 81.6,
           "pct_started": 34.9,
           "bye_weeks": [
@@ -46584,7 +46586,7 @@
           "season_pts": 136.7,
           "avg_pts": 10.5,
           "proj_avg": 10.0,
-          "pos_rank": 24,
+          "pos_rank": 23,
           "pct_owned": 59.1,
           "pct_started": 13.2,
           "bye_weeks": [
@@ -46743,7 +46745,7 @@
           "season_pts": 115.0,
           "avg_pts": 8.8,
           "proj_avg": 9.7,
-          "pos_rank": 8,
+          "pos_rank": 13,
           "pct_owned": 84.6,
           "pct_started": 34.2,
           "bye_weeks": [
@@ -46837,7 +46839,7 @@
           "season_pts": 102.0,
           "avg_pts": 17.0,
           "proj_avg": 12.0,
-          "pos_rank": 44,
+          "pos_rank": 49,
           "pct_owned": 89.2,
           "pct_started": 8.1,
           "bye_weeks": [
@@ -46951,7 +46953,7 @@
           "season_pts": 64.1,
           "avg_pts": 7.1,
           "proj_avg": 11.1,
-          "pos_rank": 45,
+          "pos_rank": 49,
           "pct_owned": 57.4,
           "pct_started": 9.6,
           "bye_weeks": [
@@ -47082,7 +47084,7 @@
           "season_pts": 141.3,
           "avg_pts": 10.9,
           "proj_avg": 8.0,
-          "pos_rank": 33,
+          "pos_rank": 27,
           "pct_owned": 38.1,
           "pct_started": 6.3,
           "bye_weeks": [
@@ -47219,7 +47221,7 @@
           "season_pts": 91.9,
           "avg_pts": 7.1,
           "proj_avg": 7.9,
-          "pos_rank": 21,
+          "pos_rank": 23,
           "pct_owned": 63.1,
           "pct_started": 45.0,
           "bye_weeks": [
@@ -47364,7 +47366,7 @@
           "season_pts": 53.9,
           "avg_pts": 4.5,
           "proj_avg": 2.7,
-          "pos_rank": 55,
+          "pos_rank": 56,
           "pct_owned": 13.2,
           "pct_started": 5.5,
           "bye_weeks": [
@@ -47506,7 +47508,7 @@
           "season_pts": 28.4,
           "avg_pts": 2.4,
           "proj_avg": 0.5,
-          "pos_rank": 75,
+          "pos_rank": 77,
           "pct_owned": 9.8,
           "pct_started": 2.9,
           "bye_weeks": [
@@ -47618,7 +47620,7 @@
       "points_against": 1349.0,
       "standing": 7,
       "streak": "L2",
-      "playoff_pct": 44.4,
+      "playoff_pct": 35.1,
       "outcomes": [
         "W",
         "W",
@@ -47690,7 +47692,7 @@
           "season_pts": 71.0,
           "avg_pts": 5.5,
           "proj_avg": 1.5,
-          "pos_rank": 16,
+          "pos_rank": 15,
           "pct_owned": 44.8,
           "pct_started": 33.7,
           "bye_weeks": [
@@ -47784,7 +47786,7 @@
           "season_pts": 54.0,
           "avg_pts": 4.2,
           "proj_avg": 0.8,
-          "pos_rank": 21,
+          "pos_rank": 22,
           "pct_owned": 21.9,
           "pct_started": 20.1,
           "bye_weeks": [
@@ -47878,7 +47880,7 @@
           "season_pts": 118.0,
           "avg_pts": 9.1,
           "proj_avg": 9.1,
-          "pos_rank": 13,
+          "pos_rank": 10,
           "pct_owned": 81.4,
           "pct_started": 77.3,
           "bye_weeks": [
@@ -47972,7 +47974,7 @@
           "season_pts": 230.5,
           "avg_pts": 16.5,
           "proj_avg": 14.4,
-          "pos_rank": 6,
+          "pos_rank": 10,
           "pct_owned": 69.9,
           "pct_started": 33.9,
           "bye_weeks": [
@@ -48133,7 +48135,7 @@
           "season_pts": 38.0,
           "avg_pts": 4.2,
           "proj_avg": 3.1,
-          "pos_rank": 120,
+          "pos_rank": 107,
           "pct_owned": 3.8,
           "pct_started": 0.3,
           "bye_weeks": [
@@ -48245,7 +48247,7 @@
           "season_pts": 170.2,
           "avg_pts": 13.1,
           "proj_avg": 11.9,
-          "pos_rank": 5,
+          "pos_rank": 4,
           "pct_owned": 95.7,
           "pct_started": 77.0,
           "bye_weeks": [
@@ -48684,7 +48686,7 @@
           "season_pts": 181.5,
           "avg_pts": 14.0,
           "proj_avg": 11.5,
-          "pos_rank": 15,
+          "pos_rank": 18,
           "pct_owned": 72.8,
           "pct_started": 14.5,
           "bye_weeks": [
@@ -48832,7 +48834,7 @@
           "season_pts": 80.7,
           "avg_pts": 9.0,
           "proj_avg": 9.8,
-          "pos_rank": 24,
+          "pos_rank": 28,
           "pct_owned": 58.5,
           "pct_started": 9.5,
           "bye_weeks": [
@@ -48956,7 +48958,7 @@
           "season_pts": 125.1,
           "avg_pts": 13.9,
           "proj_avg": 14.1,
-          "pos_rank": 41,
+          "pos_rank": 33,
           "pct_owned": 83.0,
           "pct_started": 28.4,
           "bye_weeks": [
@@ -49098,7 +49100,7 @@
           "season_pts": 57.1,
           "avg_pts": 5.7,
           "proj_avg": 0.0,
-          "pos_rank": 52,
+          "pos_rank": 55,
           "pct_owned": 24.1,
           "pct_started": 4.0,
           "bye_weeks": [
@@ -49235,7 +49237,7 @@
           "season_pts": 204.7,
           "avg_pts": 15.8,
           "proj_avg": 15.7,
-          "pos_rank": 12,
+          "pos_rank": 8,
           "pct_owned": 99.1,
           "pct_started": 85.3,
           "bye_weeks": [
@@ -49375,7 +49377,7 @@
           "season_pts": 172.1,
           "avg_pts": 14.3,
           "proj_avg": 15.1,
-          "pos_rank": 16,
+          "pos_rank": 17,
           "pct_owned": 94.3,
           "pct_started": 62.8,
           "bye_weeks": [
@@ -49525,7 +49527,7 @@
           "season_pts": 73.5,
           "avg_pts": 8.2,
           "proj_avg": 9.3,
-          "pos_rank": 43,
+          "pos_rank": 45,
           "pct_owned": 64.8,
           "pct_started": 24.8,
           "bye_weeks": [
@@ -49795,7 +49797,7 @@
           "season_pts": 230.5,
           "avg_pts": 16.5,
           "proj_avg": 14.4,
-          "pos_rank": 6,
+          "pos_rank": 10,
           "pct_owned": 69.9,
           "pct_started": 33.9,
           "bye_weeks": [
@@ -49957,7 +49959,7 @@
           "season_pts": 172.1,
           "avg_pts": 14.3,
           "proj_avg": 15.1,
-          "pos_rank": 16,
+          "pos_rank": 17,
           "pct_owned": 94.3,
           "pct_started": 62.8,
           "bye_weeks": [
@@ -50273,7 +50275,7 @@
           "season_pts": 204.7,
           "avg_pts": 15.8,
           "proj_avg": 15.7,
-          "pos_rank": 12,
+          "pos_rank": 8,
           "pct_owned": 99.1,
           "pct_started": 85.3,
           "bye_weeks": [
@@ -50414,7 +50416,7 @@
           "season_pts": 125.1,
           "avg_pts": 13.9,
           "proj_avg": 14.1,
-          "pos_rank": 41,
+          "pos_rank": 33,
           "pct_owned": 83.0,
           "pct_started": 28.4,
           "bye_weeks": [
@@ -50557,7 +50559,7 @@
           "season_pts": 170.2,
           "avg_pts": 13.1,
           "proj_avg": 11.9,
-          "pos_rank": 5,
+          "pos_rank": 4,
           "pct_owned": 95.7,
           "pct_started": 77.0,
           "bye_weeks": [
@@ -50698,7 +50700,7 @@
           "season_pts": 118.0,
           "avg_pts": 9.1,
           "proj_avg": 9.1,
-          "pos_rank": 13,
+          "pos_rank": 10,
           "pct_owned": 81.4,
           "pct_started": 77.3,
           "bye_weeks": [
@@ -50793,7 +50795,7 @@
           "season_pts": 71.0,
           "avg_pts": 5.5,
           "proj_avg": 1.5,
-          "pos_rank": 16,
+          "pos_rank": 15,
           "pct_owned": 44.8,
           "pct_started": 33.7,
           "bye_weeks": [
@@ -51026,7 +51028,7 @@
           "season_pts": 181.5,
           "avg_pts": 14.0,
           "proj_avg": 11.5,
-          "pos_rank": 15,
+          "pos_rank": 18,
           "pct_owned": 72.8,
           "pct_started": 14.5,
           "bye_weeks": [
@@ -51174,7 +51176,7 @@
           "season_pts": 73.5,
           "avg_pts": 8.2,
           "proj_avg": 9.3,
-          "pos_rank": 43,
+          "pos_rank": 45,
           "pct_owned": 64.8,
           "pct_started": 24.8,
           "bye_weeks": [
@@ -51305,7 +51307,7 @@
           "season_pts": 80.7,
           "avg_pts": 9.0,
           "proj_avg": 9.8,
-          "pos_rank": 24,
+          "pos_rank": 28,
           "pct_owned": 58.5,
           "pct_started": 9.5,
           "bye_weeks": [
@@ -51566,7 +51568,7 @@
           "season_pts": 54.0,
           "avg_pts": 4.2,
           "proj_avg": 0.8,
-          "pos_rank": 21,
+          "pos_rank": 22,
           "pct_owned": 21.9,
           "pct_started": 20.1,
           "bye_weeks": [
@@ -51660,7 +51662,7 @@
           "season_pts": 38.0,
           "avg_pts": 4.2,
           "proj_avg": 3.1,
-          "pos_rank": 120,
+          "pos_rank": 107,
           "pct_owned": 3.8,
           "pct_started": 0.3,
           "bye_weeks": [
@@ -51779,7 +51781,7 @@
       "season_pts": 48.6,
       "avg_pts": 7.0,
       "proj_avg": 15.2,
-      "pos_rank": 39,
+      "pos_rank": 41,
       "pct_owned": 3.5,
       "pct_started": 1.7,
       "bye_weeks": [
@@ -51897,7 +51899,7 @@
       "season_pts": 182.8,
       "avg_pts": 14.1,
       "proj_avg": 14.7,
-      "pos_rank": 17,
+      "pos_rank": 16,
       "pct_owned": 13.9,
       "pct_started": 2.9,
       "bye_weeks": [
@@ -52047,7 +52049,7 @@
       "season_pts": 156.9,
       "avg_pts": 13.1,
       "proj_avg": 14.2,
-      "pos_rank": 23,
+      "pos_rank": 21,
       "pct_owned": 31.1,
       "pct_started": 10.3,
       "bye_weeks": [
@@ -52200,7 +52202,7 @@
       "season_pts": 105.0,
       "avg_pts": 13.1,
       "proj_avg": 9.2,
-      "pos_rank": 26,
+      "pos_rank": 27,
       "pct_owned": 5.1,
       "pct_started": 0.4,
       "bye_weeks": [
@@ -52332,7 +52334,7 @@
       "season_pts": 172.7,
       "avg_pts": 14.4,
       "proj_avg": 11.2,
-      "pos_rank": 21,
+      "pos_rank": 20,
       "pct_owned": 9.1,
       "pct_started": 1.9,
       "bye_weeks": [
@@ -52481,7 +52483,7 @@
       "season_pts": 71.4,
       "avg_pts": 8.9,
       "proj_avg": 10.5,
-      "pos_rank": 69,
+      "pos_rank": 71,
       "pct_owned": 36.8,
       "pct_started": 3.8,
       "bye_weeks": [
@@ -52598,7 +52600,7 @@
       "season_pts": 0.4,
       "avg_pts": 0.4,
       "proj_avg": 6.6,
-      "pos_rank": 65,
+      "pos_rank": 66,
       "pct_owned": 0.6,
       "pct_started": 0.0,
       "bye_weeks": [
@@ -52695,7 +52697,7 @@
       "season_pts": 128.0,
       "avg_pts": 9.8,
       "proj_avg": 9.8,
-      "pos_rank": 8,
+      "pos_rank": 6,
       "pct_owned": 21.3,
       "pct_started": 12.7,
       "bye_weeks": [
@@ -52788,7 +52790,7 @@
       "season_pts": 118.0,
       "avg_pts": 9.1,
       "proj_avg": 9.6,
-      "pos_rank": 17,
+      "pos_rank": 10,
       "pct_owned": 35.8,
       "pct_started": 30.9,
       "bye_weeks": [
@@ -52881,7 +52883,7 @@
       "season_pts": 109.0,
       "avg_pts": 8.4,
       "proj_avg": 9.2,
-      "pos_rank": 15,
+      "pos_rank": 17,
       "pct_owned": 39.8,
       "pct_started": 31.0,
       "bye_weeks": [
@@ -52967,14 +52969,14 @@
       "week_projected": 9.0,
       "opponent": "BUF",
       "on_bye": false,
-      "week_pts": 5.0,
-      "played": 0,
+      "week_pts": 6.0,
+      "played": 100,
       "opp_rank": 15,
       "kickoff": null,
-      "season_pts": 104.0,
-      "avg_pts": 8.0,
+      "season_pts": 105.0,
+      "avg_pts": 8.1,
       "proj_avg": 9.1,
-      "pos_rank": 19,
+      "pos_rank": 21,
       "pct_owned": 7.8,
       "pct_started": 5.7,
       "bye_weeks": [
@@ -53043,7 +53045,7 @@
         },
         {
           "w": 14,
-          "pts": 5.0,
+          "pts": 6.0,
           "played": true
         }
       ]
@@ -53067,7 +53069,7 @@
       "season_pts": 83.1,
       "avg_pts": 9.2,
       "proj_avg": 8.8,
-      "pos_rank": 56,
+      "pos_rank": 60,
       "pct_owned": 15.0,
       "pct_started": 3.4,
       "bye_weeks": [
@@ -53282,7 +53284,7 @@
       "season_pts": 123.0,
       "avg_pts": 9.5,
       "proj_avg": 8.6,
-      "pos_rank": 14,
+      "pos_rank": 9,
       "pct_owned": 23.4,
       "pct_started": 18.9,
       "bye_weeks": [
@@ -53375,7 +53377,7 @@
       "season_pts": 104.0,
       "avg_pts": 8.0,
       "proj_avg": 8.2,
-      "pos_rank": 21,
+      "pos_rank": 22,
       "pct_owned": 54.4,
       "pct_started": 39.6,
       "bye_weeks": [
@@ -53468,7 +53470,7 @@
       "season_pts": 89.0,
       "avg_pts": 6.8,
       "proj_avg": 8.2,
-      "pos_rank": 27,
+      "pos_rank": 25,
       "pct_owned": 30.4,
       "pct_started": 23.8,
       "bye_weeks": [
@@ -53561,7 +53563,7 @@
       "season_pts": 80.0,
       "avg_pts": 7.3,
       "proj_avg": 8.2,
-      "pos_rank": 28,
+      "pos_rank": 27,
       "pct_owned": 0.6,
       "pct_started": 0.3,
       "bye_weeks": [
@@ -53644,7 +53646,7 @@
       "season_pts": 76.5,
       "avg_pts": 6.4,
       "proj_avg": 10.8,
-      "pos_rank": 65,
+      "pos_rank": 68,
       "pct_owned": 33.2,
       "pct_started": 3.1,
       "bye_weeks": [
@@ -53779,7 +53781,7 @@
       "season_pts": 114.0,
       "avg_pts": 8.8,
       "proj_avg": 8.1,
-      "pos_rank": 10,
+      "pos_rank": 15,
       "pct_owned": 7.8,
       "pct_started": 3.2,
       "bye_weeks": [
@@ -53872,7 +53874,7 @@
       "season_pts": 81.1,
       "avg_pts": 6.8,
       "proj_avg": 8.0,
-      "pos_rank": 81,
+      "pos_rank": 63,
       "pct_owned": 19.8,
       "pct_started": 2.0,
       "bye_weeks": [
@@ -54011,7 +54013,7 @@
       "season_pts": 183.1,
       "avg_pts": 16.6,
       "proj_avg": 7.9,
-      "pos_rank": 13,
+      "pos_rank": 15,
       "pct_owned": 33.1,
       "pct_started": 3.6,
       "bye_weeks": [
@@ -54158,7 +54160,7 @@
       "season_pts": 95.2,
       "avg_pts": 7.3,
       "proj_avg": 7.9,
-      "pos_rank": 72,
+      "pos_rank": 54,
       "pct_owned": 3.4,
       "pct_started": 0.7,
       "bye_weeks": [
@@ -54284,7 +54286,7 @@
       "season_pts": 112.3,
       "avg_pts": 8.6,
       "proj_avg": 7.9,
-      "pos_rank": 39,
+      "pos_rank": 43,
       "pct_owned": 21.1,
       "pct_started": 1.4,
       "bye_weeks": [
@@ -54418,7 +54420,7 @@
       "season_pts": 111.7,
       "avg_pts": 8.6,
       "proj_avg": 7.7,
-      "pos_rank": 10,
+      "pos_rank": 11,
       "pct_owned": 47.9,
       "pct_started": 17.5,
       "bye_weeks": [
@@ -54553,7 +54555,7 @@
       "season_pts": 115.0,
       "avg_pts": 8.8,
       "proj_avg": 7.7,
-      "pos_rank": 11,
+      "pos_rank": 13,
       "pct_owned": 32.1,
       "pct_started": 24.2,
       "bye_weeks": [
@@ -54646,7 +54648,7 @@
       "season_pts": 106.0,
       "avg_pts": 8.2,
       "proj_avg": 7.6,
-      "pos_rank": 23,
+      "pos_rank": 18,
       "pct_owned": 5.0,
       "pct_started": 3.7,
       "bye_weeks": [
@@ -54832,7 +54834,7 @@
       "season_pts": 74.3,
       "avg_pts": 6.8,
       "proj_avg": 7.3,
-      "pos_rank": 68,
+      "pos_rank": 70,
       "pct_owned": 2.0,
       "pct_started": 0.2,
       "bye_weeks": [
@@ -55053,7 +55055,7 @@
       "season_pts": 96.4,
       "avg_pts": 7.4,
       "proj_avg": 7.2,
-      "pos_rank": 58,
+      "pos_rank": 52,
       "pct_owned": 4.8,
       "pct_started": 1.0,
       "bye_weeks": [
@@ -55312,7 +55314,7 @@
       "season_pts": 80.2,
       "avg_pts": 7.3,
       "proj_avg": 9.4,
-      "pos_rank": 60,
+      "pos_rank": 64,
       "pct_owned": 2.8,
       "pct_started": 0.3,
       "bye_weeks": [
@@ -55439,7 +55441,7 @@
       "season_pts": 85.9,
       "avg_pts": 7.2,
       "proj_avg": 7.0,
-      "pos_rank": 54,
+      "pos_rank": 58,
       "pct_owned": 26.9,
       "pct_started": 3.7,
       "bye_weeks": [
@@ -55565,7 +55567,7 @@
       "season_pts": 98.0,
       "avg_pts": 8.2,
       "proj_avg": 6.9,
-      "pos_rank": 22,
+      "pos_rank": 19,
       "pct_owned": 23.3,
       "pct_started": 4.6,
       "bye_weeks": [
@@ -55693,7 +55695,7 @@
       "season_pts": 52.4,
       "avg_pts": 4.4,
       "proj_avg": 6.9,
-      "pos_rank": 95,
+      "pos_rank": 87,
       "pct_owned": 1.0,
       "pct_started": 0.2,
       "bye_weeks": [
@@ -56331,7 +56333,7 @@
       "season_pts": 76.1,
       "avg_pts": 6.3,
       "proj_avg": 6.5,
-      "pos_rank": 28,
+      "pos_rank": 29,
       "pct_owned": 6.9,
       "pct_started": 3.9,
       "bye_weeks": [
@@ -56594,7 +56596,7 @@
       "season_pts": 103.7,
       "avg_pts": 8.0,
       "proj_avg": 6.4,
-      "pos_rank": 25,
+      "pos_rank": 16,
       "pct_owned": 2.2,
       "pct_started": 1.7,
       "bye_weeks": [
@@ -56729,7 +56731,7 @@
       "season_pts": 66.5,
       "avg_pts": 5.1,
       "proj_avg": 6.3,
-      "pos_rank": 39,
+      "pos_rank": 34,
       "pct_owned": 2.0,
       "pct_started": 0.5,
       "bye_weeks": [
@@ -56854,7 +56856,7 @@
       "season_pts": 24.6,
       "avg_pts": 2.5,
       "proj_avg": 6.2,
-      "pos_rank": 141,
+      "pos_rank": 128,
       "pct_owned": 1.0,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -56975,7 +56977,7 @@
       "season_pts": 47.5,
       "avg_pts": 3.6,
       "proj_avg": 6.2,
-      "pos_rank": 107,
+      "pos_rank": 99,
       "pct_owned": 0.2,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -57102,7 +57104,7 @@
       "season_pts": 47.2,
       "avg_pts": 3.6,
       "proj_avg": 6.1,
-      "pos_rank": 107,
+      "pos_rank": 100,
       "pct_owned": 0.6,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -57224,7 +57226,7 @@
       "season_pts": 51.9,
       "avg_pts": 4.7,
       "proj_avg": 6.1,
-      "pos_rank": 94,
+      "pos_rank": 91,
       "pct_owned": 15.7,
       "pct_started": 3.2,
       "bye_weeks": [
@@ -57349,13 +57351,13 @@
       "opponent": "GB",
       "on_bye": false,
       "week_pts": 1.1,
-      "played": 0,
+      "played": 100,
       "opp_rank": 29,
       "kickoff": null,
       "season_pts": 60.2,
       "avg_pts": 5.5,
       "proj_avg": 6.1,
-      "pos_rank": 51,
+      "pos_rank": 53,
       "pct_owned": 3.1,
       "pct_started": 0.9,
       "bye_weeks": [
@@ -57494,7 +57496,7 @@
       "season_pts": 82.0,
       "avg_pts": 6.3,
       "proj_avg": 1.4,
-      "pos_rank": 15,
+      "pos_rank": 11,
       "pct_owned": 31.5,
       "pct_started": 17.1,
       "bye_weeks": [
@@ -57587,7 +57589,7 @@
       "season_pts": 72.5,
       "avg_pts": 5.6,
       "proj_avg": 5.9,
-      "pos_rank": 50,
+      "pos_rank": 47,
       "pct_owned": 30.4,
       "pct_started": 2.9,
       "bye_weeks": [
@@ -57731,7 +57733,7 @@
       "season_pts": 69.0,
       "avg_pts": 5.3,
       "proj_avg": 1.4,
-      "pos_rank": 20,
+      "pos_rank": 17,
       "pct_owned": 12.8,
       "pct_started": 5.0,
       "bye_weeks": [
@@ -57824,7 +57826,7 @@
       "season_pts": 53.2,
       "avg_pts": 4.1,
       "proj_avg": 5.8,
-      "pos_rank": 60,
+      "pos_rank": 58,
       "pct_owned": 13.4,
       "pct_started": 2.4,
       "bye_weeks": [
@@ -58096,7 +58098,7 @@
       "season_pts": 30.0,
       "avg_pts": 4.3,
       "proj_avg": 5.6,
-      "pos_rank": 59,
+      "pos_rank": 56,
       "pct_owned": 1.2,
       "pct_started": 0.4,
       "bye_weeks": [
@@ -58205,7 +58207,7 @@
       "season_pts": 40.0,
       "avg_pts": 3.1,
       "proj_avg": 1.3,
-      "pos_rank": 23,
+      "pos_rank": 29,
       "pct_owned": 2.8,
       "pct_started": 1.3,
       "bye_weeks": [
@@ -58298,7 +58300,7 @@
       "season_pts": 87.1,
       "avg_pts": 6.7,
       "proj_avg": 5.5,
-      "pos_rank": 53,
+      "pos_rank": 57,
       "pct_owned": 49.9,
       "pct_started": 7.3,
       "bye_weeks": [
@@ -58519,7 +58521,7 @@
       "season_pts": 27.0,
       "avg_pts": 6.8,
       "proj_avg": 5.4,
-      "pos_rank": 96,
+      "pos_rank": 79,
       "pct_owned": 24.6,
       "pct_started": 1.3,
       "bye_weeks": [
@@ -58753,14 +58755,14 @@
       "week_projected": 4.96,
       "opponent": "BUF",
       "on_bye": false,
-      "week_pts": 7.3,
-      "played": 0,
+      "week_pts": 9.2,
+      "played": 100,
       "opp_rank": 10,
       "kickoff": null,
-      "season_pts": 50.5,
-      "avg_pts": 6.3,
+      "season_pts": 52.4,
+      "avg_pts": 6.5,
       "proj_avg": 5.2,
-      "pos_rank": 100,
+      "pos_rank": 87,
       "pct_owned": 0.6,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -58863,13 +58865,13 @@
         },
         {
           "w": 14,
-          "pts": 7.3,
+          "pts": 9.2,
           "played": true,
-          "tgt": 3.0,
-          "rec": 2.0,
-          "rey": 27.0,
-          "car": 2.0,
-          "ruy": 26.0
+          "tgt": 5.0,
+          "rec": 3.0,
+          "rey": 34.0,
+          "car": 3.0,
+          "ruy": 28.0
         }
       ]
     },
@@ -58892,7 +58894,7 @@
       "season_pts": 22.5,
       "avg_pts": 4.5,
       "proj_avg": 5.2,
-      "pos_rank": 128,
+      "pos_rank": 133,
       "pct_owned": 30.3,
       "pct_started": 2.0,
       "bye_weeks": [
@@ -58995,7 +58997,7 @@
       "season_pts": 56.4,
       "avg_pts": 4.7,
       "proj_avg": 5.1,
-      "pos_rank": 36,
+      "pos_rank": 38,
       "pct_owned": 0.2,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -59117,7 +59119,7 @@
       "season_pts": 75.5,
       "avg_pts": 6.3,
       "proj_avg": 5.0,
-      "pos_rank": 29,
+      "pos_rank": 31,
       "pct_owned": 4.4,
       "pct_started": 1.2,
       "bye_weeks": [
@@ -59241,7 +59243,7 @@
       "season_pts": 64.0,
       "avg_pts": 4.9,
       "proj_avg": 1.2,
-      "pos_rank": 18,
+      "pos_rank": 21,
       "pct_owned": 14.4,
       "pct_started": 7.9,
       "bye_weeks": [
@@ -59334,7 +59336,7 @@
       "season_pts": 77.3,
       "avg_pts": 6.4,
       "proj_avg": 6.6,
-      "pos_rank": 63,
+      "pos_rank": 67,
       "pct_owned": 5.7,
       "pct_started": 0.5,
       "bye_weeks": [
@@ -59459,8 +59461,8 @@
       "season_pts": 62.5,
       "avg_pts": 6.2,
       "proj_avg": 4.8,
-      "pos_rank": 46,
-      "pct_owned": 40.4,
+      "pos_rank": 50,
+      "pct_owned": 40.5,
       "pct_started": 4.8,
       "bye_weeks": [
         7
@@ -59579,7 +59581,7 @@
       "season_pts": 54.6,
       "avg_pts": 6.1,
       "proj_avg": 6.4,
-      "pos_rank": 38,
+      "pos_rank": 41,
       "pct_owned": 26.3,
       "pct_started": 4.4,
       "bye_weeks": [
@@ -59697,7 +59699,7 @@
       "season_pts": 32.4,
       "avg_pts": 3.6,
       "proj_avg": 4.8,
-      "pos_rank": 127,
+      "pos_rank": 117,
       "pct_owned": 0.3,
       "pct_started": 0.0,
       "bye_weeks": [
@@ -59934,7 +59936,7 @@
       "season_pts": 45.0,
       "avg_pts": 3.5,
       "proj_avg": 1.1,
-      "pos_rank": 25,
+      "pos_rank": 27,
       "pct_owned": 1.7,
       "pct_started": 0.9,
       "bye_weeks": [
@@ -60027,7 +60029,7 @@
       "season_pts": 63.1,
       "avg_pts": 4.8,
       "proj_avg": 4.8,
-      "pos_rank": 34,
+      "pos_rank": 35,
       "pct_owned": 2.4,
       "pct_started": 0.8,
       "bye_weeks": [
@@ -60154,7 +60156,7 @@
       "season_pts": 60.9,
       "avg_pts": 4.7,
       "proj_avg": 4.7,
-      "pos_rank": 37,
+      "pos_rank": 36,
       "pct_owned": 0.2,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -60285,7 +60287,7 @@
       "season_pts": 37.4,
       "avg_pts": 3.1,
       "proj_avg": 4.7,
-      "pos_rank": 110,
+      "pos_rank": 109,
       "pct_owned": 2.4,
       "pct_started": 0.3,
       "bye_weeks": [
@@ -60409,7 +60411,7 @@
       "season_pts": 61.5,
       "avg_pts": 5.6,
       "proj_avg": 6.1,
-      "pos_rank": 47,
+      "pos_rank": 51,
       "pct_owned": 5.8,
       "pct_started": 0.5,
       "bye_weeks": [
@@ -60548,7 +60550,7 @@
       "season_pts": 51.0,
       "avg_pts": 3.9,
       "proj_avg": 1.0,
-      "pos_rank": 23,
+      "pos_rank": 24,
       "pct_owned": 25.7,
       "pct_started": 22.3,
       "bye_weeks": [
@@ -60635,13 +60637,13 @@
       "opponent": "GB",
       "on_bye": false,
       "week_pts": 2.6,
-      "played": 0,
+      "played": 100,
       "opp_rank": 3,
       "kickoff": null,
       "season_pts": 39.3,
       "avg_pts": 3.0,
       "proj_avg": 4.4,
-      "pos_rank": 48,
+      "pos_rank": 47,
       "pct_owned": 2.7,
       "pct_started": 0.6,
       "bye_weeks": [
@@ -61023,7 +61025,7 @@
       "season_pts": 50.1,
       "avg_pts": 4.2,
       "proj_avg": 4.1,
-      "pos_rank": 92,
+      "pos_rank": 97,
       "pct_owned": 31.6,
       "pct_started": 3.3,
       "bye_weeks": [
@@ -61141,7 +61143,7 @@
       "season_pts": 42.0,
       "avg_pts": 3.2,
       "proj_avg": 0.9,
-      "pos_rank": 27,
+      "pos_rank": 28,
       "pct_owned": 1.6,
       "pct_started": 0.9,
       "bye_weeks": [
@@ -61234,7 +61236,7 @@
       "season_pts": 52.2,
       "avg_pts": 5.8,
       "proj_avg": 3.8,
-      "pos_rank": 98,
+      "pos_rank": 90,
       "pct_owned": 2.0,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -61350,7 +61352,7 @@
       "season_pts": 34.8,
       "avg_pts": 2.9,
       "proj_avg": 3.8,
-      "pos_rank": 111,
+      "pos_rank": 113,
       "pct_owned": 4.2,
       "pct_started": 0.5,
       "bye_weeks": [
@@ -61465,7 +61467,7 @@
       "season_pts": 46.0,
       "avg_pts": 3.5,
       "proj_avg": 0.9,
-      "pos_rank": 25,
+      "pos_rank": 26,
       "pct_owned": 44.4,
       "pct_started": 34.8,
       "bye_weeks": [
@@ -61558,7 +61560,7 @@
       "season_pts": 53.0,
       "avg_pts": 4.1,
       "proj_avg": 0.9,
-      "pos_rank": 30,
+      "pos_rank": 23,
       "pct_owned": 5.2,
       "pct_started": 2.6,
       "bye_weeks": [
@@ -61644,14 +61646,14 @@
       "week_projected": 3.47,
       "opponent": "BUF",
       "on_bye": false,
-      "week_pts": 3.4,
-      "played": 0,
+      "week_pts": 4.8,
+      "played": 100,
       "opp_rank": 19,
       "kickoff": null,
-      "season_pts": 28.3,
-      "avg_pts": 3.5,
+      "season_pts": 29.7,
+      "avg_pts": 3.7,
       "proj_avg": 3.6,
-      "pos_rank": 77,
+      "pos_rank": 76,
       "pct_owned": 1.4,
       "pct_started": 0.2,
       "bye_weeks": [
@@ -61751,11 +61753,11 @@
         },
         {
           "w": 14,
-          "pts": 3.4,
+          "pts": 4.8,
           "played": true,
-          "tgt": 2.0,
-          "rec": 2.0,
-          "rey": 5.0,
+          "tgt": 3.0,
+          "rec": 3.0,
+          "rey": 9.0,
           "car": 1.0,
           "ruy": 9.0
         }
@@ -61780,7 +61782,7 @@
       "season_pts": 39.0,
       "avg_pts": 3.0,
       "proj_avg": 0.8,
-      "pos_rank": 29,
+      "pos_rank": 30,
       "pct_owned": 1.9,
       "pct_started": 0.7,
       "bye_weeks": [
@@ -61873,7 +61875,7 @@
       "season_pts": 31.2,
       "avg_pts": 2.6,
       "proj_avg": 3.6,
-      "pos_rank": 116,
+      "pos_rank": 120,
       "pct_owned": 22.3,
       "pct_started": 4.1,
       "bye_weeks": [
@@ -61995,7 +61997,7 @@
       "season_pts": 51.0,
       "avg_pts": 3.9,
       "proj_avg": 0.8,
-      "pos_rank": 28,
+      "pos_rank": 24,
       "pct_owned": 12.5,
       "pct_started": 9.1,
       "bye_weeks": [
@@ -62088,7 +62090,7 @@
       "season_pts": 11.2,
       "avg_pts": 2.8,
       "proj_avg": 3.5,
-      "pos_rank": 208,
+      "pos_rank": 162,
       "pct_owned": 6.6,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -62187,7 +62189,7 @@
       "season_pts": 48.2,
       "avg_pts": 4.4,
       "proj_avg": 4.6,
-      "pos_rank": 58,
+      "pos_rank": 61,
       "pct_owned": 5.2,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -62318,7 +62320,7 @@
       "season_pts": 36.0,
       "avg_pts": 2.8,
       "proj_avg": 3.4,
-      "pos_rank": 109,
+      "pos_rank": 112,
       "pct_owned": 1.1,
       "pct_started": 0.6,
       "bye_weeks": [
@@ -62437,7 +62439,7 @@
       "season_pts": 37.0,
       "avg_pts": 4.1,
       "proj_avg": 4.3,
-      "pos_rank": 106,
+      "pos_rank": 110,
       "pct_owned": 1.2,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -62904,7 +62906,7 @@
       "season_pts": 74.9,
       "avg_pts": 7.5,
       "proj_avg": 4.2,
-      "pos_rank": 67,
+      "pos_rank": 69,
       "pct_owned": 3.3,
       "pct_started": 0.2,
       "bye_weeks": [
@@ -63027,7 +63029,7 @@
       "season_pts": 19.5,
       "avg_pts": 3.9,
       "proj_avg": 3.0,
-      "pos_rank": 140,
+      "pos_rank": 141,
       "pct_owned": 2.7,
       "pct_started": 0.4,
       "bye_weeks": [
@@ -63132,7 +63134,7 @@
       "season_pts": 40.4,
       "avg_pts": 3.4,
       "proj_avg": 2.9,
-      "pos_rank": 72,
+      "pos_rank": 64,
       "pct_owned": 0.4,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -63344,7 +63346,7 @@
       "season_pts": 40.4,
       "avg_pts": 5.8,
       "proj_avg": 2.8,
-      "pos_rank": 63,
+      "pos_rank": 64,
       "pct_owned": 3.5,
       "pct_started": 0.5,
       "bye_weeks": [
@@ -63439,7 +63441,7 @@
       "season_pts": 3.4,
       "avg_pts": 0.5,
       "proj_avg": 2.7,
-      "pos_rank": 132,
+      "pos_rank": 129,
       "pct_owned": 0.4,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -63543,7 +63545,7 @@
       "season_pts": 28.4,
       "avg_pts": 3.2,
       "proj_avg": 2.6,
-      "pos_rank": 76,
+      "pos_rank": 78,
       "pct_owned": 3.1,
       "pct_started": 0.4,
       "bye_weeks": [
@@ -63660,13 +63662,13 @@
       "opponent": "GB",
       "on_bye": false,
       "week_pts": 0.0,
-      "played": 0,
+      "played": 100,
       "opp_rank": 18,
       "kickoff": null,
       "season_pts": 0.0,
       "avg_pts": 0.0,
       "proj_avg": 3.2,
-      "pos_rank": 208,
+      "pos_rank": 211,
       "pct_owned": 0.2,
       "pct_started": 0.0,
       "bye_weeks": [
@@ -63762,7 +63764,7 @@
       "season_pts": 31.5,
       "avg_pts": 2.9,
       "proj_avg": 2.3,
-      "pos_rank": 115,
+      "pos_rank": 119,
       "pct_owned": 0.5,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -63892,7 +63894,7 @@
       "season_pts": 54.4,
       "avg_pts": 4.2,
       "proj_avg": 2.0,
-      "pos_rank": 43,
+      "pos_rank": 42,
       "pct_owned": 1.0,
       "pct_started": 0.2,
       "bye_weeks": [
@@ -64017,7 +64019,7 @@
       "season_pts": 8.7,
       "avg_pts": 8.7,
       "proj_avg": 2.0,
-      "pos_rank": null,
+      "pos_rank": 108,
       "pct_owned": 26.1,
       "pct_started": 6.9,
       "bye_weeks": [
@@ -64108,14 +64110,14 @@
       "week_projected": 1.95,
       "opponent": "GB",
       "on_bye": false,
-      "week_pts": 0.0,
-      "played": 0,
+      "week_pts": 0.6,
+      "played": 100,
       "opp_rank": 29,
       "kickoff": null,
-      "season_pts": 14.7,
-      "avg_pts": 1.1,
+      "season_pts": 15.3,
+      "avg_pts": 1.2,
       "proj_avg": 1.9,
-      "pos_rank": 91,
+      "pos_rank": 96,
       "pct_owned": 2.3,
       "pct_started": 0.3,
       "bye_weeks": [
@@ -64216,8 +64218,10 @@
         },
         {
           "w": 14,
-          "pts": 0.0,
-          "played": true
+          "pts": 0.6,
+          "played": true,
+          "car": 1.0,
+          "ruy": 6.0
         }
       ]
     },
@@ -64240,7 +64244,7 @@
       "season_pts": 90.4,
       "avg_pts": 7.5,
       "proj_avg": 1.9,
-      "pos_rank": 28,
+      "pos_rank": 30,
       "pct_owned": 2.0,
       "pct_started": 0.3,
       "bye_weeks": [
@@ -64495,7 +64499,7 @@
       "season_pts": 27.7,
       "avg_pts": 2.1,
       "proj_avg": 1.7,
-      "pos_rank": 126,
+      "pos_rank": 123,
       "pct_owned": 0.3,
       "pct_started": 0.0,
       "bye_weeks": [
@@ -64620,7 +64624,7 @@
       "season_pts": 17.6,
       "avg_pts": 3.5,
       "proj_avg": 1.5,
-      "pos_rank": 86,
+      "pos_rank": 92,
       "pct_owned": 5.3,
       "pct_started": 0.2,
       "bye_weeks": [
@@ -64729,7 +64733,7 @@
       "season_pts": 7.0,
       "avg_pts": 0.6,
       "proj_avg": 1.4,
-      "pos_rank": 109,
+      "pos_rank": 111,
       "pct_owned": 0.3,
       "pct_started": 0.0,
       "bye_weeks": [
@@ -64834,7 +64838,7 @@
       "season_pts": 13.0,
       "avg_pts": 1.9,
       "proj_avg": 1.4,
-      "pos_rank": 78,
+      "pos_rank": 82,
       "pct_owned": 0.2,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -64936,7 +64940,7 @@
       "season_pts": 20.4,
       "avg_pts": 2.5,
       "proj_avg": 1.1,
-      "pos_rank": 83,
+      "pos_rank": 86,
       "pct_owned": 0.1,
       "pct_started": 0.0,
       "bye_weeks": [
@@ -65055,7 +65059,7 @@
       "season_pts": 29.5,
       "avg_pts": 2.5,
       "proj_avg": 0.9,
-      "pos_rank": 117,
+      "pos_rank": 122,
       "pct_owned": 0.3,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -65165,7 +65169,7 @@
       "season_pts": 20.8,
       "avg_pts": 1.7,
       "proj_avg": 0.8,
-      "pos_rank": 94,
+      "pos_rank": 85,
       "pct_owned": 1.0,
       "pct_started": 0.3,
       "bye_weeks": [
@@ -65277,13 +65281,13 @@
       "opponent": "BUF",
       "on_bye": false,
       "week_pts": 0.0,
-      "played": 0,
+      "played": 100,
       "opp_rank": 19,
       "kickoff": null,
       "season_pts": 32.8,
-      "avg_pts": 3.3,
+      "avg_pts": 3.0,
       "proj_avg": 0.8,
-      "pos_rank": 69,
+      "pos_rank": 72,
       "pct_owned": 2.9,
       "pct_started": 0.3,
       "bye_weeks": [
@@ -65378,7 +65382,7 @@
         {
           "w": 14,
           "pts": 0.0,
-          "played": false
+          "played": true
         }
       ]
     },
@@ -65401,7 +65405,7 @@
       "season_pts": 51.0,
       "avg_pts": 4.2,
       "proj_avg": 0.5,
-      "pos_rank": 89,
+      "pos_rank": 94,
       "pct_owned": 0.3,
       "pct_started": 0.0,
       "bye_weeks": [
@@ -65530,7 +65534,7 @@
       "season_pts": 18.2,
       "avg_pts": 1.4,
       "proj_avg": 0.2,
-      "pos_rank": 87,
+      "pos_rank": 90,
       "pct_owned": 0.4,
       "pct_started": 0.2,
       "bye_weeks": [
@@ -65638,7 +65642,7 @@
       "season_pts": 16.2,
       "avg_pts": 1.2,
       "proj_avg": 0.0,
-      "pos_rank": 88,
+      "pos_rank": 94,
       "pct_owned": 0.8,
       "pct_started": 0.1,
       "bye_weeks": [
@@ -65743,9 +65747,9 @@
     {
       "home": 3,
       "away": 16,
-      "home_score": 91.7,
+      "home_score": 107.8,
       "away_score": 99.7,
-      "home_proj": 96.9,
+      "home_proj": 107.8,
       "away_proj": 99.7,
       "playoff": false
     },
@@ -65753,17 +65757,17 @@
       "home": 15,
       "away": 5,
       "home_score": 92.5,
-      "away_score": 161.2,
+      "away_score": 164.6,
       "home_proj": 105.5,
-      "away_proj": 166.0,
+      "away_proj": 164.6,
       "playoff": false
     },
     {
       "home": 13,
       "away": 1,
-      "home_score": 69.9,
+      "home_score": 83.8,
       "away_score": 90.5,
-      "home_proj": 81.4,
+      "home_proj": 83.8,
       "away_proj": 105.9,
       "playoff": false
     },
@@ -65771,9 +65775,9 @@
       "home": 8,
       "away": 14,
       "home_score": 55.4,
-      "away_score": 179.0,
+      "away_score": 192.4,
       "home_proj": 65.3,
-      "away_proj": 187.2,
+      "away_proj": 192.4,
       "playoff": false
     },
     {
@@ -66381,5 +66385,5 @@
     }
   ],
   "extras_ok": true,
-  "pulled_at": "2026-12-14T03:50:34+00:00"
+  "pulled_at": "2026-12-14T10:50:59+00:00"
 }
