@@ -465,7 +465,7 @@
           "proj_avg": 11.7,
           "pos_rank": 54,
           "pct_owned": 79.6,
-          "pct_started": 16.9,
+          "pct_started": 17.0,
           "bye_weeks": [
             14
           ],
@@ -1113,22 +1113,22 @@
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "nfl_team": "DET",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "projected": 36.61754156,
           "adp": 170.0,
           "week_projected": 15.36,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 15.4,
+          "played": 100,
           "opp_rank": 13,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 263.4,
-          "avg_pts": 18.8,
+          "season_pts": 278.8,
+          "avg_pts": 18.6,
           "proj_avg": 36.6,
           "pos_rank": 5,
           "pct_owned": 99.9,
-          "pct_started": 85.3,
+          "pct_started": 85.5,
           "bye_weeks": [
             6
           ],
@@ -1254,6 +1254,14 @@
               "tgt": 3.0,
               "rec": 3.0,
               "rey": 34.0
+            },
+            {
+              "w": 16,
+              "pts": 15.4,
+              "played": true,
+              "tgt": 9.0,
+              "rec": 5.0,
+              "rey": 104.0
             }
           ],
           "current_slot": "BE"
@@ -2824,22 +2832,22 @@
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "nfl_team": "DET",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "projected": 36.61754156,
           "adp": 170.0,
           "week_projected": 15.36,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 15.4,
+          "played": 100,
           "opp_rank": 13,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 263.4,
-          "avg_pts": 18.8,
+          "season_pts": 278.8,
+          "avg_pts": 18.6,
           "proj_avg": 36.6,
           "pos_rank": 5,
           "pct_owned": 99.9,
-          "pct_started": 85.3,
+          "pct_started": 85.5,
           "bye_weeks": [
             6
           ],
@@ -2965,6 +2973,14 @@
               "tgt": 3.0,
               "rec": 3.0,
               "rey": 34.0
+            },
+            {
+              "w": 16,
+              "pts": 15.4,
+              "played": true,
+              "tgt": 9.0,
+              "rec": 5.0,
+              "rey": 104.0
             }
           ],
           "current_slot": "BE",
@@ -4306,7 +4322,7 @@
           "proj_avg": 11.7,
           "pos_rank": 54,
           "pct_owned": 79.6,
-          "pct_started": 16.9,
+          "pct_started": 17.0,
           "bye_weeks": [
             14
           ],
@@ -6015,7 +6031,7 @@
           "proj_avg": 18.5,
           "pos_rank": 10,
           "pct_owned": 99.9,
-          "pct_started": 97.8,
+          "pct_started": 97.7,
           "bye_weeks": [
             6
           ],
@@ -7377,7 +7393,7 @@
           "proj_avg": 18.5,
           "pos_rank": 10,
           "pct_owned": 99.9,
-          "pct_started": 97.8,
+          "pct_started": 97.7,
           "bye_weeks": [
             6
           ],
@@ -9749,12 +9765,12 @@
           "week_projected": 14.97,
           "opponent": "DET",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 6.6,
+          "played": 100,
           "opp_rank": 27,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 207.1,
-          "avg_pts": 14.8,
+          "season_pts": 213.7,
+          "avg_pts": 14.2,
           "proj_avg": 15.5,
           "pos_rank": 13,
           "pct_owned": 98.7,
@@ -9878,6 +9894,16 @@
               "rec": 6.0,
               "rey": 94.0,
               "retd": 1.0
+            },
+            {
+              "w": 16,
+              "pts": 6.6,
+              "played": true,
+              "tgt": 8.0,
+              "rec": 3.0,
+              "rey": 34.0,
+              "car": 1.0,
+              "ruy": 2.0
             }
           ],
           "current_slot": "RB/WR/TE"
@@ -9894,12 +9920,12 @@
           "week_projected": 10.04,
           "opponent": "DET",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 4.3,
+          "played": 100,
           "opp_rank": 14,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 136.1,
-          "avg_pts": 11.3,
+          "season_pts": 140.4,
+          "avg_pts": 10.8,
           "proj_avg": 11.8,
           "pos_rank": 28,
           "pct_owned": 90.4,
@@ -10033,6 +10059,16 @@
               "car": 18.0,
               "ruy": 117.0,
               "rutd": 1.0
+            },
+            {
+              "w": 16,
+              "pts": 4.3,
+              "played": true,
+              "tgt": 2.0,
+              "rec": 2.0,
+              "rey": 7.0,
+              "car": 5.0,
+              "ruy": 16.0
             }
           ],
           "current_slot": "BE"
@@ -10630,12 +10666,12 @@
           "week_projected": 13.89,
           "opponent": "DET",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 22.6,
+          "played": 100,
           "opp_rank": 32,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 207.3,
-          "avg_pts": 14.8,
+          "season_pts": 229.9,
+          "avg_pts": 15.3,
           "proj_avg": 14.5,
           "pos_rank": 2,
           "pct_owned": 97.6,
@@ -10762,6 +10798,15 @@
               "tgt": 5.0,
               "rec": 2.0,
               "rey": 20.0
+            },
+            {
+              "w": 16,
+              "pts": 22.6,
+              "played": true,
+              "tgt": 11.0,
+              "rec": 7.0,
+              "rey": 96.0,
+              "retd": 1.0
             }
           ],
           "current_slot": "TE"
@@ -10962,12 +11007,12 @@
           "week_projected": 26.51,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 24.4,
+          "played": 100,
           "opp_rank": 11,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 383.1,
-          "avg_pts": 29.5,
+          "season_pts": 407.5,
+          "avg_pts": 29.1,
           "proj_avg": 24.9,
           "pos_rank": 1,
           "pct_owned": 100.0,
@@ -11121,6 +11166,18 @@
               "car": 26.0,
               "ruy": 133.0,
               "rutd": 2.0
+            },
+            {
+              "w": 16,
+              "pts": 24.4,
+              "played": true,
+              "tgt": 6.0,
+              "rec": 4.0,
+              "rey": 10.0,
+              "retd": 1.0,
+              "car": 25.0,
+              "ruy": 94.0,
+              "rutd": 1.0
             }
           ],
           "current_slot": "RB"
@@ -11460,12 +11517,12 @@
           "week_projected": 26.51,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 24.4,
+          "played": 100,
           "opp_rank": 11,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 383.1,
-          "avg_pts": 29.5,
+          "season_pts": 407.5,
+          "avg_pts": 29.1,
           "proj_avg": 24.9,
           "pos_rank": 1,
           "pct_owned": 100.0,
@@ -11619,6 +11676,18 @@
               "car": 26.0,
               "ruy": 133.0,
               "rutd": 2.0
+            },
+            {
+              "w": 16,
+              "pts": 24.4,
+              "played": true,
+              "tgt": 6.0,
+              "rec": 4.0,
+              "rey": 10.0,
+              "retd": 1.0,
+              "car": 25.0,
+              "ruy": 94.0,
+              "rutd": 1.0
             }
           ],
           "current_slot": "RB",
@@ -11636,12 +11705,12 @@
           "week_projected": 10.04,
           "opponent": "DET",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 4.3,
+          "played": 100,
           "opp_rank": 14,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 136.1,
-          "avg_pts": 11.3,
+          "season_pts": 140.4,
+          "avg_pts": 10.8,
           "proj_avg": 11.8,
           "pos_rank": 28,
           "pct_owned": 90.4,
@@ -11775,6 +11844,16 @@
               "car": 18.0,
               "ruy": 117.0,
               "rutd": 1.0
+            },
+            {
+              "w": 16,
+              "pts": 4.3,
+              "played": true,
+              "tgt": 2.0,
+              "rec": 2.0,
+              "rey": 7.0,
+              "car": 5.0,
+              "ruy": 16.0
             }
           ],
           "current_slot": "BE",
@@ -11948,12 +12027,12 @@
           "week_projected": 14.97,
           "opponent": "DET",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 6.6,
+          "played": 100,
           "opp_rank": 27,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 207.1,
-          "avg_pts": 14.8,
+          "season_pts": 213.7,
+          "avg_pts": 14.2,
           "proj_avg": 15.5,
           "pos_rank": 13,
           "pct_owned": 98.7,
@@ -12077,6 +12156,16 @@
               "rec": 6.0,
               "rey": 94.0,
               "retd": 1.0
+            },
+            {
+              "w": 16,
+              "pts": 6.6,
+              "played": true,
+              "tgt": 8.0,
+              "rec": 3.0,
+              "rey": 34.0,
+              "car": 1.0,
+              "ruy": 2.0
             }
           ],
           "current_slot": "RB/WR/TE",
@@ -12094,12 +12183,12 @@
           "week_projected": 13.89,
           "opponent": "DET",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 22.6,
+          "played": 100,
           "opp_rank": 32,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 207.3,
-          "avg_pts": 14.8,
+          "season_pts": 229.9,
+          "avg_pts": 15.3,
           "proj_avg": 14.5,
           "pos_rank": 2,
           "pct_owned": 97.6,
@@ -12226,6 +12315,15 @@
               "tgt": 5.0,
               "rec": 2.0,
               "rey": 20.0
+            },
+            {
+              "w": 16,
+              "pts": 22.6,
+              "played": true,
+              "tgt": 11.0,
+              "rec": 7.0,
+              "rey": 96.0,
+              "retd": 1.0
             }
           ],
           "current_slot": "TE",
@@ -14972,12 +15070,12 @@
           "week_projected": 14.44,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 16.0,
+          "played": 100,
           "opp_rank": 13,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 196.7,
-          "avg_pts": 14.1,
+          "season_pts": 212.7,
+          "avg_pts": 14.2,
           "proj_avg": 12.8,
           "pos_rank": 16,
           "pct_owned": 93.8,
@@ -15111,6 +15209,16 @@
               "tgt": 8.0,
               "rec": 6.0,
               "rey": 78.0
+            },
+            {
+              "w": 16,
+              "pts": 16.0,
+              "played": true,
+              "tgt": 6.0,
+              "rec": 6.0,
+              "rey": 94.0,
+              "car": 1.0,
+              "ruy": 6.0
             }
           ],
           "current_slot": "BE"
@@ -16883,12 +16991,12 @@
           "week_projected": 14.44,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 16.0,
+          "played": 100,
           "opp_rank": 13,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 196.7,
-          "avg_pts": 14.1,
+          "season_pts": 212.7,
+          "avg_pts": 14.2,
           "proj_avg": 12.8,
           "pos_rank": 16,
           "pct_owned": 93.8,
@@ -17022,6 +17130,16 @@
               "tgt": 8.0,
               "rec": 6.0,
               "rey": 78.0
+            },
+            {
+              "w": 16,
+              "pts": 16.0,
+              "played": true,
+              "tgt": 6.0,
+              "rec": 6.0,
+              "rey": 94.0,
+              "car": 1.0,
+              "ruy": 6.0
             }
           ],
           "current_slot": "BE",
@@ -17931,12 +18049,12 @@
           "week_projected": 2.76,
           "opponent": "DET",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 7.0,
+          "played": 100,
           "opp_rank": 1,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 77.0,
-          "avg_pts": 5.5,
+          "season_pts": 84.0,
+          "avg_pts": 5.6,
           "proj_avg": 0.7,
           "pos_rank": 19,
           "pct_owned": 12.0,
@@ -18013,6 +18131,11 @@
             {
               "w": 15,
               "pts": 13.0,
+              "played": true
+            },
+            {
+              "w": 16,
+              "pts": 7.0,
               "played": true
             }
           ],
@@ -21237,12 +21360,12 @@
           "week_projected": 2.76,
           "opponent": "DET",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 7.0,
+          "played": 100,
           "opp_rank": 1,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 77.0,
-          "avg_pts": 5.5,
+          "season_pts": 84.0,
+          "avg_pts": 5.6,
           "proj_avg": 0.7,
           "pos_rank": 19,
           "pct_owned": 12.0,
@@ -21319,6 +21442,11 @@
             {
               "w": 15,
               "pts": 13.0,
+              "played": true
+            },
+            {
+              "w": 16,
+              "pts": 7.0,
               "played": true
             }
           ],
@@ -22555,12 +22683,12 @@
           "week_projected": 9.83,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 5.5,
+          "played": 100,
           "opp_rank": 19,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 136.7,
-          "avg_pts": 9.8,
+          "season_pts": 142.2,
+          "avg_pts": 9.5,
           "proj_avg": 9.7,
           "pos_rank": 10,
           "pct_owned": 94.6,
@@ -22686,6 +22814,14 @@
               "tgt": 8.0,
               "rec": 5.0,
               "rey": 13.0
+            },
+            {
+              "w": 16,
+              "pts": 5.5,
+              "played": true,
+              "tgt": 4.0,
+              "rec": 3.0,
+              "rey": 25.0
             }
           ],
           "current_slot": "TE"
@@ -25308,12 +25444,12 @@
           "week_projected": 9.83,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 5.5,
+          "played": 100,
           "opp_rank": 19,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 136.7,
-          "avg_pts": 9.8,
+          "season_pts": 142.2,
+          "avg_pts": 9.5,
           "proj_avg": 9.7,
           "pos_rank": 10,
           "pct_owned": 94.6,
@@ -25439,6 +25575,14 @@
               "tgt": 8.0,
               "rec": 5.0,
               "rey": 13.0
+            },
+            {
+              "w": 16,
+              "pts": 5.5,
+              "played": true,
+              "tgt": 4.0,
+              "rec": 3.0,
+              "rey": 25.0
             }
           ],
           "current_slot": "TE",
@@ -31170,16 +31314,16 @@
           "week_projected": 9.71,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 4.0,
+          "played": 100,
           "opp_rank": 9,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 129.0,
-          "avg_pts": 9.2,
+          "season_pts": 133.0,
+          "avg_pts": 8.9,
           "proj_avg": 9.1,
           "pos_rank": 12,
-          "pct_owned": 73.9,
-          "pct_started": 64.9,
+          "pct_owned": 74.0,
+          "pct_started": 65.0,
           "bye_weeks": [
             6
           ],
@@ -31252,6 +31396,11 @@
             {
               "w": 15,
               "pts": 11.0,
+              "played": true
+            },
+            {
+              "w": 16,
+              "pts": 4.0,
               "played": true
             }
           ],
@@ -32067,12 +32216,12 @@
           "week_projected": 17.55,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 13.0,
+          "played": 100,
           "opp_rank": 26,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 251.7,
-          "avg_pts": 18.0,
+          "season_pts": 264.7,
+          "avg_pts": 17.6,
           "proj_avg": 8.2,
           "pos_rank": 10,
           "pct_owned": 90.9,
@@ -32218,6 +32367,14 @@
               "ruy": -1.0,
               "att": 26.0,
               "pay": 167.0
+            },
+            {
+              "w": 16,
+              "pts": 13.0,
+              "played": true,
+              "att": 32.0,
+              "pay": 275.0,
+              "patd": 1.0
             }
           ],
           "current_slot": "BE"
@@ -34145,16 +34302,16 @@
           "week_projected": 9.71,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 4.0,
+          "played": 100,
           "opp_rank": 9,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 129.0,
-          "avg_pts": 9.2,
+          "season_pts": 133.0,
+          "avg_pts": 8.9,
           "proj_avg": 9.1,
           "pos_rank": 12,
-          "pct_owned": 73.9,
-          "pct_started": 64.9,
+          "pct_owned": 74.0,
+          "pct_started": 65.0,
           "bye_weeks": [
             6
           ],
@@ -34227,6 +34384,11 @@
             {
               "w": 15,
               "pts": 11.0,
+              "played": true
+            },
+            {
+              "w": 16,
+              "pts": 4.0,
               "played": true
             }
           ],
@@ -34669,12 +34831,12 @@
           "week_projected": 17.55,
           "opponent": "NYG",
           "on_bye": false,
-          "week_pts": 0.0,
-          "played": 0,
+          "week_pts": 13.0,
+          "played": 100,
           "opp_rank": 26,
           "kickoff": "2026-12-29T01:15",
-          "season_pts": 251.7,
-          "avg_pts": 18.0,
+          "season_pts": 264.7,
+          "avg_pts": 17.6,
           "proj_avg": 8.2,
           "pos_rank": 10,
           "pct_owned": 90.9,
@@ -34820,6 +34982,14 @@
               "ruy": -1.0,
               "att": 26.0,
               "pay": 167.0
+            },
+            {
+              "w": 16,
+              "pts": 13.0,
+              "played": true,
+              "att": 32.0,
+              "pay": 275.0,
+              "patd": 1.0
             }
           ],
           "current_slot": "BE"
@@ -35508,11 +35678,11 @@
       "week_projected": 14.69,
       "opponent": "DET",
       "on_bye": false,
-      "week_pts": 0.0,
-      "played": 0,
+      "week_pts": 11.8,
+      "played": 100,
       "opp_rank": 31,
       "kickoff": null,
-      "season_pts": 112.6,
+      "season_pts": 124.4,
       "avg_pts": 11.3,
       "proj_avg": 8.3,
       "pos_rank": 28,
@@ -35635,6 +35805,16 @@
           "ruy": -8.0,
           "att": 18.0,
           "pay": 133.0,
+          "patd": 1.0
+        },
+        {
+          "w": 16,
+          "pts": 11.8,
+          "played": true,
+          "car": 2.0,
+          "ruy": 5.0,
+          "att": 29.0,
+          "pay": 182.0,
           "patd": 1.0
         }
       ]
@@ -41032,7 +41212,7 @@
       "name": "Samaje Perine",
       "position": "RB",
       "nfl_team": "CIN",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "projected": 17.54230848,
       "adp": 170.0,
       "week_projected": 15.97,
@@ -41471,15 +41651,15 @@
       "week_projected": 7.42,
       "opponent": "DET",
       "on_bye": false,
-      "week_pts": 0.0,
-      "played": 0,
+      "week_pts": 6.8,
+      "played": 100,
       "opp_rank": 14,
       "kickoff": null,
-      "season_pts": 47.2,
-      "avg_pts": 5.2,
+      "season_pts": 54.0,
+      "avg_pts": 5.4,
       "proj_avg": 8.6,
       "pos_rank": 67,
-      "pct_owned": 5.9,
+      "pct_owned": 6.0,
       "pct_started": 1.1,
       "bye_weeks": [
         8
@@ -41589,6 +41769,16 @@
           "car": 12.0,
           "ruy": 52.0,
           "rutd": 1.0
+        },
+        {
+          "w": 16,
+          "pts": 6.8,
+          "played": true,
+          "tgt": 3.0,
+          "rec": 2.0,
+          "rey": 14.0,
+          "car": 10.0,
+          "ruy": 34.0
         }
       ]
     },
@@ -43962,15 +44152,15 @@
       "week_projected": 8.14,
       "opponent": "DET",
       "on_bye": false,
-      "week_pts": 0.0,
-      "played": 0,
+      "week_pts": 1.9,
+      "played": 100,
       "opp_rank": 27,
       "kickoff": null,
-      "season_pts": 97.4,
-      "avg_pts": 7.0,
+      "season_pts": 99.3,
+      "avg_pts": 6.6,
       "proj_avg": 7.9,
       "pos_rank": 62,
-      "pct_owned": 29.5,
+      "pct_owned": 29.6,
       "pct_started": 5.2,
       "bye_weeks": [
         8
@@ -44087,6 +44277,14 @@
           "tgt": 2.0,
           "rec": 1.0,
           "rey": 5.0
+        },
+        {
+          "w": 16,
+          "pts": 1.9,
+          "played": true,
+          "tgt": 4.0,
+          "rec": 1.0,
+          "rey": 9.0
         }
       ]
     },
@@ -49417,7 +49615,7 @@
       "opponent": "DET",
       "on_bye": false,
       "week_pts": 0.0,
-      "played": 0,
+      "played": 100,
       "opp_rank": 27,
       "kickoff": null,
       "season_pts": 49.1,
@@ -49538,6 +49736,11 @@
         },
         {
           "w": 15,
+          "pts": 0.0,
+          "played": false
+        },
+        {
+          "w": 16,
           "pts": 0.0,
           "played": false
         }
@@ -50216,12 +50419,12 @@
       "week_projected": 7.05,
       "opponent": "NYG",
       "on_bye": false,
-      "week_pts": 0.0,
-      "played": 0,
+      "week_pts": 7.0,
+      "played": 100,
       "opp_rank": 22,
       "kickoff": null,
-      "season_pts": 90.0,
-      "avg_pts": 6.4,
+      "season_pts": 97.0,
+      "avg_pts": 6.5,
       "proj_avg": 0.7,
       "pos_rank": 13,
       "pct_owned": 59.6,
@@ -50298,6 +50501,11 @@
         {
           "w": 15,
           "pts": 19.0,
+          "played": true
+        },
+        {
+          "w": 16,
+          "pts": 7.0,
           "played": true
         }
       ]
@@ -52001,17 +52209,17 @@
       "home": 3,
       "away": 6,
       "home_score": 131.2,
-      "away_score": 72.2,
+      "away_score": 125.8,
       "home_proj": 131.2,
-      "away_proj": 127.6,
+      "away_proj": 125.8,
       "playoff": true
     },
     {
       "home": 2,
       "away": 10,
-      "home_score": 60.3,
+      "home_score": 65.8,
       "away_score": 128.5,
-      "home_proj": 70.2,
+      "home_proj": 65.8,
       "away_proj": 128.5,
       "playoff": true
     },
@@ -52019,9 +52227,9 @@
       "home": 1,
       "away": 4,
       "home_score": 197.9,
-      "away_score": 232.0,
+      "away_score": 236.0,
       "home_proj": 197.9,
-      "away_proj": 241.8,
+      "away_proj": 236.0,
       "playoff": true
     }
   ],
@@ -52675,5 +52883,5 @@
     }
   ],
   "extras_ok": true,
-  "pulled_at": "2026-12-28T22:37:43+00:00"
+  "pulled_at": "2026-12-29T04:43:19+00:00"
 }
