@@ -1,13 +1,76 @@
 {
-  "fetched_at": "2026-12-29T04:42:25+00:00",
+  "fetched_at": "2026-12-29T20:05:04+00:00",
   "items": [
     {
-      "headline": "Lions hold off Giants, as Detroit defense fuels fourth straight win",
-      "body": "The Lions set up a huge NFC North showdown with the Bears next week, while the Giants suffered their third loss in their past four games.",
-      "published": "2026-12-29T04:41:59Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants",
+      "headline": "2026 expected fantasy points against (xFPA) by position",
+      "body": "Measuring the best defenses against specific positions by using expected points vs. actual fantasy production.",
+      "published": "2026-12-29T20:01:48Z",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/49869463/2026-fantasy-football-expected-points-xfpa-position-qb-rb-wr-te",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Expected fantasy points (xFP): 2026 leaderboard for TEs",
+      "body": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "published": "2026-12-29T20:00:06Z",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/49869668/2026-fantasy-football-expected-fantasy-points-xfp-te",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Expected fantasy points (xFP): 2026 leaderboard for WRs",
+      "body": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "published": "2026-12-29T19:59:04Z",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/49869659/fantasy-football-2026-expected-fantasy-points-xfp-wr",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Expected fantasy points (xFP): 2026 leaderboard for QBs",
+      "body": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "published": "2026-12-29T19:57:45Z",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/49869566/2026-fantasy-football-expected-fantasy-points-xfp-qb",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Expected fantasy points (xFP): 2026 leaderboard for RBs",
+      "body": "xFP focuses solely on opportunity. Here are the leaders for 2026.",
+      "published": "2026-12-29T19:55:41Z",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/49869631/2026-fantasy-football-expected-fantasy-points-xfp-rb",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "NFL expected touchdown (xTD) leaderboard for 2026",
+      "body": "Opportunity-adjusted TD leaders tell you not only who's scoring but who's getting the opportunities to score.",
+      "published": "2026-12-29T19:54:17Z",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/49869194/2026-fantasy-football-rankings-nfl-expected-td-opportunity-xtd",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings",
+      "body": "Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
+      "published": "2026-12-29T19:25:40Z",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Chiefs sign S Justin Reid to practice squad, reuniting with 2-time SB winner",
+      "body": "The Chiefs are signing Justin Reid to their practice squad, reuniting with the veteran safety who was part of two Super Bowl wins in Kansas City.",
+      "published": "2026-12-29T19:48:55Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50911893/chiefs-bring-back-s-justin-reid-add-veteran-practice-squad",
       "espn_athlete_ids": [
-        152836
+        184587
       ],
       "athlete_names": [
         null
@@ -15,18 +78,39 @@
       "source": "ESPN"
     },
     {
-      "headline": "Lions fend off Giants for wild win on MNF",
-      "body": "Lions fend off Giants for wild win on MNF",
-      "published": "2026-12-29T04:34:18Z",
-      "url": "https://www.espn.com/video/clip/_/id/50906673/lions-fend-giants-wild-win-mnf",
+      "headline": "Eli Manning among 3 to not return to final voting round for Hall of Fame",
+      "body": "Former Giants QB Eli Manning was among the most notable players to not make it to the final round of voting for the Pro Football Hall of Fame's Class of 2027.",
+      "published": "2026-12-29T19:30:15Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50911695/eli-manning-3-not-return-hall-fame-final-vote",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Draymond Green latest among athletes to suit up far from where they became stars",
+      "body": "Draymond Green wearing a uniform other than the Warriors' doesn't feel quite right. It wouldn't be the first time.",
+      "published": "2026-12-29T19:44:49Z",
+      "url": "https://www.espn.com/nfl/story/_/id/28925920/nba-nhl-nfl-wnba-stars-left-iconic-teams",
       "espn_athlete_ids": [
-        438406,
-        493077,
-        167206,
-        152836,
-        529999
+        2360,
+        67060,
+        4353,
+        4562,
+        5981,
+        103823,
+        17303,
+        106453,
+        92022,
+        117636,
+        106466
       ],
       "athlete_names": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
         null,
         null,
         null,
@@ -36,28 +120,56 @@
       "source": "ESPN"
     },
     {
-      "headline": "Gibbs scores 2 TDs, helps Lions hold on for 17-10 win over Giants to set up matchup with Bears",
-      "body": "\u2014 Jahmyr Gibbs ran for 94 yards and scored two touchdowns, helping the Detroit Lions build a lead that was large enough for them to hold on for a 17-10 win over the ",
-      "published": "2026-12-29T04:32:32Z",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873155",
+      "headline": "Why Cardinals firing GM Monti Ossenfort felt 'inevitable' to Pat McAfee",
+      "body": "Why Cardinals firing GM Monti Ossenfort felt 'inevitable' to Pat McAfee",
+      "published": "2026-12-29T18:55:06Z",
+      "url": "https://www.espn.com/video/clip/_/id/50911521/why-cardinals-firing-gm-monti-ossenfort-felt-inevitable-pat-mcafee",
+      "espn_athlete_ids": [
+        64593
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Why the Raiders' glaring WR struggles is cause for concern this season",
+      "body": "The Raiders' glaring wide receiver struggles are at the top of the franchises' to-do list this offseason.",
+      "published": "2026-12-29T18:30:49Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50910993/las-vegas-raiders-wide-receiver-struggles-mendoza",
+      "espn_athlete_ids": [
+        542097,
+        529642
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons",
+      "body": "The Cardinals have fired general manager Monti Ossenfort, the team announced Tuesday.",
+      "published": "2026-12-29T19:09:54Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50911343/cardinals-fire-gm-monti-ossenfort-four-seasons",
       "espn_athlete_ids": [],
       "athlete_names": [],
       "source": "ESPN"
     },
     {
-      "headline": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
-      "body": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-      "published": "2026-12-29T04:31:58Z",
-      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "headline": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
+      "body": "It's possible all 14 playoff spots could be secured in Week 17, as well as the 1-seeds in both conferences. Here's how it could all happen.",
+      "published": "2026-12-29T19:19:07Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17",
       "espn_athlete_ids": [],
       "athlete_names": [],
       "source": "ESPN"
     },
     {
-      "headline": "Lions safety Brian Branch exits with concussion, back injury",
-      "body": "Brian Branch was taken to a nearby hospital for further evaluation of his back, ESPN's Lisa Salters reported.",
-      "published": "2026-12-29T04:35:51Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50906457/lions-safety-brian-branch-exits-concussion-back-injury",
+      "headline": "Lions safety Branch 'doing good' after collision vs. Giants",
+      "body": "Lions safety Brian Branch is 'doing good' after a collision that necessitated a trip to the hospital during Monday night's 17-10 win over the Giants, a source told ESPN's Jeremy Fowler.",
+      "published": "2026-12-29T18:28:30Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50910974/lions-safety-branch-doing-good-collision-vs-giants",
       "espn_athlete_ids": [
         445431
       ],
@@ -67,12 +179,12 @@
       "source": "ESPN"
     },
     {
-      "headline": "Lions mascot 'Roary' gifts Scott Van Pelt a matching wig",
-      "body": "Lions mascot 'Roary' gifts Scott Van Pelt a matching wig",
-      "published": "2026-12-29T04:10:49Z",
-      "url": "https://www.espn.com/video/clip/_/id/50906420/lions-mascot-roary-gifts-scott-van-pelt-matching-wig",
+      "headline": "Can the Giants stay afloat with J.J. McCarthy injured?",
+      "body": "Can the Giants stay afloat with J.J. McCarthy injured?",
+      "published": "2026-12-29T17:20:37Z",
+      "url": "https://www.espn.com/video/clip/_/id/50910766/can-giants-stay-afloat-jj-mccarthy-injured",
       "espn_athlete_ids": [
-        64593
+        493077
       ],
       "athlete_names": [
         null
@@ -80,12 +192,33 @@
       "source": "ESPN"
     },
     {
-      "headline": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts",
-      "body": "Before throwing four touchdowns against the Colts, the Bengals' quarterback had to navigate an unexpected pregame obstacle.",
-      "published": "2026-12-29T02:33:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts",
+      "headline": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
+      "body": "First-time eligibles Ben Roethlisberger, Adrian Peterson, Rob Gronkowski and Richard Sherman are among the 13 ex-players in the running for the HOF's 2027 class.",
+      "published": "2026-12-29T17:47:57Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists",
       "espn_athlete_ids": [
-        435000
+        14070,
+        28747,
+        1799,
+        74059,
+        92502
+      ],
+      "athlete_names": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
+      "body": "Tennessee All-America DT Xavier Gilliam, the top interior defensive lineman in college football, will declare for the NFL draft, reports ESPN's Adam Schefter and Pete Thamel.",
+      "published": "2026-12-29T16:58:55Z",
+      "url": "https://www.espn.com/college-football/story/_/id/50910559/vols-gilliam-espn-top-ranked-dt-declare-nfl-draft",
+      "espn_athlete_ids": [
+        670335
       ],
       "athlete_names": [
         null
@@ -93,13 +226,13 @@
       "source": "ESPN"
     },
     {
-      "headline": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
-      "body": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both sustained torn ACLs in Week 16.",
-      "published": "2026-12-29T03:45:08Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
+      "headline": "Sources: Giants QB J.J. McCarthy has fractured thumb, could require surgery",
+      "body": "Giants QB J.J. McCarthy has a fractured right thumb and could require surgery, sources told ESPN and NFL Network.",
+      "published": "2026-12-29T19:22:01Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
       "espn_athlete_ids": [
-        605350,
-        489555
+        493077,
+        138777
       ],
       "athlete_names": [
         null,
@@ -108,26 +241,13 @@
       "source": "ESPN"
     },
     {
-      "headline": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years",
-      "body": "Baltimore Ravens running back Derrick Henry confidently pushed back against questions that he's declining at the age of 32.",
-      "published": "2026-12-29T02:08:21Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50905118/baltimore-ravens-derrick-henry-worst-season-9-years",
+      "headline": "Chris Olave vs. Parker Washington: Yates and Clay debate the WRs",
+      "body": "Chris Olave vs. Parker Washington: Yates and Clay debate the WRs",
+      "published": "2026-12-29T16:57:53Z",
+      "url": "https://www.espn.com/video/clip/_/id/50910486/yates-clay-debate-wrs",
       "espn_athlete_ids": [
-        152901
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Jason McCourty makes 'Super Catch' to send Lions fan to Super Bowl",
-      "body": "Jason McCourty makes 'Super Catch' to send Lions fan to Super Bowl",
-      "published": "2026-12-29T01:02:03Z",
-      "url": "https://www.espn.com/video/clip/_/id/50905187/jason-mccourty-makes-super-catch-send-lions-fan-super-bowl",
-      "espn_athlete_ids": [
-        63176,
-        64593
+        529389,
+        446697
       ],
       "athlete_names": [
         null,
@@ -136,19 +256,123 @@
       "source": "ESPN"
     },
     {
-      "headline": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
-      "body": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-29T00:22:52Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "headline": "Clay, Yates debate Travis Etienne Jr. vs. Bhayshul Tuten",
+      "body": "Clay, Yates debate Travis Etienne Jr. vs. Bhayshul Tuten  ",
+      "published": "2026-12-29T16:52:01Z",
+      "url": "https://www.espn.com/video/clip/_/id/50910482/clay-yates-debate-travis-etienne-jr-vs-bhayshul-tuten",
+      "espn_athlete_ids": [
+        470107,
+        499240
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Clay, Yates debate whether Jared Goff or Bo Nix will have a better Week 17",
+      "body": "Clay, Yates debate whether Jared Goff or Bo Nix will have a better Week 17",
+      "published": "2026-12-29T17:05:47Z",
+      "url": "https://www.espn.com/video/clip/_/id/50910457/clay-yates-debate-whether-jared-goff-bo-nix-better-week-17",
+      "espn_athlete_ids": [
+        152836,
+        549664
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Jeff Saturday gives the Lions the edge over the Bears",
+      "body": "Jeff Saturday gives the Lions the edge over the Bears ",
+      "published": "2026-12-29T16:35:03Z",
+      "url": "https://www.espn.com/video/clip/_/id/50910336/jeff-saturday-gives-lions-edge-bears",
       "espn_athlete_ids": [],
       "athlete_names": [],
       "source": "ESPN"
     },
     {
-      "headline": "Lions WR Amon-Ra St. Brown active for MNF despite broken rib",
-      "body": "Lions wide receiver Amon-Ra St. Brown will play through a broken rib in Monday night's game against the Giants.",
-      "published": "2026-12-28T23:59:35Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib",
+      "headline": "Are the 49ers still the team to beat in the NFL?",
+      "body": "Are the 49ers still the team to beat in the NFL? ",
+      "published": "2026-12-29T16:23:58Z",
+      "url": "https://www.espn.com/video/clip/_/id/50910129/are-49ers-team-beat-nfl",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Field Yates lays out concerning stats for Ja'Marr Chase and Tee Higgins",
+      "body": "Field Yates lays out concerning stats for Ja'Marr Chase and Tee Higgins",
+      "published": "2026-12-29T16:51:43Z",
+      "url": "https://www.espn.com/video/clip/_/id/50910128/field-yates-lays-concerning-stats-jamarr-chase-tee-higgins",
+      "espn_athlete_ids": [
+        470095,
+        435157
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Lions' Isaac TeSlaa inactive for MNF due to rules violation",
+      "body": "Isaac TeSlaa was inactive for the Lions' \"Monday Night Football\" win over the Giants because of a violation of team rules, coach Dan Campbell said.",
+      "published": "2026-12-29T15:30:55Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50909920/lions-isaac-teslaa-inactive-mnf-due-rules-violation",
+      "espn_athlete_ids": [
+        605209
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Jeff Saturday: These Steelers are 'not a professionally run organization'",
+      "body": "Jeff Saturday: These Steelers are 'not a professionally run organization'",
+      "published": "2026-12-29T16:23:12Z",
+      "url": "https://www.espn.com/video/clip/_/id/50909762/steelers-not-professionally-run-organization",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Lions' Jahmyr Gibbs suffers hip contusion late in MNF win",
+      "body": "Lions running back Jahmyr Gibbs suffered a hip contusion late in Monday night's win over the Giants.",
+      "published": "2026-12-29T14:15:36Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win",
+      "espn_athlete_ids": [
+        438406
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Giants' Cam Skattebo downplays MNF sideline exchange with John Harbaugh",
+      "body": "Giants RB Cam Skattebo dismissed his sideline interaction with John Harbaugh as \"nothing too crazy,\" saying the moment was a \"player-coach\" exchange.",
+      "published": "2026-12-29T18:17:47Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange",
+      "espn_athlete_ids": [
+        450385,
+        209614
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Amon-Ra St. Brown talks about playing through a broken rib in Lions' win",
+      "body": "Amon-Ra St. Brown talks about playing through a broken rib in Lions' win ",
+      "published": "2026-12-29T14:10:24Z",
+      "url": "https://www.espn.com/video/clip/_/id/50909557/amon-ra-st-brown-talks-playing-broken-rib-lions-win",
       "espn_athlete_ids": [
         470832
       ],
@@ -158,21 +382,12 @@
       "source": "ESPN"
     },
     {
-      "headline": "As Cowboys, Jones mull offseason changes, Schottenheimer keeps focus on field",
-      "body": "With a 12-19-1 mark in two seasons, Brian Schottenheimer understands the speculation about his status as coach of the Cowboys, telling reporters Monday it's \"all part of the business. My focus is on getting ready to beat the Giants\" in Dallas' next game.",
-      "published": "2026-12-28T23:50:52Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50904377/amid-talk-change-schottenheimer-focused-next-game",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Cardinals sticking with QB Carson Beck despite 3 INTs vs. Saints",
-      "body": "The Cardinals will stick with rookie quarterback Carson Beck this week against the Raiders, coach Mike LaFleur said Monday.",
-      "published": "2026-12-28T22:32:45Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50904035/cardinals-qb-carson-beck-start-week-vs-raiders",
+      "headline": "How concerning is J.J. McCarthy's thumb injury?",
+      "body": "How concerning is J.J. McCarthy's thumb injury?",
+      "published": "2026-12-29T13:29:00Z",
+      "url": "https://www.espn.com/video/clip/_/id/50909475/how-concerning-jj-mccarthy-thumb-injury",
       "espn_athlete_ids": [
-        439276
+        493077
       ],
       "athlete_names": [
         null
@@ -180,391 +395,29 @@
       "source": "ESPN"
     },
     {
-      "headline": "Mike McCarthy not giving up playcalling: In 'best interest' of Steelers",
-      "body": "Mike McCarthy says he plans to continue calling the Steelers' offensive plays because he \"feel[s] it's in the best interest of the team.\"",
-      "published": "2026-12-29T00:17:35Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50904028/mike-mccarthy-says-continue-steelers-playcaller",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Sources: Packers LB Franklin expected to be fined, not suspended for Monangai play",
-      "body": "Packers LB Zaire Franklin is expected to be fined, not suspended for his post-tackle actions that resulted in a knee injury for Bears RB Kyle Monangai, sources tell ESPN.",
-      "published": "2026-12-28T23:57:42Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50904019/packers-not-expecting-franklin-suspension-monangai-injury",
+      "headline": "Seven things Solak thinks for NFL Week 17: Takes on Bowers, Chiefs, Simmons, more",
+      "body": "Let's kick off Week 17 with takes on impressive seasons from Brock Bowers and Jeffery Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return.",
+      "published": "2026-12-29T16:02:37Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears",
       "espn_athlete_ids": [
-        184997,
-        451602
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Broncos' Payton: Officials had 'all the angles' on critical replay",
-      "body": "Broncos coach Sean Payton said Monday that he believes \"all the angles'' were available to the officiating crew reviewing the play when receiver Pat Bryant fumbled in the closing seconds of the Christmas Day loss to the Bills.",
-      "published": "2026-12-28T22:29:23Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50903461/broncos-payton-says-officials-had-all-angles-critical-replay",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Sirianni regrets not giving Ertz chance to set Eagles' receptions mark Thursday",
-      "body": "Eagles coach Nick Sirianni expressed regret about not giving tight end Zach Ertz an opportunity to break the franchise mark for receptions in the home finale.",
-      "published": "2026-12-28T21:59:13Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50903446/sirianni-regrets-not-giving-ertz-chance-set-receptions-mark",
-      "espn_athlete_ids": [
-        115507
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Raiders starting center Tyler Linderbaum needs season-ending bicep surgery",
-      "body": "Raiders starting center Tyler Linderbaum will undergo season-ending bicep surgery and be placed on injured reserve.",
-      "published": "2026-12-28T21:19:22Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50903148/raiders-tyler-linderbaum-needs-season-ending-bicep-surgery",
-      "espn_athlete_ids": [
-        529396
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Colts' Charvarius Ward plans to play in '27 a year after considering retirement",
-      "body": "Colts cornerback Charvarius Ward said he's all-in on playing in 2027 one year after seriously contemplating retirement.",
-      "published": "2026-12-28T21:12:56Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50903120/colts-charvarius-ward-sure-plans-play-2027",
-      "espn_athlete_ids": [
-        185001
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "New York Jets head coach Aaron Glenn makes waves with replay flag toss technique",
-      "body": "Glenn and the Jets are having fun on the sidelines after winning four of their past five games.",
-      "published": "2026-12-28T20:43:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50902933/aaron-glenn-new-york-jets-challenge-flag-toss-viral",
-      "espn_athlete_ids": [
-        3054
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
-      "body": "With a banged-up receiving corps, the Commanders signed veteran Jauan Jennings to the practice squad Monday.",
-      "published": "2026-12-28T20:52:42Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50902991/commanders-sign-wr-jauan-jennings-practice-squad",
-      "espn_athlete_ids": [
-        435292
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Panthers get 'great news' on OL Damien Lewis' knee injury, says Dave Canales",
-      "body": "Panthers coach Dave Canales says the team got \"great news\" on left guard Damien Lewis' knee injury suffered in Sunday's road win over the Steelers.",
-      "published": "2026-12-28T20:03:24Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50902545/panthers-get-great-news-ol-damien-lewis-knee-injury",
-      "espn_athlete_ids": [
-        435168
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Sources: Dolphins QB Malik Willis to have season-ending core muscle surgery",
-      "body": "Dolphins quarterback Malik Willis will have season-ending core muscle surgery, sources told NFL Network's Ian Rapoport.",
-      "published": "2026-12-28T22:16:20Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Schefter: Drake Maye has a chance to return in Week 18",
-      "body": "Schefter: Drake Maye has a chance to return in Week 18",
-      "published": "2026-12-28T18:39:34Z",
-      "url": "https://www.espn.com/video/clip/_/id/50902321/drake-maye-chance-return-week-18",
-      "espn_athlete_ids": [
-        490129
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Rams WR Davante Adams not expected to play Sunday vs. Bucs, Sean McVay says",
-      "body": "Rams wide receiver Davante Adams is not expected to play in Week 17 against the Buccaneers, coach Sean McVay said Monday.",
-      "published": "2026-12-28T18:23:32Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50902206/rams-davante-adams-not-expected-play-sunday-sean-mcvay",
-      "espn_athlete_ids": [
-        126492
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
-      "body": "Patriots coach Mike Vrabel said QB Drake Maye will not practice this week, indicating he's out Sunday against the Denver Broncos.",
-      "published": "2026-12-28T19:10:15Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
-      "espn_athlete_ids": [
+        379823,
+        489617,
         490129,
-        227632
+        606130
       ],
       "athlete_names": [
+        null,
+        null,
         null,
         null
       ],
       "source": "ESPN"
     },
     {
-      "headline": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
-      "body": "Geno Smith, who injured his left knee against the Patriots, will start Sunday against the Vikings \"if he's ready to go,\" coach Aaron Glenn said Monday.",
-      "published": "2026-12-29T00:00:33Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50901961/geno-smith-jets-clear-cut-qb1-healthy-aaron-glen-says",
-      "espn_athlete_ids": [
-        115570,
-        537689
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Jared Goff shares what impresses him most about Jahmyr Gibbs",
-      "body": "Jared Goff shares what impresses him most about Jahmyr Gibbs",
-      "published": "2026-12-29T00:08:19Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901878/jared-goff-shares-impresses-most-jahmyr-gibbs",
-      "espn_athlete_ids": [
-        152836
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Early bets for Week 17: 3 totals and 1 spread to take now",
-      "body": "Which Week 17 lines offered immediate value once odds came out? Here are the games we're jumping on now.",
-      "published": "2026-12-28T17:33:06Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50900891/nfl-week-17-betting-odds-props-early-picks-predictions",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Parker Washington's Week 16 fantasy recap",
-      "body": "Parker Washington's Week 16 fantasy recap ",
-      "published": "2026-12-28T16:46:57Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901624/parker-washington-week-16-fantasy-recap",
-      "espn_athlete_ids": [
-        446697
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Sources: Eagles LB Jeremiah Trotter Jr. has torn ACL",
-      "body": "Eagles LB Jeremiah Trotter Jr. suffered a torn ACL, sources told NFL Network's Mike Garafolo. Trotter was injured in Thursday's loss to the Texans.",
-      "published": "2026-12-28T19:40:12Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50901583/eagles-lb-jeremiah-trotter-jr-torn-acl-sources-say",
-      "espn_athlete_ids": [
-        489555
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Michael Irvin: Nobody's beating Josh Allen and the Bills",
-      "body": "Michael Irvin: Nobody's beating Josh Allen and the Bills",
-      "published": "2026-12-28T16:43:40Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901559/beating-josh-allen-bills",
-      "espn_athlete_ids": [
-        184455
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Nico Collins' Week 16 fantasy recap",
-      "body": "Nico Collins' Week 16 fantasy recap",
-      "published": "2026-12-28T16:32:58Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901461/nico-collins-week-16-fantasy-recap",
-      "espn_athlete_ids": [
-        470174
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Christian McCaffrey's Week 16 fantasy recap",
-      "body": "Christian McCaffrey's Week 16 fantasy recap",
-      "published": "2026-12-28T16:37:23Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901333/christian-mccaffrey-week-16-fantasy-recap",
-      "espn_athlete_ids": [
-        166874
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Field Yates: Spencer Rattler is a legitimate fantasy starter in Week 17",
-      "body": "Field Yates: Spencer Rattler is a legitimate fantasy starter in Week 17",
-      "published": "2026-12-28T17:36:23Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901276/spencer-rattler-legitimate-fantasy-starter-week-17",
-      "espn_athlete_ids": [
-        391634
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Mike Clay: Pat Bryant is a superstar in fantasy",
-      "body": "Mike Clay: Pat Bryant is a superstar in fantasy",
-      "published": "2026-12-28T21:45:11Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901237/pat-bryant-superstar-fantasy",
-      "espn_athlete_ids": [
-        489632
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Dan Orlovsky: Packers firing Matt LaFleur would be stupid",
-      "body": "Dan Orlovsky: Packers firing Matt LaFleur would be stupid",
-      "published": "2026-12-28T16:31:53Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901198/packers-firing-matt-lafleur-stupid",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "George Pickens' Week 16 fantasy recap",
-      "body": "George Pickens' Week 16 fantasy recap",
-      "published": "2026-12-28T15:57:39Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901131/george-pickens-week-16-fantasy-recap",
-      "espn_athlete_ids": [
-        529504
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Browns lose starting DT Maliek Collins to season-ending torn Achilles",
-      "body": "Browns defensive tackle Maliek Collins tore his Achilles in Sunday's loss to the Ravens and will miss the remainder of the season.",
-      "published": "2026-12-28T19:07:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50901107/browns-lose-dt-maliek-collins-torn-achilles",
-      "espn_athlete_ids": [
-        152935
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Rex gets pure joy out of Jets' shutout of Patriots at Bruschi's expense",
-      "body": "Rex gets pure joy out of Jets' shutout of Patriots at Bruschi's expense",
-      "published": "2026-12-28T15:42:02Z",
-      "url": "https://www.espn.com/video/clip/_/id/50901090/rex-gets-pure-joy-jets-shutout-patriots-bruschi-expense",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Jaxon Smith-Njigba's Week 16 fantasy recap",
-      "body": "Jaxon Smith-Njigba's Week 16 fantasy recap",
-      "published": "2026-12-28T15:28:06Z",
-      "url": "https://www.espn.com/video/clip/_/id/50900973/jaxon-smith-njigba-week-16-fantasy-recap",
-      "espn_athlete_ids": [
-        438528
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Mad Dog: Chiefs showed they still have a puncher's chance in the AFC",
-      "body": "Mad Dog: Chiefs showed they still have a puncher's chance in the AFC",
-      "published": "2026-12-28T15:43:26Z",
-      "url": "https://www.espn.com/video/clip/_/id/50900971/chiefs-showed-a-puncher-chance-afc",
-      "espn_athlete_ids": [
-        166867
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Giants vs. Lions: Where to watch 'Monday Night Football'",
-      "body": "Here's what to know about the Week 16 matchup.",
-      "published": "2026-12-28T14:52:11Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50900671/giants-vs-lions-watch-monday-night-football-week-16",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Is there a chance Dak Prescott leaves the Cowboys this offseason?",
-      "body": "Is there a chance Dak Prescott leaves the Cowboys this offseason? ",
-      "published": "2026-12-28T14:39:10Z",
-      "url": "https://www.espn.com/video/clip/_/id/50900521/is-there-chance-dak-prescott-leaves-cowboys-offseason",
-      "espn_athlete_ids": [
-        153118
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Did Kyle Shanahan mismanage 49ers in loss to Chiefs?",
-      "body": "Did Kyle Shanahan mismanage 49ers in loss to Chiefs?",
-      "published": "2026-12-28T14:28:10Z",
-      "url": "https://www.espn.com/video/clip/_/id/50900510/did-kyle-shanahan-mismanage-49ers-loss-chiefs",
+      "headline": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
+      "body": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "published": "2026-12-29T11:42:15Z",
+      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
       "espn_athlete_ids": [],
       "athlete_names": [],
       "source": "ESPN"
@@ -1155,7 +1008,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "Justice Hill (RB, BAL) is the hot add -- 53,784 pickups in 24h",
+      "headline": "Justice Hill (RB, BAL) is the hot add -- 105,012 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -1168,7 +1021,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Samaje Perine (RB, CIN) is the hot add -- 29,896 pickups in 24h",
+      "headline": "Samaje Perine (RB, CIN) is the hot add -- 35,376 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
