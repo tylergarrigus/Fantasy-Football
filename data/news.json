@@ -1,6 +1,84 @@
 {
-  "fetched_at": "2027-01-01T19:57:37+00:00",
+  "fetched_at": "2027-01-02T03:32:34+00:00",
   "items": [
+    {
+      "headline": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+      "body": "The San Francisco 49ers will be without four key offensive players -- running back Christian McCaffrey (kidney), receivers Mike Evans (Achilles) and Deebo Samuel (shoulder), and guard Dominick Puni (knee) -- on Sunday against the Philadelphia Eagles.",
+      "published": "2027-01-02T01:20:42Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+      "espn_athlete_ids": [
+        166874,
+        126377
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Seahawks' Zach Charbonnet set to return vs. Panthers",
+      "body": "Seattle Seahawks running back Zach Charbonnet is set to return Sunday against the Carolina Panthers after missing last week's game with a concussion.",
+      "published": "2027-01-01T23:25:12Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50940991/seahawks-zach-charbonnet-set-return-vs-panthers",
+      "espn_athlete_ids": [
+        395438
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
+      "body": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",
+      "published": "2027-01-02T01:46:21Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
+      "espn_athlete_ids": [
+        391294
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve",
+      "body": "The Giants claimed quarterback Carson Wentz off waivers Friday and sent J.J. McCarthy to IR, meaning he must miss at least four games.",
+      "published": "2027-01-01T22:22:42Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+      "espn_athlete_ids": [
+        152816,
+        493077
+      ],
+      "athlete_names": [
+        null,
+        null
+      ],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Seahawks hoping to ride their end-of-season hot streak into the playoffs",
+      "body": "Seattle has a 14-game win streak in the months of December, January and February dating to 2024.",
+      "published": "2027-01-01T21:00:01Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50938679/seattle-seahawks-playoffs-week-17-carolina-panthers",
+      "espn_athlete_ids": [],
+      "athlete_names": [],
+      "source": "ESPN"
+    },
+    {
+      "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+      "body": "Rams defensive star Myles Garrett will not play Sunday against the Buccaneers, coach Sean McVay announced Friday.",
+      "published": "2027-01-01T20:29:24Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs",
+      "espn_athlete_ids": [
+        166841
+      ],
+      "athlete_names": [
+        null
+      ],
+      "source": "ESPN"
+    },
     {
       "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
       "body": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
@@ -13,7 +91,7 @@
     {
       "headline": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
       "body": "The Bills will be without DJ Moore and Dawson Knox against the Dolphins.",
-      "published": "2027-01-01T19:13:37Z",
+      "published": "2027-01-01T21:09:09Z",
       "url": "https://www.espn.com/nfl/story/_/id/50939377/bills-pass-game-doubt-no-1-seed-reach",
       "espn_athlete_ids": [
         184495,
@@ -28,14 +106,18 @@
       "source": "ESPN"
     },
     {
-      "headline": "Lions RB Jahmyr Gibbs (ankle) 'good to go' vs. Bears, coach Dan Campbell says",
-      "body": "Lions star RB Jahmyr Gibbs, who has been dealing with an ankle issue, is officially \"good to go\" for Sunday's clash with the Bears, coach Dan Campbell says.",
-      "published": "2027-01-01T18:59:37Z",
+      "headline": "Lions RB Gibbs will play, safeties Branch, Joseph ruled out vs. Bears",
+      "body": "Lions star RB Jahmyr Gibbs will play Sunday against the Bears, but starting safeties Brian Branch and Kerby Joseph have been ruled out for the NFC North clash.",
+      "published": "2027-01-01T22:05:30Z",
       "url": "https://www.espn.com/nfl/story/_/id/50939357/lions-rb-jahmyr-gibbs-good-go-vs-bears-says-campbell",
       "espn_athlete_ids": [
-        438406
+        438406,
+        445431,
+        529561
       ],
       "athlete_names": [
+        null,
+        null,
         null
       ],
       "source": "ESPN"
@@ -109,7 +191,7 @@
     {
       "headline": "WR CeeDee Lamb not expected to clear protocol ahead of Giants game, coach says",
       "body": "Cowboys wide receiver CeeDee Lamb isn't expected to clear the concussion protocol in time to play against the Giants, coach Brian Schottenheimer told reporters.",
-      "published": "2027-01-01T17:54:01Z",
+      "published": "2027-01-01T21:23:56Z",
       "url": "https://www.espn.com/nfl/story/_/id/50938742/wr-ceedee-lamb-not-expected-clear-concussion-protocol",
       "espn_athlete_ids": [
         435005
@@ -413,93 +495,6 @@
       "source": "ESPN"
     },
     {
-      "headline": "Packers don't know whether they'll remain in playoff hunt when they host Texans on Monday night",
-      "body": "\u2014 As they prepare for their Monday night matchup with the Houston Texans, the Green Bay Packers still have a remote chance of reaching the playoffs.",
-      "published": "2026-12-31T22:29:33Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873171",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Panthers' Chuba Hubbard unfazed by Pro Bowl snub, happy to use it as motivation",
-      "body": "Pro Bowl snub Chuba Hubbard said Thursday he wasn't fazed by the voting results.",
-      "published": "2026-12-31T23:12:11Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50932646/panthers-chuba-hubbard-unfazed-pro-bowl-snub",
-      "espn_athlete_ids": [
-        470498
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Packers' Franklin hasn't heard from Monangai since reaching out",
-      "body": "Zaire Franklin said he reached out to Kyle Monangai shortly after last Friday's game to offer his best wishes and to explain his point of view on the highly scrutinized play where he grabbed the running back's leg.",
-      "published": "2026-12-31T23:22:03Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
-      "espn_athlete_ids": [
-        184997,
-        451602
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Falcons' Za'Darius Smith on scraps with James Pearce Jr.: In his words",
-      "body": "The Falcons released Pearce, a former first-round pick, after incidents with Smith. Here is how Smith described what happened.",
-      "published": "2026-12-31T23:24:17Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50932048/falcons-james-pearce-zadarius-smith-fights",
-      "espn_athlete_ids": [
-        139107,
-        537502
-      ],
-      "athlete_names": [
-        null,
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Cowboys' George Pickens says punctuality questions to be kept in-house",
-      "body": "George Pickens appreciates the support from Dak Prescott and Jerry Jones. But when asked about his relationship with Brian Schottenheimer, he said, \"Next question.\"",
-      "published": "2027-01-01T18:09:59Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
-      "espn_athlete_ids": [
-        529504
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Fernando Mendoza vs. Carson Beck reaches the NFL stage when the Raiders face the Cardinals",
-      "body": "\u2014 Thanks to his performance over the past few months, Fernando Mendoza certainly looks like he'll be the quarterback for the Las Vegas Raiders for a long time.",
-      "published": "2026-12-31T21:43:34Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873168",
-      "espn_athlete_ids": [],
-      "athlete_names": [],
-      "source": "ESPN"
-    },
-    {
-      "headline": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
-      "body": "For the first time this season, the Chiefs will be without receiver Xavier Worthy, who was listed Thursday as out for Saturday's game against the Los Angeles Chargers.",
-      "published": "2026-12-31T21:40:48Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
-      "espn_athlete_ids": [
-        497669
-      ],
-      "athlete_names": [
-        null
-      ],
-      "source": "ESPN"
-    },
-    {
       "headline": "CeeDee Lamb (WR, DAL) listed Doubtful",
       "body": "Concussion",
       "published": null,
@@ -630,6 +625,19 @@
       "source": "Sleeper injury report"
     },
     {
+      "headline": "Deebo Samuel Sr. (WR, SF) listed Out",
+      "body": "Shoulder",
+      "published": null,
+      "url": null,
+      "espn_athlete_ids": [
+        3126486
+      ],
+      "athlete_names": [
+        "Deebo Samuel Sr."
+      ],
+      "source": "Sleeper injury report"
+    },
+    {
       "headline": "James Conner (RB, ARI) listed IR",
       "body": "Foot",
       "published": null,
@@ -669,7 +677,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "Mike Evans (WR, SF) listed Questionable",
+      "headline": "Mike Evans (WR, SF) listed Out",
       "body": "Achilles -- Tendinitis",
       "published": null,
       "url": null,
@@ -695,7 +703,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "Christian McCaffrey (RB, SF) listed Doubtful",
+      "headline": "Christian McCaffrey (RB, SF) listed Out",
       "body": "Abdomen",
       "published": null,
       "url": null,
@@ -825,6 +833,19 @@
       "source": "Sleeper injury report"
     },
     {
+      "headline": "Ian Thomas (TE, LV) listed Out",
+      "body": "Concussion",
+      "published": null,
+      "url": null,
+      "espn_athlete_ids": [
+        4045305
+      ],
+      "athlete_names": [
+        "Ian Thomas"
+      ],
+      "source": "Sleeper injury report"
+    },
+    {
       "headline": "Gardner Minshew II (QB, ARI) listed IR",
       "body": "Elbow",
       "published": null,
@@ -916,7 +937,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "Darren Waller (TE, CAR) listed Questionable",
+      "headline": "Darren Waller (TE, CAR) listed Out",
       "body": "Knee -- Soreness",
       "published": null,
       "url": null,
@@ -968,20 +989,7 @@
       "source": "Sleeper injury report"
     },
     {
-      "headline": "Justice Hill (RB, BAL) is the hot add -- 85,320 pickups in 24h",
-      "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
-      "published": null,
-      "url": null,
-      "espn_athlete_ids": [
-        4038441
-      ],
-      "athlete_names": [
-        "Justice Hill"
-      ],
-      "source": "Sleeper trending"
-    },
-    {
-      "headline": "Demarcus Robinson (WR, SF) is the hot add -- 80,520 pickups in 24h",
+      "headline": "Demarcus Robinson (WR, SF) is the hot add -- 110,994 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -994,7 +1002,7 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Keenan Allen (WR, SF) is the hot add -- 39,976 pickups in 24h",
+      "headline": "Keenan Allen (WR, SF) is the hot add -- 55,928 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
@@ -1007,15 +1015,15 @@
       "source": "Sleeper trending"
     },
     {
-      "headline": "Jonnu Smith (TE, GB) is the hot add -- 26,761 pickups in 24h",
+      "headline": "Calvin Ridley (WR, TEN) is the hot add -- 21,376 pickups in 24h",
       "body": "League-wide add volume like this usually means an injury ahead of him or a role change.",
       "published": null,
       "url": null,
       "espn_athlete_ids": [
-        3054212
+        3925357
       ],
       "athlete_names": [
-        "Jonnu Smith"
+        "Calvin Ridley"
       ],
       "source": "Sleeper trending"
     }
